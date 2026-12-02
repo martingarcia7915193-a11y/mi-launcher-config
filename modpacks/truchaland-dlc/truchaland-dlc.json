@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -1135,9 +1135,46 @@
       "curseforge_id": 240633,
       "version_id": "7188660",
       "version": "inventorysorter 24.0.24"
+    },
+    {
+      "name": "Dashpanels",
+      "curseforge_id": 1585610,
+      "version_id": "8592505",
+      "version": "dashpanels-2.1+neoforge1.21.1.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-02T08:26:00.378Z",
+      "version": "1.0.3",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Dashpanels"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Dashpanels",
+            "lista": "mods",
+            "clave": "c:1585610"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.2",
+            "a": "1.0.3"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-02T08:24:30.964Z",
       "version": "1.0.2",
@@ -2082,30 +2119,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 3,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-11T01:40:54.458Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "−1",
-      "changes": [
-        "− Create: Central Kitchen"
-      ],
-      "cambios": {
-        "agregados": [],
-        "quitados": [
-          {
-            "nombre": "Create: Central Kitchen",
-            "lista": "mods",
-            "clave": "c:820977"
-          }
-        ],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 1,
         "hayCambios": true
       }
     }
