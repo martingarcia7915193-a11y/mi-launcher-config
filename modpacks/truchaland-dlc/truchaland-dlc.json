@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -22,8 +22,8 @@
     {
       "name": "Just Enough Items (JEI)",
       "curseforge_id": 238222,
-      "version_id": "8829744",
-      "version": "19.53.0.426 for NeoForge 1.21.1"
+      "version_id": "9205121",
+      "version": "19.64.0.455 for NeoForge 1.21.1"
     },
     {
       "name": "MezzConfig",
@@ -1145,6 +1145,42 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-02T08:48:33.395Z",
+      "version": "1.0.4",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Just Enough Items (JEI) (19.53.0.426 for NeoForge 1.21.1 → 19.64.0.455 for NeoForge 1.21.1)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Just Enough Items (JEI)",
+            "lista": "mods",
+            "clave": "c:238222",
+            "de": "19.53.0.426 for NeoForge 1.21.1",
+            "a": "19.64.0.455 for NeoForge 1.21.1",
+            "deId": "8829744",
+            "aId": "9205121"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.3",
+            "a": "1.0.4"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      },
+      "nota": "Prueba"
+    },
+    {
       "date": "2026-12-02T08:26:00.378Z",
       "version": "1.0.3",
       "author": "Martion000",
@@ -2076,42 +2112,6 @@
             "nombre": "Prickle",
             "lista": "mods",
             "clave": "c:1023259"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 3,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-11T01:41:47.009Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "+3",
-      "changes": [
-        "+ Create Slice & Dice",
-        "+ Kaleidoscope World Liquor",
-        "+ kaleidoscope_bloodwine"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Create Slice & Dice",
-            "lista": "mods",
-            "clave": "c:659674"
-          },
-          {
-            "nombre": "Kaleidoscope World Liquor",
-            "lista": "mods",
-            "clave": "c:1502365"
-          },
-          {
-            "nombre": "kaleidoscope_bloodwine",
-            "lista": "mods",
-            "clave": "c:1528435"
           }
         ],
         "quitados": [],
