@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -569,8 +569,8 @@
     {
       "name": "Let it Walk!",
       "curseforge_id": 1780503,
-      "version_id": "9540966",
-      "version": "let_it_walk-0.1.5.jar"
+      "version_id": "9867986",
+      "version": "let_it_walk-1.0.0.jar"
     },
     {
       "name": "Azimuth API",
@@ -1043,8 +1043,8 @@
     {
       "name": "Create: Loconautics",
       "curseforge_id": 1793084,
-      "version_id": "9627028",
-      "version": "loconautics-0.1.3BETA.jar"
+      "version_id": "9821427",
+      "version": "loconautics-0.1.4BETA.jar"
     },
     {
       "name": "Paxi (NeoForge) [1.20.4 - 1.21.1 ONLY]",
@@ -1138,6 +1138,51 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-02T08:24:30.964Z",
+      "version": "1.0.2",
+      "author": "Martion000",
+      "resumen": "2 actualizados",
+      "changes": [
+        "~ Let it Walk! (let_it_walk-0.1.5.jar → let_it_walk-1.0.0.jar)",
+        "~ Create: Loconautics (loconautics-0.1.3BETA.jar → loconautics-0.1.4BETA.jar)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Let it Walk!",
+            "lista": "mods",
+            "clave": "c:1780503",
+            "de": "let_it_walk-0.1.5.jar",
+            "a": "let_it_walk-1.0.0.jar",
+            "deId": "9540966",
+            "aId": "9867986"
+          },
+          {
+            "nombre": "Create: Loconautics",
+            "lista": "mods",
+            "clave": "c:1793084",
+            "de": "loconautics-0.1.3BETA.jar",
+            "a": "loconautics-0.1.4BETA.jar",
+            "deId": "9627028",
+            "aId": "9821427"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.1",
+            "a": "1.0.2"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-01T21:19:57.790Z",
       "version": "1.0.1",
@@ -2061,36 +2106,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 1,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-11T01:39:41.890Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "+2",
-      "changes": [
-        "+ Create Confectionery",
-        "+ Create: Central Kitchen"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Create Confectionery",
-            "lista": "mods",
-            "clave": "c:531834"
-          },
-          {
-            "nombre": "Create: Central Kitchen",
-            "lista": "mods",
-            "clave": "c:820977"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 2,
         "hayCambios": true
       }
     }
