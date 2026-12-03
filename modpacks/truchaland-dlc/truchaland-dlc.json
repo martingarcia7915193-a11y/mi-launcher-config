@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -601,8 +601,8 @@
     {
       "name": "Elytra Trims",
       "curseforge_id": 876199,
-      "version_id": "9781553",
-      "version": "Elytra Trims Neoforge 3.10.1 for 1.21"
+      "version_id": "8011736",
+      "version": "Elytra Trims Neoforge 3.10.0 for 1.21"
     },
     {
       "name": "Kotlin for Forge",
@@ -1146,6 +1146,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-03T06:24:19.734Z",
+      "version": "1.0.6",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Elytra Trims (Elytra Trims Neoforge 3.10.1 for 1.21 → Elytra Trims Neoforge 3.10.0 for 1.21)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Elytra Trims",
+            "lista": "mods",
+            "clave": "c:876199",
+            "de": "Elytra Trims Neoforge 3.10.1 for 1.21",
+            "a": "Elytra Trims Neoforge 3.10.0 for 1.21",
+            "deId": "9781553",
+            "aId": "8011736"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.5",
+            "a": "1.0.6"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-03T06:22:42.895Z",
       "version": "1.0.5",
@@ -2441,36 +2476,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 3,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-11T03:30:51.285Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "+2",
-      "changes": [
-        "+ Stylecolonies",
-        "+ Create: Colony Logistics"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Stylecolonies",
-            "lista": "mods",
-            "clave": "c:827507"
-          },
-          {
-            "nombre": "Create: Colony Logistics",
-            "lista": "mods",
-            "clave": "c:1466643"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 2,
         "hayCambios": true
       }
     }
