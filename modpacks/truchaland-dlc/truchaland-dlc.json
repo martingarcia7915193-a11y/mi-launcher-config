@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -601,8 +601,8 @@
     {
       "name": "Elytra Trims",
       "curseforge_id": 876199,
-      "version_id": "8011736",
-      "version": "Elytra Trims Neoforge 3.10.0 for 1.21"
+      "version_id": "9781553",
+      "version": "Elytra Trims Neoforge 3.10.1 for 1.21"
     },
     {
       "name": "Kotlin for Forge",
@@ -1146,6 +1146,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-03T06:29:08.398Z",
+      "version": "1.0.7",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Elytra Trims (Elytra Trims Neoforge 3.10.0 for 1.21 → Elytra Trims Neoforge 3.10.1 for 1.21)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Elytra Trims",
+            "lista": "mods",
+            "clave": "c:876199",
+            "de": "Elytra Trims Neoforge 3.10.0 for 1.21",
+            "a": "Elytra Trims Neoforge 3.10.1 for 1.21",
+            "deId": "8011736",
+            "aId": "9781553"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.6",
+            "a": "1.0.7"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-03T06:24:19.734Z",
       "version": "1.0.6",
@@ -2440,42 +2475,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 1,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-11T03:50:21.374Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "+3",
-      "changes": [
-        "+ Explorify – Dungeons & Structures",
-        "+ When Dungeons Arise - Forge!",
-        "+ Dungeon Crawl"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Explorify – Dungeons & Structures",
-            "lista": "mods",
-            "clave": "c:698309"
-          },
-          {
-            "nombre": "When Dungeons Arise - Forge!",
-            "lista": "mods",
-            "clave": "c:442508"
-          },
-          {
-            "nombre": "Dungeon Crawl",
-            "lista": "mods",
-            "clave": "c:324973"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 3,
         "hayCambios": true
       }
     }
