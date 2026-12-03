@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -34,8 +34,8 @@
     {
       "name": "Controlling",
       "curseforge_id": 250398,
-      "version_id": "6368976",
-      "version": "Controlling-neoforge-1.21.1-19.0.5.jar"
+      "version_id": "9874881",
+      "version": "Controlling-neoforge-1.21.1-19.0.7.jar"
     },
     {
       "name": "Searchables",
@@ -142,19 +142,20 @@
     {
       "name": "FTB Library (NeoForge)",
       "curseforge_id": 404465,
-      "version_id": "9350706"
+      "version_id": "9650381",
+      "version": "[NEOFORGE][1.21.1] FTB Library 2101.1.40"
     },
     {
       "name": "Architectury API",
       "curseforge_id": 419699,
-      "version_id": "8492726",
-      "version": "[NeoForge 1.21] v13.0.11"
+      "version_id": "9608861",
+      "version": "[NeoForge 1.21] v13.0.12"
     },
     {
       "name": "FTB Quests (NeoForge)",
       "curseforge_id": 289412,
-      "version_id": "9405148",
-      "version": "[NEOFORGE][1.21.1] FTB Quests 2101.1.38"
+      "version_id": "9650792",
+      "version": "[NEOFORGE][1.21.1] FTB Quests 2101.1.39"
     },
     {
       "name": "FTB Teams (NeoForge)",
@@ -183,25 +184,26 @@
     {
       "name": "Sophisticated Backpacks",
       "curseforge_id": 422301,
-      "version_id": "9431839"
+      "version_id": "9758733",
+      "version": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar"
     },
     {
       "name": "Sophisticated Core",
       "curseforge_id": 618298,
-      "version_id": "9555037",
-      "version": "sophisticatedcore-1.21.1-1.5.33.2470.jar"
+      "version_id": "9893448",
+      "version": "sophisticatedcore-1.21.1-1.5.44.2506.jar"
     },
     {
       "name": "Sophisticated Storage",
       "curseforge_id": 619320,
-      "version_id": "9431872",
-      "version": "sophisticatedstorage-1.21.1-1.6.16.2222.jar"
+      "version_id": "9922514",
+      "version": "sophisticatedstorage-1.21.1-1.6.24.2256.jar"
     },
     {
       "name": "Sophisticated Storage Create Integration",
       "curseforge_id": 1226755,
-      "version_id": "9151604",
-      "version": "sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar"
+      "version_id": "9895343",
+      "version": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar"
     },
     {
       "name": "Sophisticated Backpacks Create Integration",
@@ -230,8 +232,8 @@
     {
       "name": "SuperMartijn642's Core Lib",
       "curseforge_id": 454372,
-      "version_id": "9447150",
-      "version": "SuperMartijn642's Core Lib 1.1.26a for NeoForge 1.21"
+      "version_id": "9689805",
+      "version": "SuperMartijn642's Core Lib 1.1.26b for NeoForge 1.21"
     },
     {
       "name": "FramedBlocks",
@@ -260,8 +262,8 @@
     {
       "name": "Valhelsia Core",
       "curseforge_id": 416935,
-      "version_id": "6296775",
-      "version": "[NeoForge] Valhelsia Core - 1.1.5"
+      "version_id": "9616554",
+      "version": "[NeoForge] Valhelsia Core - 1.1.6"
     },
     {
       "name": "Jade Addons (Neo/Forge)",
@@ -278,14 +280,14 @@
     {
       "name": "ShatterLib | OctoLib",
       "curseforge_id": 916747,
-      "version_id": "9478818",
-      "version": "OctoLib-NEOFORGE-0.6.3+1.21.jar"
+      "version_id": "9809320",
+      "version": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar"
     },
     {
       "name": "Curios API",
       "curseforge_id": 309927,
-      "version_id": "6529130",
-      "version": "curios-neoforge-9.5.1+1.21.1.jar"
+      "version_id": "9806453",
+      "version": "curios-neoforge-9.6.1-1.21.1.jar"
     },
     {
       "name": "Artifacts",
@@ -314,8 +316,8 @@
     {
       "name": "Construction Wands Revived",
       "curseforge_id": 1395288,
-      "version_id": "9297941",
-      "version": "ConstructionWandsRevived-1.21.1-4.0.13-NeoForge"
+      "version_id": "9528316",
+      "version": "ConstructionWandsRevived-1.21.1-4.0.14-NeoForge"
     },
     {
       "name": "Create Crafts & Additions",
@@ -326,14 +328,14 @@
     {
       "name": "Create: Copycats+",
       "curseforge_id": 968398,
-      "version_id": "8822348",
-      "version": "copycats-3.0.9+mc.1.21.1-neoforge"
+      "version_id": "9504789",
+      "version": "copycats-3.0.11+mc.1.21.1-neoforge"
     },
     {
       "name": "Create Stuff 'N Additions",
       "curseforge_id": 466792,
-      "version_id": "8664066",
-      "version": "Create S&A 1.21.1 V2.1.4b"
+      "version_id": "9968955",
+      "version": "Create S&A 1.21.1 V2.1.5a"
     },
     {
       "name": "Arkadia: Tank Curios",
@@ -389,14 +391,14 @@
     {
       "name": "Create: Hypertubes",
       "curseforge_id": 1281336,
-      "version_id": "8541877",
-      "version": "Hypertubes 0.6.0 NEOFORGE"
+      "version_id": "9702624",
+      "version": "Create Hypertube 0.6.1 - NeoForge 1.21.1"
     },
     {
       "name": "Create: Connected",
       "curseforge_id": 947914,
-      "version_id": "8777573",
-      "version": "create_connected 1.3.3-mc1.21.1"
+      "version_id": "9868814",
+      "version": "create_connected 1.3.4-mc1.21.1"
     },
     {
       "name": "OpenBlocks Elevator",
@@ -473,8 +475,8 @@
     {
       "name": "Create Train Parts",
       "curseforge_id": 1294279,
-      "version_id": "8482079",
-      "version": "create_train_parts-0.5.2-1.21.1-6.0.10-281.jar"
+      "version_id": "9776646",
+      "version": "create_train_parts-0.6.1-1.21.1-6.0.10-281.jar"
     },
     {
       "name": "Create: Lift n' Load |  Simulated/Aeronautics Addon",
@@ -491,8 +493,8 @@
     {
       "name": "Dramatic Doors",
       "curseforge_id": 380617,
-      "version_id": "6479044",
-      "version": "DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar"
+      "version_id": "9539855",
+      "version": "DramaticDoors-NeoQuiFab-1.21.1-3.3.3.jar"
     },
     {
       "name": "Create More: Vertical Belts",
@@ -509,8 +511,8 @@
     {
       "name": "Create: FluidLogistics",
       "curseforge_id": 1475079,
-      "version_id": "9018465",
-      "version": "Create: FluidLogistic 1.3.1"
+      "version_id": "9712748",
+      "version": "Create: FluidLogistic 1.3.3"
     },
     {
       "name": "Create: Rock & Stone",
@@ -521,8 +523,8 @@
     {
       "name": "Create Propulsion: Simulated",
       "curseforge_id": 1522736,
-      "version_id": "8496246",
-      "version": "1.1.5"
+      "version_id": "9949658",
+      "version": "2.1"
     },
     {
       "name": "Create Stuff 'N Additions x Sable & Aeronautics Compat",
@@ -539,8 +541,8 @@
     {
       "name": "Create: Gears and Tavern",
       "curseforge_id": 1504275,
-      "version_id": "9025518",
-      "version": "Gears and Tavern-1.1.9-1.21.1.jar"
+      "version_id": "9625446",
+      "version": "Gears and Tavern-1.2.0-1.21.1.jar"
     },
     {
       "name": "Trade Uses",
@@ -599,14 +601,14 @@
     {
       "name": "Elytra Trims",
       "curseforge_id": 876199,
-      "version_id": "8011736",
-      "version": "Elytra Trims Neoforge 3.10.0 for 1.21"
+      "version_id": "9781553",
+      "version": "Elytra Trims Neoforge 3.10.1 for 1.21"
     },
     {
       "name": "Kotlin for Forge",
       "curseforge_id": 351264,
-      "version_id": "8335665",
-      "version": "Kotlin for Forge 5.12.0"
+      "version_id": "9641139",
+      "version": "Kotlin for Forge 5.13.0"
     },
     {
       "name": "Elytra Slot",
@@ -683,8 +685,8 @@
     {
       "name": "Immersive Paintings",
       "curseforge_id": 639584,
-      "version_id": "9314314",
-      "version": "[NeoForge 1.21.1] Immersive Paintings - 0.8.0"
+      "version_id": "9778247",
+      "version": "[NeoForge 1.21.1] Immersive Paintings - 0.8.1"
     },
     {
       "name": "Fzzy Config",
@@ -701,8 +703,8 @@
     {
       "name": "Create Nuclear",
       "curseforge_id": 989797,
-      "version_id": "9056910",
-      "version": "createnuclear-2.0.0-neoforge.jar"
+      "version_id": "9750470",
+      "version": "createnuclear-2.0.2-neoforge.jar"
     },
     {
       "name": "Petrol's Parts (Create add-on)",
@@ -719,14 +721,14 @@
     {
       "name": "Create: Extra Gauges",
       "curseforge_id": 1263228,
-      "version_id": "8803538",
-      "version": "Create: Extra Gauges [2.1.3]"
+      "version_id": "9859888",
+      "version": "Create: Extra Gauges [2.2.0]"
     },
     {
       "name": "Create: Deployer API",
       "curseforge_id": 1516421,
-      "version_id": "8803341",
-      "version": "Deployer [0.1.3]"
+      "version_id": "9932508",
+      "version": "Deployer [1.1.0]"
     },
     {
       "name": "Create: Fishery Industry",
@@ -779,8 +781,8 @@
     {
       "name": "Corpse x Curios API Compat",
       "curseforge_id": 1138130,
-      "version_id": "9137867",
-      "version": "corpsecurioscompat-1.21.1-NeoForge-4.2.0.jar"
+      "version_id": "9541624",
+      "version": "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
     },
     {
       "name": "BaguetteLib",
@@ -809,8 +811,8 @@
     {
       "name": "Applied Energistics 2",
       "curseforge_id": 223794,
-      "version_id": "8992605",
-      "version": "AE2 19.2.18 [NEOFORGE]"
+      "version_id": "9676922",
+      "version": "AE2 19.2.20 [NEOFORGE]"
     },
     {
       "name": "GuideME",
@@ -833,8 +835,8 @@
     {
       "name": "MineColonies",
       "curseforge_id": 245506,
-      "version_id": "9058295",
-      "version": "minecolonies-1.1.1403-1.21.1.jar"
+      "version_id": "9624268",
+      "version": "minecolonies-1.1.1420-1.21.1.jar"
     },
     {
       "name": "Domum Ornamentum",
@@ -845,8 +847,8 @@
     {
       "name": "Structurize",
       "curseforge_id": 298744,
-      "version_id": "8610535",
-      "version": "structurize-1.0.832-1.21.1.jar"
+      "version_id": "9680037",
+      "version": "structurize-1.0.840-1.21.1.jar"
     },
     {
       "name": "TownTalk",
@@ -983,8 +985,8 @@
     {
       "name": "Kaleidoscope World Liquor",
       "curseforge_id": 1502365,
-      "version_id": "9217896",
-      "version": "kaleidoscope_world_liquor-1.1.12-neoforge+1.21.1.jar"
+      "version_id": "9964217",
+      "version": "kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar"
     },
     {
       "name": "kaleidoscope_bloodwine",
@@ -1073,8 +1075,8 @@
     {
       "name": "RightClickHarvest",
       "curseforge_id": 452834,
-      "version_id": "7508749",
-      "version": "V4.6.1+1.21.1 (NeoForge 1.21.1)"
+      "version_id": "9750983",
+      "version": "V4.7.2+1.21.1 (NeoForge 1.21.1)"
     },
     {
       "name": "JamLib",
@@ -1091,8 +1093,8 @@
     {
       "name": "Collective",
       "curseforge_id": 342584,
-      "version_id": "9548438",
-      "version": "[Fabric/Forge/Neo] 1.21.1-8.86 | Collective"
+      "version_id": "9754866",
+      "version": "[Fabric/Forge/Neo] 1.21.1-8.88 | Collective"
     },
     {
       "name": "Create: Pocket Sized",
@@ -1121,8 +1123,8 @@
     {
       "name": "ModernFix",
       "curseforge_id": 790626,
-      "version_id": "9309399",
-      "version": "modernfix-neoforge-5.27.27+mc1.21.1.jar"
+      "version_id": "9861439",
+      "version": "modernfix-neoforge-5.28.0+mc1.21.1.jar"
     },
     {
       "name": "Spice of Life: Carrot Edition",
@@ -1144,6 +1146,392 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-03T06:22:42.895Z",
+      "version": "1.0.5",
+      "author": "Martion000",
+      "resumen": "36 actualizados",
+      "changes": [
+        "~ Controlling (Controlling-neoforge-1.21.1-19.0.5.jar → Controlling-neoforge-1.21.1-19.0.7.jar)",
+        "~ FTB Library (NeoForge) (9350706 → [NEOFORGE][1.21.1] FTB Library 2101.1.40)",
+        "~ Architectury API ([NeoForge 1.21] v13.0.11 → [NeoForge 1.21] v13.0.12)",
+        "~ FTB Quests (NeoForge) ([NEOFORGE][1.21.1] FTB Quests 2101.1.38 → [NEOFORGE][1.21.1] FTB Quests 2101.1.39)",
+        "~ Sophisticated Backpacks (9431839 → sophisticatedbackpacks-1.21.1-3.26.23.2263.jar)",
+        "~ Sophisticated Core (sophisticatedcore-1.21.1-1.5.33.2470.jar → sophisticatedcore-1.21.1-1.5.44.2506.jar)",
+        "~ Sophisticated Storage (sophisticatedstorage-1.21.1-1.6.16.2222.jar → sophisticatedstorage-1.21.1-1.6.24.2256.jar)",
+        "~ Sophisticated Storage Create Integration (sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar → sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar)",
+        "~ SuperMartijn642's Core Lib (SuperMartijn642's Core Lib 1.1.26a for NeoForge 1.21 → SuperMartijn642's Core Lib 1.1.26b for NeoForge 1.21)",
+        "~ Valhelsia Core ([NeoForge] Valhelsia Core - 1.1.5 → [NeoForge] Valhelsia Core - 1.1.6)",
+        "~ ShatterLib | OctoLib (OctoLib-NEOFORGE-0.6.3+1.21.jar → OctoLib-NEOFORGE-0.6.3.3+1.21.jar)",
+        "~ Curios API (curios-neoforge-9.5.1+1.21.1.jar → curios-neoforge-9.6.1-1.21.1.jar)",
+        "~ Construction Wands Revived (ConstructionWandsRevived-1.21.1-4.0.13-NeoForge → ConstructionWandsRevived-1.21.1-4.0.14-NeoForge)",
+        "~ Create: Copycats+ (copycats-3.0.9+mc.1.21.1-neoforge → copycats-3.0.11+mc.1.21.1-neoforge)",
+        "~ Create Stuff 'N Additions (Create S&A 1.21.1 V2.1.4b → Create S&A 1.21.1 V2.1.5a)",
+        "~ Create: Hypertubes (Hypertubes 0.6.0 NEOFORGE → Create Hypertube 0.6.1 - NeoForge 1.21.1)",
+        "~ Create: Connected (create_connected 1.3.3-mc1.21.1 → create_connected 1.3.4-mc1.21.1)",
+        "~ Create Train Parts (create_train_parts-0.5.2-1.21.1-6.0.10-281.jar → create_train_parts-0.6.1-1.21.1-6.0.10-281.jar)",
+        "~ Dramatic Doors (DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar → DramaticDoors-NeoQuiFab-1.21.1-3.3.3.jar)",
+        "~ Create: FluidLogistics (Create: FluidLogistic 1.3.1 → Create: FluidLogistic 1.3.3)",
+        "~ Create Propulsion: Simulated (1.1.5 → 2.1)",
+        "~ Create: Gears and Tavern (Gears and Tavern-1.1.9-1.21.1.jar → Gears and Tavern-1.2.0-1.21.1.jar)",
+        "~ Elytra Trims (Elytra Trims Neoforge 3.10.0 for 1.21 → Elytra Trims Neoforge 3.10.1 for 1.21)",
+        "~ Kotlin for Forge (Kotlin for Forge 5.12.0 → Kotlin for Forge 5.13.0)",
+        "~ Immersive Paintings ([NeoForge 1.21.1] Immersive Paintings - 0.8.0 → [NeoForge 1.21.1] Immersive Paintings - 0.8.1)",
+        "~ Create Nuclear (createnuclear-2.0.0-neoforge.jar → createnuclear-2.0.2-neoforge.jar)",
+        "~ Create: Extra Gauges (Create: Extra Gauges [2.1.3] → Create: Extra Gauges [2.2.0])",
+        "~ Create: Deployer API (Deployer [0.1.3] → Deployer [1.1.0])",
+        "~ Corpse x Curios API Compat (corpsecurioscompat-1.21.1-NeoForge-4.2.0.jar → corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar)",
+        "~ Applied Energistics 2 (AE2 19.2.18 [NEOFORGE] → AE2 19.2.20 [NEOFORGE])",
+        "~ MineColonies (minecolonies-1.1.1403-1.21.1.jar → minecolonies-1.1.1420-1.21.1.jar)",
+        "~ Structurize (structurize-1.0.832-1.21.1.jar → structurize-1.0.840-1.21.1.jar)",
+        "~ Kaleidoscope World Liquor (kaleidoscope_world_liquor-1.1.12-neoforge+1.21.1.jar → kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar)",
+        "~ RightClickHarvest (V4.6.1+1.21.1 (NeoForge 1.21.1) → V4.7.2+1.21.1 (NeoForge 1.21.1))",
+        "~ Collective ([Fabric/Forge/Neo] 1.21.1-8.86 | Collective → [Fabric/Forge/Neo] 1.21.1-8.88 | Collective)",
+        "~ ModernFix (modernfix-neoforge-5.27.27+mc1.21.1.jar → modernfix-neoforge-5.28.0+mc1.21.1.jar)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Controlling",
+            "lista": "mods",
+            "clave": "c:250398",
+            "de": "Controlling-neoforge-1.21.1-19.0.5.jar",
+            "a": "Controlling-neoforge-1.21.1-19.0.7.jar",
+            "deId": "6368976",
+            "aId": "9874881"
+          },
+          {
+            "nombre": "FTB Library (NeoForge)",
+            "lista": "mods",
+            "clave": "c:404465",
+            "de": "9350706",
+            "a": "[NEOFORGE][1.21.1] FTB Library 2101.1.40",
+            "deId": "9350706",
+            "aId": "9650381"
+          },
+          {
+            "nombre": "Architectury API",
+            "lista": "mods",
+            "clave": "c:419699",
+            "de": "[NeoForge 1.21] v13.0.11",
+            "a": "[NeoForge 1.21] v13.0.12",
+            "deId": "8492726",
+            "aId": "9608861"
+          },
+          {
+            "nombre": "FTB Quests (NeoForge)",
+            "lista": "mods",
+            "clave": "c:289412",
+            "de": "[NEOFORGE][1.21.1] FTB Quests 2101.1.38",
+            "a": "[NEOFORGE][1.21.1] FTB Quests 2101.1.39",
+            "deId": "9405148",
+            "aId": "9650792"
+          },
+          {
+            "nombre": "Sophisticated Backpacks",
+            "lista": "mods",
+            "clave": "c:422301",
+            "de": "9431839",
+            "a": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+            "deId": "9431839",
+            "aId": "9758733"
+          },
+          {
+            "nombre": "Sophisticated Core",
+            "lista": "mods",
+            "clave": "c:618298",
+            "de": "sophisticatedcore-1.21.1-1.5.33.2470.jar",
+            "a": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+            "deId": "9555037",
+            "aId": "9893448"
+          },
+          {
+            "nombre": "Sophisticated Storage",
+            "lista": "mods",
+            "clave": "c:619320",
+            "de": "sophisticatedstorage-1.21.1-1.6.16.2222.jar",
+            "a": "sophisticatedstorage-1.21.1-1.6.24.2256.jar",
+            "deId": "9431872",
+            "aId": "9922514"
+          },
+          {
+            "nombre": "Sophisticated Storage Create Integration",
+            "lista": "mods",
+            "clave": "c:1226755",
+            "de": "sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar",
+            "a": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
+            "deId": "9151604",
+            "aId": "9895343"
+          },
+          {
+            "nombre": "SuperMartijn642's Core Lib",
+            "lista": "mods",
+            "clave": "c:454372",
+            "de": "SuperMartijn642's Core Lib 1.1.26a for NeoForge 1.21",
+            "a": "SuperMartijn642's Core Lib 1.1.26b for NeoForge 1.21",
+            "deId": "9447150",
+            "aId": "9689805"
+          },
+          {
+            "nombre": "Valhelsia Core",
+            "lista": "mods",
+            "clave": "c:416935",
+            "de": "[NeoForge] Valhelsia Core - 1.1.5",
+            "a": "[NeoForge] Valhelsia Core - 1.1.6",
+            "deId": "6296775",
+            "aId": "9616554"
+          },
+          {
+            "nombre": "ShatterLib | OctoLib",
+            "lista": "mods",
+            "clave": "c:916747",
+            "de": "OctoLib-NEOFORGE-0.6.3+1.21.jar",
+            "a": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+            "deId": "9478818",
+            "aId": "9809320"
+          },
+          {
+            "nombre": "Curios API",
+            "lista": "mods",
+            "clave": "c:309927",
+            "de": "curios-neoforge-9.5.1+1.21.1.jar",
+            "a": "curios-neoforge-9.6.1-1.21.1.jar",
+            "deId": "6529130",
+            "aId": "9806453"
+          },
+          {
+            "nombre": "Construction Wands Revived",
+            "lista": "mods",
+            "clave": "c:1395288",
+            "de": "ConstructionWandsRevived-1.21.1-4.0.13-NeoForge",
+            "a": "ConstructionWandsRevived-1.21.1-4.0.14-NeoForge",
+            "deId": "9297941",
+            "aId": "9528316"
+          },
+          {
+            "nombre": "Create: Copycats+",
+            "lista": "mods",
+            "clave": "c:968398",
+            "de": "copycats-3.0.9+mc.1.21.1-neoforge",
+            "a": "copycats-3.0.11+mc.1.21.1-neoforge",
+            "deId": "8822348",
+            "aId": "9504789"
+          },
+          {
+            "nombre": "Create Stuff 'N Additions",
+            "lista": "mods",
+            "clave": "c:466792",
+            "de": "Create S&A 1.21.1 V2.1.4b",
+            "a": "Create S&A 1.21.1 V2.1.5a",
+            "deId": "8664066",
+            "aId": "9968955"
+          },
+          {
+            "nombre": "Create: Hypertubes",
+            "lista": "mods",
+            "clave": "c:1281336",
+            "de": "Hypertubes 0.6.0 NEOFORGE",
+            "a": "Create Hypertube 0.6.1 - NeoForge 1.21.1",
+            "deId": "8541877",
+            "aId": "9702624"
+          },
+          {
+            "nombre": "Create: Connected",
+            "lista": "mods",
+            "clave": "c:947914",
+            "de": "create_connected 1.3.3-mc1.21.1",
+            "a": "create_connected 1.3.4-mc1.21.1",
+            "deId": "8777573",
+            "aId": "9868814"
+          },
+          {
+            "nombre": "Create Train Parts",
+            "lista": "mods",
+            "clave": "c:1294279",
+            "de": "create_train_parts-0.5.2-1.21.1-6.0.10-281.jar",
+            "a": "create_train_parts-0.6.1-1.21.1-6.0.10-281.jar",
+            "deId": "8482079",
+            "aId": "9776646"
+          },
+          {
+            "nombre": "Dramatic Doors",
+            "lista": "mods",
+            "clave": "c:380617",
+            "de": "DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar",
+            "a": "DramaticDoors-NeoQuiFab-1.21.1-3.3.3.jar",
+            "deId": "6479044",
+            "aId": "9539855"
+          },
+          {
+            "nombre": "Create: FluidLogistics",
+            "lista": "mods",
+            "clave": "c:1475079",
+            "de": "Create: FluidLogistic 1.3.1",
+            "a": "Create: FluidLogistic 1.3.3",
+            "deId": "9018465",
+            "aId": "9712748"
+          },
+          {
+            "nombre": "Create Propulsion: Simulated",
+            "lista": "mods",
+            "clave": "c:1522736",
+            "de": "1.1.5",
+            "a": "2.1",
+            "deId": "8496246",
+            "aId": "9949658"
+          },
+          {
+            "nombre": "Create: Gears and Tavern",
+            "lista": "mods",
+            "clave": "c:1504275",
+            "de": "Gears and Tavern-1.1.9-1.21.1.jar",
+            "a": "Gears and Tavern-1.2.0-1.21.1.jar",
+            "deId": "9025518",
+            "aId": "9625446"
+          },
+          {
+            "nombre": "Elytra Trims",
+            "lista": "mods",
+            "clave": "c:876199",
+            "de": "Elytra Trims Neoforge 3.10.0 for 1.21",
+            "a": "Elytra Trims Neoforge 3.10.1 for 1.21",
+            "deId": "8011736",
+            "aId": "9781553"
+          },
+          {
+            "nombre": "Kotlin for Forge",
+            "lista": "mods",
+            "clave": "c:351264",
+            "de": "Kotlin for Forge 5.12.0",
+            "a": "Kotlin for Forge 5.13.0",
+            "deId": "8335665",
+            "aId": "9641139"
+          },
+          {
+            "nombre": "Immersive Paintings",
+            "lista": "mods",
+            "clave": "c:639584",
+            "de": "[NeoForge 1.21.1] Immersive Paintings - 0.8.0",
+            "a": "[NeoForge 1.21.1] Immersive Paintings - 0.8.1",
+            "deId": "9314314",
+            "aId": "9778247"
+          },
+          {
+            "nombre": "Create Nuclear",
+            "lista": "mods",
+            "clave": "c:989797",
+            "de": "createnuclear-2.0.0-neoforge.jar",
+            "a": "createnuclear-2.0.2-neoforge.jar",
+            "deId": "9056910",
+            "aId": "9750470"
+          },
+          {
+            "nombre": "Create: Extra Gauges",
+            "lista": "mods",
+            "clave": "c:1263228",
+            "de": "Create: Extra Gauges [2.1.3]",
+            "a": "Create: Extra Gauges [2.2.0]",
+            "deId": "8803538",
+            "aId": "9859888"
+          },
+          {
+            "nombre": "Create: Deployer API",
+            "lista": "mods",
+            "clave": "c:1516421",
+            "de": "Deployer [0.1.3]",
+            "a": "Deployer [1.1.0]",
+            "deId": "8803341",
+            "aId": "9932508"
+          },
+          {
+            "nombre": "Corpse x Curios API Compat",
+            "lista": "mods",
+            "clave": "c:1138130",
+            "de": "corpsecurioscompat-1.21.1-NeoForge-4.2.0.jar",
+            "a": "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+            "deId": "9137867",
+            "aId": "9541624"
+          },
+          {
+            "nombre": "Applied Energistics 2",
+            "lista": "mods",
+            "clave": "c:223794",
+            "de": "AE2 19.2.18 [NEOFORGE]",
+            "a": "AE2 19.2.20 [NEOFORGE]",
+            "deId": "8992605",
+            "aId": "9676922"
+          },
+          {
+            "nombre": "MineColonies",
+            "lista": "mods",
+            "clave": "c:245506",
+            "de": "minecolonies-1.1.1403-1.21.1.jar",
+            "a": "minecolonies-1.1.1420-1.21.1.jar",
+            "deId": "9058295",
+            "aId": "9624268"
+          },
+          {
+            "nombre": "Structurize",
+            "lista": "mods",
+            "clave": "c:298744",
+            "de": "structurize-1.0.832-1.21.1.jar",
+            "a": "structurize-1.0.840-1.21.1.jar",
+            "deId": "8610535",
+            "aId": "9680037"
+          },
+          {
+            "nombre": "Kaleidoscope World Liquor",
+            "lista": "mods",
+            "clave": "c:1502365",
+            "de": "kaleidoscope_world_liquor-1.1.12-neoforge+1.21.1.jar",
+            "a": "kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar",
+            "deId": "9217896",
+            "aId": "9964217"
+          },
+          {
+            "nombre": "RightClickHarvest",
+            "lista": "mods",
+            "clave": "c:452834",
+            "de": "V4.6.1+1.21.1 (NeoForge 1.21.1)",
+            "a": "V4.7.2+1.21.1 (NeoForge 1.21.1)",
+            "deId": "7508749",
+            "aId": "9750983"
+          },
+          {
+            "nombre": "Collective",
+            "lista": "mods",
+            "clave": "c:342584",
+            "de": "[Fabric/Forge/Neo] 1.21.1-8.86 | Collective",
+            "a": "[Fabric/Forge/Neo] 1.21.1-8.88 | Collective",
+            "deId": "9548438",
+            "aId": "9754866"
+          },
+          {
+            "nombre": "ModernFix",
+            "lista": "mods",
+            "clave": "c:790626",
+            "de": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+            "a": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+            "deId": "9309399",
+            "aId": "9861439"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.4",
+            "a": "1.0.5"
+          }
+        ],
+        "extras": null,
+        "cuantos": 37,
+        "hayCambios": true
+      },
+      "nota": "TESTEO\nPUTO EL Q LO LEE"
+    },
     {
       "date": "2026-12-02T08:48:33.395Z",
       "version": "1.0.4",
@@ -2083,42 +2471,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-11T03:20:53.098Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "+3",
-      "changes": [
-        "+ Enchantment Descriptions",
-        "+ Bookshelf",
-        "+ Prickle"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Enchantment Descriptions",
-            "lista": "mods",
-            "clave": "c:250419"
-          },
-          {
-            "nombre": "Bookshelf",
-            "lista": "mods",
-            "clave": "c:228525"
-          },
-          {
-            "nombre": "Prickle",
-            "lista": "mods",
-            "clave": "c:1023259"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 3,
         "hayCambios": true
       }
     }
