@@ -1,9 +1,134 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
-  "modloader_version": "26.3.0.119"
+  "modloader_version": "26.3.0.119",
+  "mods": [
+    {
+      "name": "Just Enough Items (JEI)",
+      "curseforge_id": 238222,
+      "version_id": "9207610",
+      "version": "31.14.0.72 for NeoForge 26.3"
+    },
+    {
+      "name": "MezzConfig",
+      "curseforge_id": 1689768,
+      "version_id": "9527945",
+      "version": "MezzConfig 0.7.1 for NeoForge 26.3"
+    },
+    {
+      "name": "Mouse Tweaks",
+      "curseforge_id": 60089,
+      "version_id": "8890228",
+      "version": "[26.3 NeoForge] Mouse Tweaks 2.31"
+    },
+    {
+      "name": "AppleSkin",
+      "curseforge_id": 248787,
+      "version_id": "8907904",
+      "version": "appleskin-neoforge-mc26.3-3.0.10.jar"
+    },
+    {
+      "name": "Controlling",
+      "curseforge_id": 250398,
+      "version_id": "9110876",
+      "version": "Controlling-neoforge-26.3-26.3.4.jar"
+    },
+    {
+      "name": "Searchables",
+      "curseforge_id": 858542,
+      "version_id": "9110867",
+      "version": "Searchables-neoforge-26.3-1.0.3.jar"
+    },
+    {
+      "name": "Sodium",
+      "curseforge_id": 394468,
+      "version_id": "9737188",
+      "version": "Sodium 0.9.3 for NeoForge 26.3"
+    },
+    {
+      "name": "Distant Horizons: A Level of Detail mod",
+      "curseforge_id": 508933,
+      "version_id": "10024028",
+      "version": "3.4.0 - 26.3 neo/fabric"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-04T11:25:03.589Z",
+      "version": "1.0.1",
+      "author": "Martion000",
+      "resumen": "+8",
+      "changes": [
+        "+ Just Enough Items (JEI)",
+        "+ MezzConfig",
+        "+ Mouse Tweaks",
+        "+ AppleSkin",
+        "+ Controlling",
+        "+ Searchables",
+        "+ Sodium",
+        "+ Distant Horizons: A Level of Detail mod"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Just Enough Items (JEI)",
+            "lista": "mods",
+            "clave": "c:238222"
+          },
+          {
+            "nombre": "MezzConfig",
+            "lista": "mods",
+            "clave": "c:1689768"
+          },
+          {
+            "nombre": "Mouse Tweaks",
+            "lista": "mods",
+            "clave": "c:60089"
+          },
+          {
+            "nombre": "AppleSkin",
+            "lista": "mods",
+            "clave": "c:248787"
+          },
+          {
+            "nombre": "Controlling",
+            "lista": "mods",
+            "clave": "c:250398"
+          },
+          {
+            "nombre": "Searchables",
+            "lista": "mods",
+            "clave": "c:858542"
+          },
+          {
+            "nombre": "Sodium",
+            "lista": "mods",
+            "clave": "c:394468"
+          },
+          {
+            "nombre": "Distant Horizons: A Level of Detail mod",
+            "lista": "mods",
+            "clave": "c:508933"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.0",
+            "a": "1.0.1"
+          }
+        ],
+        "extras": null,
+        "cuantos": 9,
+        "hayCambios": true
+      }
+    }
+  ]
 }
