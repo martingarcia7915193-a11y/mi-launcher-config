@@ -1,12 +1,18 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
   "modloader_version": "26.3.0.119",
   "mods": [
+    {
+      "name": "Distant Horizons: A Level of Detail mod",
+      "curseforge_id": 508933,
+      "version_id": "9005667",
+      "version": "3.3.4 - 26.3 neo/fabric"
+    },
     {
       "name": "Just Enough Items (JEI)",
       "curseforge_id": 238222,
@@ -50,12 +56,6 @@
       "version": "Sodium 0.9.3-beta.3 for NeoForge 26.3"
     },
     {
-      "name": "Distant Horizons: A Level of Detail mod",
-      "curseforge_id": 508933,
-      "version_id": "10024028",
-      "version": "3.4.0 - 26.3 neo/fabric"
-    },
-    {
       "name": "Iris Shaders",
       "curseforge_id": 455508,
       "version_id": "9015109",
@@ -63,6 +63,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-04T11:52:56.084Z",
+      "version": "1.0.11",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Distant Horizons: A Level of Detail mod (3.4.0 - 26.3 neo/fabric → 3.3.4 - 26.3 neo/fabric)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Distant Horizons: A Level of Detail mod",
+            "lista": "mods",
+            "clave": "c:508933",
+            "de": "3.4.0 - 26.3 neo/fabric",
+            "a": "3.3.4 - 26.3 neo/fabric",
+            "deId": "10024028",
+            "aId": "9005667"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.10",
+            "a": "1.0.11"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-04T11:50:43.731Z",
       "version": "1.0.10",
