@@ -11,7 +11,8 @@
       "name": "Distant Horizons: A Level of Detail mod",
       "curseforge_id": 508933,
       "version_id": "9005667",
-      "version": "3.3.4 - 26.3 neo/fabric"
+      "version": "3.3.4 - 26.3 neo/fabric",
+      "habilitado": false
     },
     {
       "name": "Just Enough Items (JEI)",
