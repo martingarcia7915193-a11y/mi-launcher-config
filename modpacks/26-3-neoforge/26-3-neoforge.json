@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -60,9 +60,46 @@
       "curseforge_id": 455508,
       "version_id": "9015109",
       "version": "Iris 1.11.7 for NeoForge 26.3"
+    },
+    {
+      "name": "Chunky (Forge/NeoForge)",
+      "curseforge_id": 485681,
+      "version_id": "9430065",
+      "version": "Chunky 1.5.66"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-04T11:58:45.414Z",
+      "version": "1.0.12",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Chunky (Forge/NeoForge)"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Chunky (Forge/NeoForge)",
+            "lista": "mods",
+            "clave": "c:485681"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.11",
+            "a": "1.0.12"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-04T11:52:56.084Z",
       "version": "1.0.11",
