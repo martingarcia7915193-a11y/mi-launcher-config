@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -46,8 +46,8 @@
     {
       "name": "Sodium",
       "curseforge_id": 394468,
-      "version_id": "9799919",
-      "version": "Sodium 0.9.4-beta.2 for NeoForge 26.3"
+      "version_id": "9765149",
+      "version": "Sodium 0.9.4-beta.1 for NeoForge 26.3"
     },
     {
       "name": "Distant Horizons: A Level of Detail mod",
@@ -63,6 +63,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-04T11:46:45.352Z",
+      "version": "1.0.6",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Sodium (Sodium 0.9.4-beta.2 for NeoForge 26.3 → Sodium 0.9.4-beta.1 for NeoForge 26.3)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Sodium",
+            "lista": "mods",
+            "clave": "c:394468",
+            "de": "Sodium 0.9.4-beta.2 for NeoForge 26.3",
+            "a": "Sodium 0.9.4-beta.1 for NeoForge 26.3",
+            "deId": "9799919",
+            "aId": "9765149"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.5",
+            "a": "1.0.6"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-04T11:39:29.910Z",
       "version": "1.0.5",
