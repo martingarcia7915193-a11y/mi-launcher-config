@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -54,9 +54,88 @@
       "curseforge_id": 508933,
       "version_id": "10024028",
       "version": "3.4.0 - 26.3 neo/fabric"
+    },
+    {
+      "name": "Iris Shaders",
+      "curseforge_id": 455508,
+      "version_id": "9015109",
+      "version": "Iris 1.11.7 for NeoForge 26.3"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-04T11:27:18.798Z",
+      "version": "1.0.2",
+      "author": "Martion000",
+      "resumen": "+8",
+      "changes": [
+        "+ Iris Shaders",
+        "+ Complementary Shaders - Reimagined",
+        "+ Complementary Shaders - Unbound",
+        "+ BSL Shaders",
+        "+ MakeUp - Ultra Fast | Shaders",
+        "+ Sildur's Vibrant shaders",
+        "+ Bliss Shaders",
+        "+ Solas Shader"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Iris Shaders",
+            "lista": "mods",
+            "clave": "c:455508"
+          },
+          {
+            "nombre": "Complementary Shaders - Reimagined",
+            "lista": "shaders",
+            "clave": "c:627557"
+          },
+          {
+            "nombre": "Complementary Shaders - Unbound",
+            "lista": "shaders",
+            "clave": "c:385587"
+          },
+          {
+            "nombre": "BSL Shaders",
+            "lista": "shaders",
+            "clave": "c:322506"
+          },
+          {
+            "nombre": "MakeUp - Ultra Fast | Shaders",
+            "lista": "shaders",
+            "clave": "c:431203"
+          },
+          {
+            "nombre": "Sildur's Vibrant shaders",
+            "lista": "shaders",
+            "clave": "c:544096"
+          },
+          {
+            "nombre": "Bliss Shaders",
+            "lista": "shaders",
+            "clave": "c:610844"
+          },
+          {
+            "nombre": "Solas Shader",
+            "lista": "shaders",
+            "clave": "c:678384"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.1",
+            "a": "1.0.2"
+          }
+        ],
+        "extras": null,
+        "cuantos": 9,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-04T11:25:03.589Z",
       "version": "1.0.1",
@@ -129,6 +208,50 @@
         "cuantos": 9,
         "hayCambios": true
       }
+    }
+  ],
+  "shaders": [
+    {
+      "name": "Complementary Shaders - Reimagined",
+      "curseforge_id": 627557,
+      "version_id": "10018745",
+      "version": "Complementary Reimagined r5.10.1"
+    },
+    {
+      "name": "Complementary Shaders - Unbound",
+      "curseforge_id": 385587,
+      "version_id": "10018768",
+      "version": "Complementary Unbound r5.10.1"
+    },
+    {
+      "name": "BSL Shaders",
+      "curseforge_id": 322506,
+      "version_id": "8939313",
+      "version": "BSL v10.1.8"
+    },
+    {
+      "name": "MakeUp - Ultra Fast | Shaders",
+      "curseforge_id": 431203,
+      "version_id": "9878238",
+      "version": "MakeUp-UltraFast-9.6b.zip"
+    },
+    {
+      "name": "Sildur's Vibrant shaders",
+      "curseforge_id": 544096,
+      "version_id": "8889135",
+      "version": "Sildur's Vibrant Shaders v2.02 Extreme.zip"
+    },
+    {
+      "name": "Bliss Shaders",
+      "curseforge_id": 610844,
+      "version_id": "7251787",
+      "version": "Bliss v2.1.2"
+    },
+    {
+      "name": "Solas Shader",
+      "curseforge_id": 678384,
+      "version_id": "9404497",
+      "version": "Solas Shader V3.9"
     }
   ]
 }
