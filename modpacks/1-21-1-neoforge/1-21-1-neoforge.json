@@ -1,9 +1,100 @@
 {
   "id": "1-21-1-neoforge",
   "name": "1.21.1 Neoforge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
-  "modloader_version": "21.1.268"
+  "modloader_version": "21.1.268",
+  "mods": [
+    {
+      "name": "Sodium",
+      "curseforge_id": 394468,
+      "version_id": "8756580",
+      "version": "Sodium 0.8.13 for NeoForge 1.21.1"
+    },
+    {
+      "name": "(Sodium) Chloride",
+      "curseforge_id": 931925,
+      "version_id": "8462029",
+      "version": "chloride-1.8.1-NEOFORGE-1.21.1"
+    },
+    {
+      "name": "Iris Shaders",
+      "curseforge_id": 455508,
+      "version_id": "8242804",
+      "version": "Iris 1.8.14 Beta 1 for NeoForge 1.21.1"
+    }
+  ],
+  "shaders": [
+    {
+      "name": "Complementary Shaders - Reimagined",
+      "curseforge_id": 627557,
+      "version_id": "10018745",
+      "version": "Complementary Reimagined r5.10.1"
+    },
+    {
+      "name": "Complementary Shaders - Unbound",
+      "curseforge_id": 385587,
+      "version_id": "10018768",
+      "version": "Complementary Unbound r5.10.1"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-04T12:09:20.292Z",
+      "version": "1.0.1",
+      "author": "Martion000",
+      "resumen": "+5",
+      "changes": [
+        "+ Sodium",
+        "+ (Sodium) Chloride",
+        "+ Iris Shaders",
+        "+ Complementary Shaders - Reimagined",
+        "+ Complementary Shaders - Unbound"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Sodium",
+            "lista": "mods",
+            "clave": "c:394468"
+          },
+          {
+            "nombre": "(Sodium) Chloride",
+            "lista": "mods",
+            "clave": "c:931925"
+          },
+          {
+            "nombre": "Iris Shaders",
+            "lista": "mods",
+            "clave": "c:455508"
+          },
+          {
+            "nombre": "Complementary Shaders - Reimagined",
+            "lista": "shaders",
+            "clave": "c:627557"
+          },
+          {
+            "nombre": "Complementary Shaders - Unbound",
+            "lista": "shaders",
+            "clave": "c:385587"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.0",
+            "a": "1.0.1"
+          }
+        ],
+        "extras": null,
+        "cuantos": 6,
+        "hayCambios": true
+      }
+    }
+  ]
 }
