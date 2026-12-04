@@ -1,0 +1,9 @@
+{
+  "id": "26-3-neoforge",
+  "name": "26.3 Neoforge",
+  "version": "1.0.0",
+  "minecraft_version": "26.3",
+  "modloader": "neoforge",
+  "category": "oficiales",
+  "modloader_version": "26.3.0.119"
+}
