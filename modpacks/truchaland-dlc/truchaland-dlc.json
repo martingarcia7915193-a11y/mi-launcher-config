@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -395,8 +395,8 @@
     {
       "name": "Create: Connected",
       "curseforge_id": 947914,
-      "version_id": "8777573",
-      "version": "create_connected 1.3.3-mc1.21.1"
+      "version_id": "9868814",
+      "version": "create_connected 1.3.4-mc1.21.1"
     },
     {
       "name": "OpenBlocks Elevator",
@@ -1144,6 +1144,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-06T23:46:43.324Z",
+      "version": "1.0.15",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Create: Connected (create_connected 1.3.3-mc1.21.1 → create_connected 1.3.4-mc1.21.1)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Create: Connected",
+            "lista": "mods",
+            "clave": "c:947914",
+            "de": "create_connected 1.3.3-mc1.21.1",
+            "a": "create_connected 1.3.4-mc1.21.1",
+            "deId": "8777573",
+            "aId": "9868814"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.14",
+            "a": "1.0.15"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-06T23:43:40.987Z",
       "version": "1.0.14",
@@ -3073,36 +3108,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 1,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-14T05:52:03.968Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "+2",
-      "changes": [
-        "+ Create: Pocket Sized",
-        "+ Pehkui"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Create: Pocket Sized",
-            "lista": "mods",
-            "clave": "c:1672138"
-          },
-          {
-            "nombre": "Pehkui",
-            "lista": "mods",
-            "clave": "c:319596"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [],
-        "extras": null,
-        "cuantos": 2,
         "hayCambios": true
       }
     }
