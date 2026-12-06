@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -332,8 +332,8 @@
     {
       "name": "Create Stuff 'N Additions",
       "curseforge_id": 466792,
-      "version_id": "8664066",
-      "version": "Create S&A 1.21.1 V2.1.4b"
+      "version_id": "9968955",
+      "version": "Create S&A 1.21.1 V2.1.5a"
     },
     {
       "name": "Arkadia: Tank Curios",
@@ -1144,6 +1144,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-06T23:53:15.417Z",
+      "version": "1.0.17",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Create Stuff 'N Additions (Create S&A 1.21.1 V2.1.4b → Create S&A 1.21.1 V2.1.5a)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Create Stuff 'N Additions",
+            "lista": "mods",
+            "clave": "c:466792",
+            "de": "Create S&A 1.21.1 V2.1.4b",
+            "a": "Create S&A 1.21.1 V2.1.5a",
+            "deId": "8664066",
+            "aId": "9968955"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.16",
+            "a": "1.0.17"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-06T23:51:05.219Z",
       "version": "1.0.16",
@@ -3091,34 +3126,6 @@
         "campos": [],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-11-21T02:59:28.874Z",
-      "version": "1.0.0",
-      "author": "Martion000",
-      "resumen": "1 actualizados",
-      "changes": [
-        "~ Create: Loconautics (loconautics-0.1.1BETA.jar → loconautics-0.1.3BETA.jar)"
-      ],
-      "cambios": {
-        "agregados": [],
-        "quitados": [],
-        "actualizados": [
-          {
-            "nombre": "Create: Loconautics",
-            "lista": "mods",
-            "clave": "c:1793084",
-            "de": "loconautics-0.1.1BETA.jar",
-            "a": "loconautics-0.1.3BETA.jar",
-            "deId": "9545733",
-            "aId": "9627028"
-          }
-        ],
-        "campos": [],
-        "extras": null,
-        "cuantos": 1,
         "hayCambios": true
       }
     }
