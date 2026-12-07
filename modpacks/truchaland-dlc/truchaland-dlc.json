@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -725,8 +725,8 @@
     {
       "name": "Create: Deployer API",
       "curseforge_id": 1516421,
-      "version_id": "8803341",
-      "version": "Deployer [0.1.3]"
+      "version_id": "9932508",
+      "version": "Deployer [1.1.0]"
     },
     {
       "name": "Create: Fishery Industry",
@@ -1144,6 +1144,41 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-07T00:03:56.772Z",
+      "version": "1.0.22",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Create: Deployer API (Deployer [0.1.3] → Deployer [1.1.0])"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Create: Deployer API",
+            "lista": "mods",
+            "clave": "c:1516421",
+            "de": "Deployer [0.1.3]",
+            "a": "Deployer [1.1.0]",
+            "deId": "8803341",
+            "aId": "9932508"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.21",
+            "a": "1.0.22"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-07T00:03:17.434Z",
       "version": "1.0.21",
@@ -3124,51 +3159,6 @@
         ],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-02T08:24:30.964Z",
-      "version": "1.0.2",
-      "author": "Martion000",
-      "resumen": "2 actualizados",
-      "changes": [
-        "~ Let it Walk! (let_it_walk-0.1.5.jar → let_it_walk-1.0.0.jar)",
-        "~ Create: Loconautics (loconautics-0.1.3BETA.jar → loconautics-0.1.4BETA.jar)"
-      ],
-      "cambios": {
-        "agregados": [],
-        "quitados": [],
-        "actualizados": [
-          {
-            "nombre": "Let it Walk!",
-            "lista": "mods",
-            "clave": "c:1780503",
-            "de": "let_it_walk-0.1.5.jar",
-            "a": "let_it_walk-1.0.0.jar",
-            "deId": "9540966",
-            "aId": "9867986"
-          },
-          {
-            "nombre": "Create: Loconautics",
-            "lista": "mods",
-            "clave": "c:1793084",
-            "de": "loconautics-0.1.3BETA.jar",
-            "a": "loconautics-0.1.4BETA.jar",
-            "deId": "9627028",
-            "aId": "9821427"
-          }
-        ],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.1",
-            "a": "1.0.2"
-          }
-        ],
-        "extras": null,
-        "cuantos": 3,
         "hayCambios": true
       }
     }
