@@ -1,7 +1,7 @@
 {
   "id": "1-21-1-neoforge",
   "name": "1.21.1 Neoforge",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -42,6 +42,12 @@
       "curseforge_id": 263420,
       "version_id": "9067173",
       "version": "xaerominimap-neoforge-1.21.1-26.6.0.jar"
+    },
+    {
+      "name": "Create: Copycats+",
+      "curseforge_id": 968398,
+      "version_id": "9504789",
+      "version": "copycats-3.0.11+mc.1.21.1-neoforge"
     }
   ],
   "shaders": [
@@ -59,6 +65,37 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-07T22:26:45.415Z",
+      "version": "1.0.3",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Create: Copycats+"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Create: Copycats+",
+            "lista": "mods",
+            "clave": "c:968398"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.2",
+            "a": "1.0.3"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-07T19:35:20.845Z",
       "version": "1.0.2",
