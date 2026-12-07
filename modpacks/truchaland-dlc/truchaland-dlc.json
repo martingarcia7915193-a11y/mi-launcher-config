@@ -1,7 +1,7 @@
 {
   "id": "truchaland-dlc",
   "name": "Truchaland DLC",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -509,8 +509,8 @@
     {
       "name": "Create: FluidLogistics",
       "curseforge_id": 1475079,
-      "version_id": "9018465",
-      "version": "Create: FluidLogistic 1.3.1"
+      "version_id": "9712748",
+      "version": "Create: FluidLogistic 1.3.3"
     },
     {
       "name": "Create: Rock & Stone",
@@ -719,8 +719,8 @@
     {
       "name": "Create: Extra Gauges",
       "curseforge_id": 1263228,
-      "version_id": "8803538",
-      "version": "Create: Extra Gauges [2.1.3]"
+      "version_id": "9859888",
+      "version": "Create: Extra Gauges [2.2.0]"
     },
     {
       "name": "Create: Deployer API",
@@ -1144,6 +1144,51 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-07T00:03:17.434Z",
+      "version": "1.0.21",
+      "author": "Martion000",
+      "resumen": "2 actualizados",
+      "changes": [
+        "~ Create: FluidLogistics (Create: FluidLogistic 1.3.1 → Create: FluidLogistic 1.3.3)",
+        "~ Create: Extra Gauges (Create: Extra Gauges [2.1.3] → Create: Extra Gauges [2.2.0])"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Create: FluidLogistics",
+            "lista": "mods",
+            "clave": "c:1475079",
+            "de": "Create: FluidLogistic 1.3.1",
+            "a": "Create: FluidLogistic 1.3.3",
+            "deId": "9018465",
+            "aId": "9712748"
+          },
+          {
+            "nombre": "Create: Extra Gauges",
+            "lista": "mods",
+            "clave": "c:1263228",
+            "de": "Create: Extra Gauges [2.1.3]",
+            "a": "Create: Extra Gauges [2.2.0]",
+            "deId": "8803538",
+            "aId": "9859888"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.20",
+            "a": "1.0.21"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-07T00:02:38.456Z",
       "version": "1.0.20",
@@ -3124,35 +3169,6 @@
         ],
         "extras": null,
         "cuantos": 3,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-01T21:19:57.790Z",
-      "version": "1.0.1",
-      "author": "Martion000",
-      "resumen": "configs",
-      "changes": [
-        "~ Configs actualizados"
-      ],
-      "cambios": {
-        "agregados": [],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.0",
-            "a": "1.0.1"
-          }
-        ],
-        "extras": {
-          "de": 1,
-          "a": 2,
-          "primeraVez": false
-        },
-        "cuantos": 2,
         "hayCambios": true
       }
     }
