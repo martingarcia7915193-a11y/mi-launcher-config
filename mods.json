@@ -161,6 +161,31 @@
           "donde": "github"
         }
       ]
+    },
+    {
+      "id": "copycats",
+      "nombre": "Create: Copycats+ (FC 26.3 port)",
+      "descripcion": "All the copycats you've ever wanted, combined into a single mod!\n\nUnofficial port to Minecraft 26.3 for the FC fork of Create, for personal use only.",
+      "autor": "Lysine, Bennyboy1695, Redcat_XVIII",
+      "creado": "2026-12-08T18:10:51.7467687Z",
+      "versiones": [
+        {
+          "id": "3.0.11-fc.1-neoforge-26.3",
+          "version": "3.0.11-fc.1",
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "neoforge"
+          ],
+          "archivo": "copycats-fc-26.3-3.0.11-fc.1.jar",
+          "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/mi-launcher-config/main/mods/copycats/3.0.11-fc.1-neoforge-26.3/copycats-fc-26.3-3.0.11-fc.1.jar",
+          "sha1": "855ff9046d189fddd049dbef8d960df68947ffad",
+          "tamaño": 1251534,
+          "fecha": "2026-12-08T18:10:51.7467687Z",
+          "donde": "github"
+        }
+      ]
     }
   ]
 }
