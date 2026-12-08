@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -128,9 +128,58 @@
       "arkadia_id": "copycats",
       "hash": "855ff9046d189fddd049dbef8d960df68947ffad",
       "tamaño": 1251534
+    },
+    {
+      "name": "Just Enough Resources (JER)",
+      "curseforge_id": 240630,
+      "version_id": "9452610",
+      "version": "JustEnoughResources-NeoForge-26.3-1.11.0.64.jar"
+    },
+    {
+      "name": "Just Enough Professions (JEP)",
+      "curseforge_id": 417645,
+      "version_id": "8906959",
+      "version": "JustEnoughProfessions-neoforge-26.3-130.0.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T18:31:54.765Z",
+      "version": "1.0.23",
+      "author": "Martion000",
+      "resumen": "+2",
+      "changes": [
+        "+ Just Enough Resources (JER)",
+        "+ Just Enough Professions (JEP)"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Just Enough Resources (JER)",
+            "lista": "mods",
+            "clave": "c:240630"
+          },
+          {
+            "nombre": "Just Enough Professions (JEP)",
+            "lista": "mods",
+            "clave": "c:417645"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.22",
+            "a": "1.0.23"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T18:12:00.738Z",
       "version": "1.0.22",
@@ -799,41 +848,6 @@
             "nombre": "versión del modpack",
             "de": "1.0.3",
             "a": "1.0.4"
-          }
-        ],
-        "extras": null,
-        "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-04T11:30:21.579Z",
-      "version": "1.0.3",
-      "author": "Martion000",
-      "resumen": "1 actualizados",
-      "changes": [
-        "~ Sodium (Sodium 0.9.3 for NeoForge 26.3 → Sodium 0.9.4-beta.2 for NeoForge 26.3)"
-      ],
-      "cambios": {
-        "agregados": [],
-        "quitados": [],
-        "actualizados": [
-          {
-            "nombre": "Sodium",
-            "lista": "mods",
-            "clave": "c:394468",
-            "de": "Sodium 0.9.3 for NeoForge 26.3",
-            "a": "Sodium 0.9.4-beta.2 for NeoForge 26.3",
-            "deId": "9737188",
-            "aId": "9799919"
-          }
-        ],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.2",
-            "a": "1.0.3"
           }
         ],
         "extras": null,
