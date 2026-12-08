@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -70,9 +70,70 @@
       "curseforge_id": 317780,
       "version_id": "9323221",
       "version": "xaeroworldmap-neoforge-26.3-1.47.2.jar"
+    },
+    {
+      "name": "Iris Shaders",
+      "modrinth_id": "YL57xq9U",
+      "version_id": "FXnlSFOS",
+      "version": "1.12.3+26.3-neoforge"
+    },
+    {
+      "name": "Sodium",
+      "modrinth_id": "AANobbMI",
+      "version_id": "2R9btaY6",
+      "version": "mc26.3-0.9.3-neoforge"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T00:17:00.707Z",
+      "version": "1.0.17",
+      "author": "Martion000",
+      "resumen": "+4",
+      "changes": [
+        "+ Iris Shaders",
+        "+ Sodium",
+        "+ Complementary Shaders - Reimagined",
+        "+ Complementary Shaders - Unbound"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Iris Shaders",
+            "lista": "mods",
+            "clave": "m:YL57xq9U"
+          },
+          {
+            "nombre": "Sodium",
+            "lista": "mods",
+            "clave": "m:AANobbMI"
+          },
+          {
+            "nombre": "Complementary Shaders - Reimagined",
+            "lista": "shaders",
+            "clave": "m:HVnmMxH1"
+          },
+          {
+            "nombre": "Complementary Shaders - Unbound",
+            "lista": "shaders",
+            "clave": "m:R6NEzAwj"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.16",
+            "a": "1.0.17"
+          }
+        ],
+        "extras": null,
+        "cuantos": 5,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T00:14:29.767Z",
       "version": "1.0.16",
@@ -744,6 +805,18 @@
       "curseforge_id": 678384,
       "version_id": "9404497",
       "version": "Solas Shader V3.9"
+    },
+    {
+      "name": "Complementary Shaders - Reimagined",
+      "modrinth_id": "HVnmMxH1",
+      "version_id": "fokAwHpM",
+      "version": "r5.10.1"
+    },
+    {
+      "name": "Complementary Shaders - Unbound",
+      "modrinth_id": "R6NEzAwj",
+      "version_id": "6R8q1g3h",
+      "version": "r5.10.1"
     }
   ],
   "icon": "https://mcserv.org/uploads/blog/1774283122691-vanilla10.webp"
