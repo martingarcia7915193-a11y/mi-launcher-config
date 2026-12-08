@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -106,9 +106,46 @@
       "curseforge_id": 1264423,
       "version_id": "9134480",
       "version": "baguettelib-26.3-NeoForge-2.0.8.jar"
+    },
+    {
+      "name": "Jade 🔍",
+      "curseforge_id": 324717,
+      "version_id": "9042207",
+      "version": "[NeoForge 26.3.X] 26.3.5"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T00:56:17.519Z",
+      "version": "1.0.19",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Jade 🔍"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Jade 🔍",
+            "lista": "mods",
+            "clave": "c:324717"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.18",
+            "a": "1.0.19"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T00:33:59.557Z",
       "version": "1.0.18",
