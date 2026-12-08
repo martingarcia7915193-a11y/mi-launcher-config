@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -48,16 +48,6 @@
       "curseforge_id": 394468,
       "version_id": "9485042",
       "version": "Sodium 0.9.3-beta.3 for NeoForge 26.3"
-    },
-    {
-      "name": "Create FORK 26.3",
-      "version_id": "6.0.10-fc.1-neoforge-26.3",
-      "version": "6.0.10-fc.1",
-      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/mi-launcher-config/main/mods/create/6.0.10-fc.1-neoforge-26.3/create-fc-26.3-6.0.10-fc.1.jar",
-      "nombreArchivo": "create-fc-26.3-6.0.10-fc.1.jar",
-      "arkadia_id": "create",
-      "hash": "7a4030869538fde38bced3f48003815d4b46db64",
-      "tamaño": 19613667
     },
     {
       "name": "Xaero's Minimap",
@@ -121,6 +111,37 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T18:11:18.982Z",
+      "version": "1.0.21",
+      "author": "Martion000",
+      "resumen": "−1",
+      "changes": [
+        "− Create FORK 26.3"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [
+          {
+            "nombre": "Create FORK 26.3",
+            "lista": "mods",
+            "clave": "a:create"
+          }
+        ],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.20",
+            "a": "1.0.21"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T01:01:09.770Z",
       "version": "1.0.20",
@@ -829,79 +850,6 @@
             "nombre": "versión del modpack",
             "de": "1.0.1",
             "a": "1.0.2"
-          }
-        ],
-        "extras": null,
-        "cuantos": 9,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-04T11:25:03.589Z",
-      "version": "1.0.1",
-      "author": "Martion000",
-      "resumen": "+8",
-      "changes": [
-        "+ Just Enough Items (JEI)",
-        "+ MezzConfig",
-        "+ Mouse Tweaks",
-        "+ AppleSkin",
-        "+ Controlling",
-        "+ Searchables",
-        "+ Sodium",
-        "+ Distant Horizons: A Level of Detail mod"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Just Enough Items (JEI)",
-            "lista": "mods",
-            "clave": "c:238222"
-          },
-          {
-            "nombre": "MezzConfig",
-            "lista": "mods",
-            "clave": "c:1689768"
-          },
-          {
-            "nombre": "Mouse Tweaks",
-            "lista": "mods",
-            "clave": "c:60089"
-          },
-          {
-            "nombre": "AppleSkin",
-            "lista": "mods",
-            "clave": "c:248787"
-          },
-          {
-            "nombre": "Controlling",
-            "lista": "mods",
-            "clave": "c:250398"
-          },
-          {
-            "nombre": "Searchables",
-            "lista": "mods",
-            "clave": "c:858542"
-          },
-          {
-            "nombre": "Sodium",
-            "lista": "mods",
-            "clave": "c:394468"
-          },
-          {
-            "nombre": "Distant Horizons: A Level of Detail mod",
-            "lista": "mods",
-            "clave": "c:508933"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.0",
-            "a": "1.0.1"
           }
         ],
         "extras": null,
