@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -48,9 +48,50 @@
       "curseforge_id": 394468,
       "version_id": "9485042",
       "version": "Sodium 0.9.3-beta.3 for NeoForge 26.3"
+    },
+    {
+      "name": "Create FORK 26.3",
+      "version_id": "6.0.10-fc.1-neoforge-26.3",
+      "version": "6.0.10-fc.1",
+      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/mi-launcher-config/main/mods/create/6.0.10-fc.1-neoforge-26.3/create-fc-26.3-6.0.10-fc.1.jar",
+      "nombreArchivo": "create-fc-26.3-6.0.10-fc.1.jar",
+      "arkadia_id": "create",
+      "hash": "7a4030869538fde38bced3f48003815d4b46db64",
+      "tamaño": 19613667
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T00:14:10.378Z",
+      "version": "1.0.15",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Create FORK 26.3"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Create FORK 26.3",
+            "lista": "mods",
+            "clave": "a:create"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.14",
+            "a": "1.0.15"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-07T18:23:52.342Z",
       "version": "1.0.14",
