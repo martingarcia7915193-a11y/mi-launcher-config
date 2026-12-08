@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -112,9 +112,46 @@
       "curseforge_id": 324717,
       "version_id": "9042207",
       "version": "[NeoForge 26.3.X] 26.3.5"
+    },
+    {
+      "name": "Trade Cycling",
+      "curseforge_id": 570431,
+      "version_id": "9155645",
+      "version": "[NEOFORGE][26.3] Trade Cycling 1.0.23+26.3"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T01:01:09.770Z",
+      "version": "1.0.20",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Trade Cycling"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Trade Cycling",
+            "lista": "mods",
+            "clave": "c:570431"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.19",
+            "a": "1.0.20"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T00:56:17.519Z",
       "version": "1.0.19",
