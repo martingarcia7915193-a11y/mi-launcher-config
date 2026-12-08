@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -58,9 +58,58 @@
       "arkadia_id": "create",
       "hash": "7a4030869538fde38bced3f48003815d4b46db64",
       "tamaño": 19613667
+    },
+    {
+      "name": "Xaero's Minimap",
+      "curseforge_id": 263420,
+      "version_id": "9323154",
+      "version": "xaerominimap-neoforge-26.3-26.6.2.jar"
+    },
+    {
+      "name": "Xaero's World Map",
+      "curseforge_id": 317780,
+      "version_id": "9323221",
+      "version": "xaeroworldmap-neoforge-26.3-1.47.2.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T00:14:29.767Z",
+      "version": "1.0.16",
+      "author": "Martion000",
+      "resumen": "+2",
+      "changes": [
+        "+ Xaero's Minimap",
+        "+ Xaero's World Map"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Xaero's Minimap",
+            "lista": "mods",
+            "clave": "c:263420"
+          },
+          {
+            "nombre": "Xaero's World Map",
+            "lista": "mods",
+            "clave": "c:317780"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.15",
+            "a": "1.0.16"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T00:14:10.378Z",
       "version": "1.0.15",
