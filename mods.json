@@ -123,11 +123,27 @@
     },
     {
       "id": "create",
-      "nombre": "Create FORK 26.3",
+      "nombre": "Create (FC 26.3 port)",
       "descripcion": "Technology that empowers the player.\\n\\nUnofficial port of Create to Minecraft 26.3 (FC fork).",
-      "autor": "martion",
+      "autor": "simibubi",
       "creado": "2026-12-08T00:13:46.886294Z",
       "versiones": [
+        {
+          "id": "6.0.10-fc.2-neoforge-26.3",
+          "version": "6.0.10-fc.2",
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "neoforge"
+          ],
+          "archivo": "create-fc-26.3-6.0.10-fc.2.jar",
+          "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/mi-launcher-config/main/mods/create/6.0.10-fc.2-neoforge-26.3/create-fc-26.3-6.0.10-fc.2.jar",
+          "sha1": "f2a21c74c3c221eebf1138e950abf70ae4a65a75",
+          "tamaño": 19621360,
+          "fecha": "2026-12-08T18:10:29.9692141Z",
+          "donde": "github"
+        },
         {
           "id": "6.0.10-fc.1-neoforge-26.3",
           "version": "6.0.10-fc.1",
