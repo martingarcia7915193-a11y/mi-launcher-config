@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -82,9 +82,82 @@
       "modrinth_id": "AANobbMI",
       "version_id": "2R9btaY6",
       "version": "mc26.3-0.9.3-neoforge"
+    },
+    {
+      "name": "Corpse",
+      "curseforge_id": 316582,
+      "version_id": "9289341",
+      "version": "[NEOFORGE][26.3] Corpse 1.1.22+26.3"
+    },
+    {
+      "name": "Corpse x Curios API Compat",
+      "curseforge_id": 1138130,
+      "version_id": "9541630",
+      "version": "corpsecurioscompat-26.3-NeoForge-4.2.1.jar"
+    },
+    {
+      "name": "Curios API",
+      "curseforge_id": 309927,
+      "version_id": "9822276",
+      "version": "curios-neoforge-17.0.2-26.3.jar"
+    },
+    {
+      "name": "BaguetteLib",
+      "curseforge_id": 1264423,
+      "version_id": "9134480",
+      "version": "baguettelib-26.3-NeoForge-2.0.8.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T00:33:59.557Z",
+      "version": "1.0.18",
+      "author": "Martion000",
+      "resumen": "+4",
+      "changes": [
+        "+ Corpse",
+        "+ Corpse x Curios API Compat",
+        "+ Curios API",
+        "+ BaguetteLib"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Corpse",
+            "lista": "mods",
+            "clave": "c:316582"
+          },
+          {
+            "nombre": "Corpse x Curios API Compat",
+            "lista": "mods",
+            "clave": "c:1138130"
+          },
+          {
+            "nombre": "Curios API",
+            "lista": "mods",
+            "clave": "c:309927"
+          },
+          {
+            "nombre": "BaguetteLib",
+            "lista": "mods",
+            "clave": "c:1264423"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.17",
+            "a": "1.0.18"
+          }
+        ],
+        "extras": null,
+        "cuantos": 5,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T00:17:00.707Z",
       "version": "1.0.17",
