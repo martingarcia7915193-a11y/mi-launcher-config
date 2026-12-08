@@ -1,7 +1,7 @@
 {
   "id": "26-3-neoforge",
   "name": "26.3 Neoforge",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "minecraft_version": "26.3",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -108,9 +108,66 @@
       "curseforge_id": 570431,
       "version_id": "9155645",
       "version": "[NEOFORGE][26.3] Trade Cycling 1.0.23+26.3"
+    },
+    {
+      "name": "Create (FC 26.3 port)",
+      "version_id": "6.0.10-fc.2-neoforge-26.3",
+      "version": "6.0.10-fc.2",
+      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/mi-launcher-config/main/mods/create/6.0.10-fc.2-neoforge-26.3/create-fc-26.3-6.0.10-fc.2.jar",
+      "nombreArchivo": "create-fc-26.3-6.0.10-fc.2.jar",
+      "arkadia_id": "create",
+      "hash": "f2a21c74c3c221eebf1138e950abf70ae4a65a75",
+      "tamaño": 19621360
+    },
+    {
+      "name": "Create: Copycats+ (FC 26.3 port)",
+      "version_id": "3.0.11-fc.1-neoforge-26.3",
+      "version": "3.0.11-fc.1",
+      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/mi-launcher-config/main/mods/copycats/3.0.11-fc.1-neoforge-26.3/copycats-fc-26.3-3.0.11-fc.1.jar",
+      "nombreArchivo": "copycats-fc-26.3-3.0.11-fc.1.jar",
+      "arkadia_id": "copycats",
+      "hash": "855ff9046d189fddd049dbef8d960df68947ffad",
+      "tamaño": 1251534
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-08T18:12:00.738Z",
+      "version": "1.0.22",
+      "author": "Martion000",
+      "resumen": "+2",
+      "changes": [
+        "+ Create (FC 26.3 port)",
+        "+ Create: Copycats+ (FC 26.3 port)"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Create (FC 26.3 port)",
+            "lista": "mods",
+            "clave": "a:create"
+          },
+          {
+            "nombre": "Create: Copycats+ (FC 26.3 port)",
+            "lista": "mods",
+            "clave": "a:copycats"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.21",
+            "a": "1.0.22"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-08T18:11:18.982Z",
       "version": "1.0.21",
@@ -781,79 +838,6 @@
         ],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-04T11:27:18.798Z",
-      "version": "1.0.2",
-      "author": "Martion000",
-      "resumen": "+8",
-      "changes": [
-        "+ Iris Shaders",
-        "+ Complementary Shaders - Reimagined",
-        "+ Complementary Shaders - Unbound",
-        "+ BSL Shaders",
-        "+ MakeUp - Ultra Fast | Shaders",
-        "+ Sildur's Vibrant shaders",
-        "+ Bliss Shaders",
-        "+ Solas Shader"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Iris Shaders",
-            "lista": "mods",
-            "clave": "c:455508"
-          },
-          {
-            "nombre": "Complementary Shaders - Reimagined",
-            "lista": "shaders",
-            "clave": "c:627557"
-          },
-          {
-            "nombre": "Complementary Shaders - Unbound",
-            "lista": "shaders",
-            "clave": "c:385587"
-          },
-          {
-            "nombre": "BSL Shaders",
-            "lista": "shaders",
-            "clave": "c:322506"
-          },
-          {
-            "nombre": "MakeUp - Ultra Fast | Shaders",
-            "lista": "shaders",
-            "clave": "c:431203"
-          },
-          {
-            "nombre": "Sildur's Vibrant shaders",
-            "lista": "shaders",
-            "clave": "c:544096"
-          },
-          {
-            "nombre": "Bliss Shaders",
-            "lista": "shaders",
-            "clave": "c:610844"
-          },
-          {
-            "nombre": "Solas Shader",
-            "lista": "shaders",
-            "clave": "c:678384"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.1",
-            "a": "1.0.2"
-          }
-        ],
-        "extras": null,
-        "cuantos": 9,
         "hayCambios": true
       }
     }
