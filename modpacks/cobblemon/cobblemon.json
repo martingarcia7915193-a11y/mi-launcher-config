@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -170,9 +170,58 @@
       "curseforge_id": 1748961,
       "version_id": "10270499",
       "version": "Diorama 0.14.0 for NeoForge 1.21.1"
+    },
+    {
+      "name": "Catch Indicator [Cobblemon Addon]",
+      "curseforge_id": 1431831,
+      "version_id": "10043949",
+      "version": " Catch Indicator v3.2"
+    },
+    {
+      "name": "OS Cobblemon Library",
+      "curseforge_id": 1698981,
+      "version_id": "9968344",
+      "version": "OS Cobblemon Library v1.7.1"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:31:13.973Z",
+      "version": "1.0.7",
+      "author": "Martion000",
+      "resumen": "+2",
+      "changes": [
+        "+ Catch Indicator [Cobblemon Addon]",
+        "+ OS Cobblemon Library"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Catch Indicator [Cobblemon Addon]",
+            "lista": "mods",
+            "clave": "c:1431831"
+          },
+          {
+            "nombre": "OS Cobblemon Library",
+            "lista": "mods",
+            "clave": "c:1698981"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.6",
+            "a": "1.0.7"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:26:40.473Z",
       "version": "1.0.6",
