@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -188,9 +188,70 @@
       "curseforge_id": 348521,
       "version_id": "10271212",
       "version": "[NeoForge 1.21] v15.0.166"
+    },
+    {
+      "name": "Sodium",
+      "curseforge_id": 394468,
+      "version_id": "10139633",
+      "version": "Sodium 0.8.15 for NeoForge 1.21.1"
+    },
+    {
+      "name": "(Sodium) Chloride",
+      "curseforge_id": 931925,
+      "version_id": "10155614",
+      "version": "chloride-2.0.2-NEOFORGE-1.21.1"
+    },
+    {
+      "name": "Better Ping Display",
+      "curseforge_id": 292038,
+      "version_id": "5936660",
+      "version": "BetterPingDisplay-1.21.1-1.1.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:48:33.721Z",
+      "version": "1.0.9",
+      "author": "Martion000",
+      "resumen": "+3",
+      "changes": [
+        "+ Sodium",
+        "+ (Sodium) Chloride",
+        "+ Better Ping Display"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Sodium",
+            "lista": "mods",
+            "clave": "c:394468"
+          },
+          {
+            "nombre": "(Sodium) Chloride",
+            "lista": "mods",
+            "clave": "c:931925"
+          },
+          {
+            "nombre": "Better Ping Display",
+            "lista": "mods",
+            "clave": "c:292038"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.8",
+            "a": "1.0.9"
+          }
+        ],
+        "extras": null,
+        "cuantos": 4,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:32:06.180Z",
       "version": "1.0.8",
