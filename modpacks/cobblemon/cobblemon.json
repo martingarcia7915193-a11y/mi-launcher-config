@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -206,9 +206,46 @@
       "curseforge_id": 292038,
       "version_id": "5936660",
       "version": "BetterPingDisplay-1.21.1-1.1.jar"
+    },
+    {
+      "name": "Cobblemon Catch Rate Display",
+      "curseforge_id": 1450604,
+      "version_id": "9808468",
+      "version": "[NeoForge] v2.12.11"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:55:17.998Z",
+      "version": "1.0.10",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Cobblemon Catch Rate Display"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Cobblemon Catch Rate Display",
+            "lista": "mods",
+            "clave": "c:1450604"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.9",
+            "a": "1.0.10"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:48:33.721Z",
       "version": "1.0.9",
