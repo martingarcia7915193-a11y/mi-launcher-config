@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -116,9 +116,46 @@
       "curseforge_id": 404468,
       "version_id": "9434081",
       "version": "[NEOFORGE][1.21.1] FTB Teams 2101.1.12"
+    },
+    {
+      "name": "Cobblemon Quests Reloaded",
+      "curseforge_id": 1389481,
+      "version_id": "9148242",
+      "version": "cobblemon_quests-reloaded-[1.21.1]-neoforge-2.0.2+1.8.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:11:26.709Z",
+      "version": "1.0.4",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Cobblemon Quests Reloaded"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Cobblemon Quests Reloaded",
+            "lista": "mods",
+            "clave": "c:1389481"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.3",
+            "a": "1.0.4"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:07:58.543Z",
       "version": "1.0.3",
