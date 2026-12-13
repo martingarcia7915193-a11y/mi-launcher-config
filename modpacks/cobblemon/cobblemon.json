@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -182,9 +182,46 @@
       "curseforge_id": 1698981,
       "version_id": "9968344",
       "version": "OS Cobblemon Library v1.7.1"
+    },
+    {
+      "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+      "curseforge_id": 348521,
+      "version_id": "10271212",
+      "version": "[NeoForge 1.21] v15.0.166"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:32:06.180Z",
+      "version": "1.0.8",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Cloth Config API (Fabric/Forge/NeoForge)"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Cloth Config API (Fabric/Forge/NeoForge)",
+            "lista": "mods",
+            "clave": "c:348521"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.7",
+            "a": "1.0.8"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:31:13.973Z",
       "version": "1.0.7",
