@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -122,9 +122,118 @@
       "curseforge_id": 1389481,
       "version_id": "9148242",
       "version": "cobblemon_quests-reloaded-[1.21.1]-neoforge-2.0.2+1.8.jar"
+    },
+    {
+      "name": "Create",
+      "curseforge_id": 328085,
+      "version_id": "7963363",
+      "version": "Create 6.0.10 for mc1.21.1"
+    },
+    {
+      "name": "Create: Numismatics",
+      "curseforge_id": 889722,
+      "version_id": "8745418",
+      "version": "Numismatics 1.1.0 NeoForge 1.21.1"
+    },
+    {
+      "name": "AppleSkin",
+      "curseforge_id": 248787,
+      "version_id": "7854442",
+      "version": "appleskin-neoforge-mc1.21-3.0.9.jar"
+    },
+    {
+      "name": "Controlling",
+      "curseforge_id": 250398,
+      "version_id": "9874881",
+      "version": "Controlling-neoforge-1.21.1-19.0.7.jar"
+    },
+    {
+      "name": "Searchables",
+      "curseforge_id": 858542,
+      "version_id": "5831692",
+      "version": "Searchables-neoforge-1.21.1-1.0.2.jar"
+    },
+    {
+      "name": "Clumps",
+      "curseforge_id": 256717,
+      "version_id": "5623731",
+      "version": "Clumps-neoforge-1.21.1-19.0.0.1.jar"
+    },
+    {
+      "name": "Jade 🔍",
+      "curseforge_id": 324717,
+      "version_id": "8591319",
+      "version": "[NeoForge 1.21.1] 15.10.6"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:19:46.759Z",
+      "version": "1.0.5",
+      "author": "Martion000",
+      "resumen": "+7",
+      "changes": [
+        "+ Create",
+        "+ Create: Numismatics",
+        "+ AppleSkin",
+        "+ Controlling",
+        "+ Searchables",
+        "+ Clumps",
+        "+ Jade 🔍"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Create",
+            "lista": "mods",
+            "clave": "c:328085"
+          },
+          {
+            "nombre": "Create: Numismatics",
+            "lista": "mods",
+            "clave": "c:889722"
+          },
+          {
+            "nombre": "AppleSkin",
+            "lista": "mods",
+            "clave": "c:248787"
+          },
+          {
+            "nombre": "Controlling",
+            "lista": "mods",
+            "clave": "c:250398"
+          },
+          {
+            "nombre": "Searchables",
+            "lista": "mods",
+            "clave": "c:858542"
+          },
+          {
+            "nombre": "Clumps",
+            "lista": "mods",
+            "clave": "c:256717"
+          },
+          {
+            "nombre": "Jade 🔍",
+            "lista": "mods",
+            "clave": "c:324717"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.4",
+            "a": "1.0.5"
+          }
+        ],
+        "extras": null,
+        "cuantos": 8,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:11:26.709Z",
       "version": "1.0.4",
