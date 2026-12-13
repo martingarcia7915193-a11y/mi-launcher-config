@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -20,9 +20,178 @@
       "curseforge_id": 351264,
       "version_id": "9641139",
       "version": "Kotlin for Forge 5.13.0"
+    },
+    {
+      "name": "EMI",
+      "curseforge_id": 580555,
+      "version_id": "8081408",
+      "version": "emi-1.1.24+1.21.1+neoforge"
+    },
+    {
+      "name": "EMI Loot",
+      "curseforge_id": 681783,
+      "version_id": "9429011",
+      "version": "emi_loot-0.7.10+1.21+neoforge.jar"
+    },
+    {
+      "name": "Fzzy Config",
+      "curseforge_id": 1005914,
+      "version_id": "9326327",
+      "version": "fzzy_config-0.7.7+fix1+1.21+neoforge"
+    },
+    {
+      "name": "Just Enough Archaeology",
+      "curseforge_id": 890755,
+      "version_id": "7768445",
+      "version": "jearchaeology-1.21.1-1.2.0.jar"
+    },
+    {
+      "name": "Just Enough Items (JEI)",
+      "curseforge_id": 238222,
+      "version_id": "9882346",
+      "version": "19.76.1.484 for NeoForge 1.21.1"
+    },
+    {
+      "name": "MezzConfig",
+      "curseforge_id": 1689768,
+      "version_id": "10160440",
+      "version": "MezzConfig 0.7.3 for NeoForge 1.21.1"
+    },
+    {
+      "name": "Just Enough Effect Descriptions (JEED)",
+      "curseforge_id": 532286,
+      "version_id": "9587512",
+      "version": "jeed-1.21-2.3.6-neoforge"
+    },
+    {
+      "name": "Just Enough Breeding (JEBr)",
+      "curseforge_id": 899386,
+      "version_id": "9037421",
+      "version": "justenoughbreeding-neoforge-1.21.1-3.3.1.jar"
+    },
+    {
+      "name": "EMI Enchanting",
+      "curseforge_id": 936713,
+      "version_id": "5733125",
+      "version": "emi_enchanting-0.1.2+1.21+neoforge.jar"
+    },
+    {
+      "name": "EMI Ores",
+      "curseforge_id": 974009,
+      "version_id": "8254306",
+      "version": "emi_ores-1.3+1.21.1+neoforge.jar"
+    },
+    {
+      "name": "EMI professions (EMIP)",
+      "curseforge_id": 1065904,
+      "version_id": "6231426",
+      "version": "EMIProfessions-neoforge-1.21.1-1.0.3.jar"
+    },
+    {
+      "name": "Cobblemon Battle Extras",
+      "curseforge_id": 1396525,
+      "version_id": "9519271",
+      "version": "Cobblemon Battle Extras 1.13.47-NeoForge"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T20:58:02.847Z",
+      "version": "1.0.2",
+      "author": "Martion000",
+      "resumen": "+12",
+      "changes": [
+        "+ EMI",
+        "+ EMI Loot",
+        "+ Fzzy Config",
+        "+ Just Enough Archaeology",
+        "+ Just Enough Items (JEI)",
+        "+ MezzConfig",
+        "+ Just Enough Effect Descriptions (JEED)",
+        "+ Just Enough Breeding (JEBr)",
+        "+ EMI Enchanting",
+        "+ EMI Ores",
+        "+ EMI professions (EMIP)",
+        "+ Cobblemon Battle Extras"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "EMI",
+            "lista": "mods",
+            "clave": "c:580555"
+          },
+          {
+            "nombre": "EMI Loot",
+            "lista": "mods",
+            "clave": "c:681783"
+          },
+          {
+            "nombre": "Fzzy Config",
+            "lista": "mods",
+            "clave": "c:1005914"
+          },
+          {
+            "nombre": "Just Enough Archaeology",
+            "lista": "mods",
+            "clave": "c:890755"
+          },
+          {
+            "nombre": "Just Enough Items (JEI)",
+            "lista": "mods",
+            "clave": "c:238222"
+          },
+          {
+            "nombre": "MezzConfig",
+            "lista": "mods",
+            "clave": "c:1689768"
+          },
+          {
+            "nombre": "Just Enough Effect Descriptions (JEED)",
+            "lista": "mods",
+            "clave": "c:532286"
+          },
+          {
+            "nombre": "Just Enough Breeding (JEBr)",
+            "lista": "mods",
+            "clave": "c:899386"
+          },
+          {
+            "nombre": "EMI Enchanting",
+            "lista": "mods",
+            "clave": "c:936713"
+          },
+          {
+            "nombre": "EMI Ores",
+            "lista": "mods",
+            "clave": "c:974009"
+          },
+          {
+            "nombre": "EMI professions (EMIP)",
+            "lista": "mods",
+            "clave": "c:1065904"
+          },
+          {
+            "nombre": "Cobblemon Battle Extras",
+            "lista": "mods",
+            "clave": "c:1396525"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.1",
+            "a": "1.0.2"
+          }
+        ],
+        "extras": null,
+        "cuantos": 13,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T20:43:29.077Z",
       "version": "1.0.1",
