@@ -1,11 +1,64 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
   "modloader_version": "21.1.268",
   "icon": "https://media.forgecdn.net/avatars/thumbnails/620/286/256/256/638008832892634916.png",
-  "banner": "https://gitlab.com/cable-mc/cobblemon-assets/-/raw/master/graphics/cobblemon_golurk_banner.png"
+  "banner": "https://gitlab.com/cable-mc/cobblemon-assets/-/raw/master/graphics/cobblemon_golurk_banner.png",
+  "mods": [
+    {
+      "name": "Cobblemon",
+      "curseforge_id": 687131,
+      "version_id": "9341850",
+      "version": "Cobblemon v1.8.4 ~ NeoForge"
+    },
+    {
+      "name": "Kotlin for Forge",
+      "curseforge_id": 351264,
+      "version_id": "9641139",
+      "version": "Kotlin for Forge 5.13.0"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-13T20:43:29.077Z",
+      "version": "1.0.1",
+      "author": "Martion000",
+      "resumen": "+2",
+      "changes": [
+        "+ Cobblemon",
+        "+ Kotlin for Forge"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Cobblemon",
+            "lista": "mods",
+            "clave": "c:687131"
+          },
+          {
+            "nombre": "Kotlin for Forge",
+            "lista": "mods",
+            "clave": "c:351264"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.0",
+            "a": "1.0.1"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    }
+  ]
 }
