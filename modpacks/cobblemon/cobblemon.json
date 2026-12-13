@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -212,9 +212,46 @@
       "curseforge_id": 1450604,
       "version_id": "9808468",
       "version": "[NeoForge] v2.12.11"
+    },
+    {
+      "name": "Cobblemon PokeNav",
+      "curseforge_id": 976014,
+      "version_id": "9958488",
+      "version": "Cobblenav 2.4.4"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T22:10:18.376Z",
+      "version": "1.0.11",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Cobblemon PokeNav"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Cobblemon PokeNav",
+            "lista": "mods",
+            "clave": "c:976014"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.10",
+            "a": "1.0.11"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:55:17.998Z",
       "version": "1.0.10",
