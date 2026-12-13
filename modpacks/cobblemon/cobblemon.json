@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -92,9 +92,82 @@
       "curseforge_id": 1396525,
       "version_id": "9519271",
       "version": "Cobblemon Battle Extras 1.13.47-NeoForge"
+    },
+    {
+      "name": "FTB Library (NeoForge)",
+      "curseforge_id": 404465,
+      "version_id": "10116940",
+      "version": "[NEOFORGE][1.21.1] FTB Library 2101.1.41"
+    },
+    {
+      "name": "Architectury API",
+      "curseforge_id": 419699,
+      "version_id": "9608861",
+      "version": "[NeoForge 1.21] v13.0.12"
+    },
+    {
+      "name": "FTB Quests (NeoForge)",
+      "curseforge_id": 289412,
+      "version_id": "10134835",
+      "version": "[NEOFORGE][1.21.1] FTB Quests 2101.1.41"
+    },
+    {
+      "name": "FTB Teams (NeoForge)",
+      "curseforge_id": 404468,
+      "version_id": "9434081",
+      "version": "[NEOFORGE][1.21.1] FTB Teams 2101.1.12"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:07:58.543Z",
+      "version": "1.0.3",
+      "author": "Martion000",
+      "resumen": "+4",
+      "changes": [
+        "+ FTB Library (NeoForge)",
+        "+ Architectury API",
+        "+ FTB Quests (NeoForge)",
+        "+ FTB Teams (NeoForge)"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "FTB Library (NeoForge)",
+            "lista": "mods",
+            "clave": "c:404465"
+          },
+          {
+            "nombre": "Architectury API",
+            "lista": "mods",
+            "clave": "c:419699"
+          },
+          {
+            "nombre": "FTB Quests (NeoForge)",
+            "lista": "mods",
+            "clave": "c:289412"
+          },
+          {
+            "nombre": "FTB Teams (NeoForge)",
+            "lista": "mods",
+            "clave": "c:404468"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.2",
+            "a": "1.0.3"
+          }
+        ],
+        "extras": null,
+        "cuantos": 5,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T20:58:02.847Z",
       "version": "1.0.2",
