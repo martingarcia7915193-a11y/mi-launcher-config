@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -164,9 +164,46 @@
       "curseforge_id": 324717,
       "version_id": "8591319",
       "version": "[NeoForge 1.21.1] 15.10.6"
+    },
+    {
+      "name": "Diorama",
+      "curseforge_id": 1748961,
+      "version_id": "10270499",
+      "version": "Diorama 0.14.0 for NeoForge 1.21.1"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13T21:26:40.473Z",
+      "version": "1.0.6",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Diorama"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Diorama",
+            "lista": "mods",
+            "clave": "c:1748961"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.5",
+            "a": "1.0.6"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-13T21:19:46.759Z",
       "version": "1.0.5",
