@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -374,9 +374,100 @@
       "curseforge_id": 913400,
       "version_id": "8845840",
       "version": "cobblemonintegrations-neoforge-1.21.1-1.1.8.jar"
+    },
+    {
+      "name": "Lootr (Forge & NeoForge)",
+      "curseforge_id": 361276,
+      "version_id": "8968561",
+      "version": "lootr-neoforge-1.21.1-1.11.38.127"
+    },
+    {
+      "name": "KubeJS",
+      "curseforge_id": 238086,
+      "version_id": "9396059",
+      "version": "KubeJS NeoForge 2101.7.2-build.381"
+    },
+    {
+      "name": "Rhino",
+      "curseforge_id": 416294,
+      "version_id": "8463898",
+      "version": "Rhino 2101.2.8-build.91"
+    },
+    {
+      "name": "Better Advanced Tooltips",
+      "curseforge_id": 1637623,
+      "version_id": "8576077",
+      "version": "better-advanced-tooltips-2101.1.0-build.5.jar"
+    }
+  ],
+  "extras_version": 1,
+  "extras_files": [
+    {
+      "path": "config/rctmod-server.toml",
+      "sha": "4293c59d83f703d0f985b15cadb6f1cb3c76d07c",
+      "size": 8814
+    },
+    {
+      "path": "kubejs/server_scripts/tope_de_nivel.js",
+      "sha": "58b35fc8ff2e165f950f9ae3740e8c8723776f2d",
+      "size": 4432
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T03:49:07.282Z",
+      "version": "1.0.17",
+      "author": "Martion000",
+      "resumen": "+4 · configs",
+      "changes": [
+        "+ Lootr (Forge & NeoForge)",
+        "+ KubeJS",
+        "+ Rhino",
+        "+ Better Advanced Tooltips",
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Lootr (Forge & NeoForge)",
+            "lista": "mods",
+            "clave": "c:361276"
+          },
+          {
+            "nombre": "KubeJS",
+            "lista": "mods",
+            "clave": "c:238086"
+          },
+          {
+            "nombre": "Rhino",
+            "lista": "mods",
+            "clave": "c:416294"
+          },
+          {
+            "nombre": "Better Advanced Tooltips",
+            "lista": "mods",
+            "clave": "c:1637623"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.16",
+            "a": "1.0.17"
+          }
+        ],
+        "extras": {
+          "de": null,
+          "a": 1,
+          "primeraVez": true
+        },
+        "cuantos": 6,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T03:02:54.467Z",
       "version": "1.0.16",
