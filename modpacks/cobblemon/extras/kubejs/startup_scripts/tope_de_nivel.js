@@ -32,7 +32,7 @@ const McTexto = Java.loadClass('net.minecraft.network.chat.Component')
 function topeDe(player) {
   if (SIN_TOPE_EN_CREATIVO && player.isCreative()) return 100
   let tope = TOPE_INICIAL
-  const tags = player.getTags()
+  let tags = player.getTags()
   for (let medalla in TOPES) {
     if (tags.contains(medalla) && TOPES[medalla] > tope) tope = TOPES[medalla]
   }
@@ -40,8 +40,8 @@ function topeDe(player) {
 }
 
 function medallasDe(player) {
-  const tags = player.getTags()
-  const tiene = []
+  let tags = player.getTags()
+  let tiene = []
   for (let medalla in TOPES) {
     if (tags.contains(medalla)) tiene.push(medalla)
   }
@@ -54,22 +54,22 @@ function avisar(player, texto) {
 
 // Experiencia: frena en el tope.
 function alGanarExperiencia(event) {
-  const pokemon = event.getPokemon()
-  const player = pokemon.getOwnerPlayer()
+  let pokemon = event.getPokemon()
+  let player = pokemon.getOwnerPlayer()
   if (player == null) return
-  const tope = topeDe(player)
+  let tope = topeDe(player)
   if (pokemon.getLevel() >= tope) {
     event.cancel()
     return
   }
-  const hastaElTope = pokemon.getExperienceGroup().getExperience(tope) - pokemon.getExperience()
+  let hastaElTope = pokemon.getExperienceGroup().getExperience(tope) - pokemon.getExperience()
   if (event.getExperience() > hastaElTope) event.setExperience(Math.max(0, hastaElTope))
 }
 
 // Caramelos de experiencia: no se usan en un Pokémon que ya está en el tope.
 function alUsarCaramelo(event) {
-  const player = event.getPlayer()
-  const tope = topeDe(player)
+  let player = event.getPlayer()
+  let tope = topeDe(player)
   if (event.getPokemon().getLevel() >= tope) {
     event.cancel()
     avisar(player, '§cTu tope de nivel es ' + tope + '. Conseguí la próxima medalla para subirlo.')
@@ -78,18 +78,18 @@ function alUsarCaramelo(event) {
 
 // Combates: nadie entra con un Pokémon por encima de su tope.
 function alEmpezarCombate(event) {
-  const battle = event.getBattle()
+  let battle = event.getBattle()
   if (battle.isPvW() && !BLOQUEAR_SALVAJES) return
-  const CobMod = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
-  const jugadores = battle.getPlayers()
+  let CobMod = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
+  let jugadores = battle.getPlayers()
   for (let i = 0; i < jugadores.size(); i++) {
-    const player = jugadores.get(i)
-    const tope = topeDe(player)
-    const equipo = CobMod.INSTANCE.getStorage().getParty(player).toGappyList()
+    let player = jugadores.get(i)
+    let tope = topeDe(player)
+    let equipo = CobMod.INSTANCE.getStorage().getParty(player).toGappyList()
     for (let j = 0; j < equipo.size(); j++) {
-      const pokemon = equipo.get(j)
+      let pokemon = equipo.get(j)
       if (pokemon == null || pokemon.getLevel() <= tope) continue
-      const texto = 'Tu ' + pokemon.getDisplayName(false).getString() + ' (nivel ' + pokemon.getLevel() +
+      let texto = 'Tu ' + pokemon.getDisplayName(false).getString() + ' (nivel ' + pokemon.getLevel() +
         ') supera tu tope de nivel (' + tope + '). Guardalo en el PC o conseguí la próxima medalla.'
       event.setReason(McTexto.literal(texto))
       event.cancel()
@@ -112,7 +112,7 @@ global.topeNivel = {
 // Los oyentes se ponen una sola vez por partida (los eventos de Cobblemon duran todo el juego).
 if (!global.topeNivelOyentes) {
   global.topeNivelOyentes = true
-  const CobEventos = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
+  let CobEventos = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
   CobEventos.EXPERIENCE_GAINED_EVENT_PRE.subscribe(event => global.topeNivel.alGanarExperiencia(event))
   CobEventos.EXPERIENCE_CANDY_USE_PRE.subscribe(event => global.topeNivel.alUsarCaramelo(event))
   CobEventos.BATTLE_STARTED_PRE.subscribe(event => global.topeNivel.alEmpezarCombate(event))

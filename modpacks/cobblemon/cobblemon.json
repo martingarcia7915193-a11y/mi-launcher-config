@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -400,7 +400,7 @@
       "version": "better-advanced-tooltips-2101.1.0-build.5.jar"
     }
   ],
-  "extras_version": 3,
+  "extras_version": 4,
   "extras_files": [
     {
       "path": "config/rctmod-server.toml",
@@ -409,16 +409,45 @@
     },
     {
       "path": "kubejs/server_scripts/tope_comando.js",
-      "sha": "e5d9536b9322ee2cb1c4002eee8b708569bb5282",
-      "size": 691
+      "sha": "fa0f2184659f1a446ffe7e11ebc300cbd553f5de",
+      "size": 683
     },
     {
       "path": "kubejs/startup_scripts/tope_de_nivel.js",
-      "sha": "4f2d1e806c75c3bac912a1bb0f603aa25692a6fe",
-      "size": 4409
+      "sha": "126730e261fcb2d98a5568071feec50d145f5d3d",
+      "size": 4373
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T04:00:41.201Z",
+      "version": "1.0.20",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.19",
+            "a": "1.0.20"
+          }
+        ],
+        "extras": {
+          "de": 3,
+          "a": 4,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T03:57:44.801Z",
       "version": "1.0.19",
