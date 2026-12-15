@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -194,9 +194,322 @@
       "curseforge_id": 976014,
       "version_id": "9958488",
       "version": "Cobblenav 2.4.4"
+    },
+    {
+      "name": "Radical Cobblemon Trainers",
+      "curseforge_id": 1009534,
+      "version_id": "8951132",
+      "version": "rctmod-neoforge-1.21.1-0.19.2-beta.jar"
+    },
+    {
+      "name": "Radical Cobblemon Trainers API",
+      "curseforge_id": 1152792,
+      "version_id": "9149463",
+      "version": "rctapi-neoforge-1.21.1-0.16.2-beta.jar"
+    },
+    {
+      "name": "PKGBadges",
+      "curseforge_id": 889895,
+      "version_id": "9873399",
+      "version": "PKGBadges-7.1.1.jar"
+    },
+    {
+      "name": "PKG's Regalia",
+      "curseforge_id": 1754614,
+      "version_id": "9872387",
+      "version": "PKG's Regalia-1.0.1.jar"
+    },
+    {
+      "name": "CobbleFurnies",
+      "curseforge_id": 1188698,
+      "version_id": "8340192",
+      "version": "CobbleFurnies 1.2 - NeoForge"
+    },
+    {
+      "name": "Athena",
+      "curseforge_id": 841890,
+      "version_id": "8061947",
+      "version": "[NeoForge] Athena 4.0.6"
+    },
+    {
+      "name": "Cobblemon: Mega Showdown",
+      "curseforge_id": 1189523,
+      "version_id": "9714803",
+      "version": "mega_showdown 1.4+1.8.4+1.21.1-release (NeoForge)"
+    },
+    {
+      "name": "Accessories",
+      "curseforge_id": 938917,
+      "version_id": "9216447",
+      "version": "[1.21.1] Accessories [Neoforge] - 1.1.0-beta.54"
+    },
+    {
+      "name": "oωo (owo-lib)",
+      "curseforge_id": 532610,
+      "version_id": "9215303",
+      "version": "[1.21.1] oωo - neo - 0.12.15.6-beta.1+1.21"
+    },
+    {
+      "name": "Cobblemon Fight or Flight Reborn",
+      "curseforge_id": 1168140,
+      "version_id": "9950305",
+      "version": "[NeoForge 1.21.1] V0.11.4"
+    },
+    {
+      "name": "Cobblemon Spawn Notification",
+      "curseforge_id": 890745,
+      "version_id": "9343190",
+      "version": "spawnnotification-neoforge-1.8.4-2.3.0.jar"
+    },
+    {
+      "name": "Cobblemon Tim Core",
+      "curseforge_id": 1295910,
+      "version_id": "9604026",
+      "version": "timcore-neoforge-1.8.4-1.38.0.jar"
+    },
+    {
+      "name": "Sophisticated Backpacks",
+      "curseforge_id": 422301,
+      "version_id": "10219337",
+      "version": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+    },
+    {
+      "name": "Sophisticated Core",
+      "curseforge_id": 618298,
+      "version_id": "10157968",
+      "version": "sophisticatedcore-1.21.1-1.5.49.2524.jar"
+    },
+    {
+      "name": "Waystones",
+      "curseforge_id": 245755,
+      "version_id": "10031522",
+      "version": "waystones-neoforge-1.21.1-21.1.48.jar"
+    },
+    {
+      "name": "Balm",
+      "curseforge_id": 531761,
+      "version_id": "10032224",
+      "version": "balm-neoforge-1.21.1-21.0.68.jar"
+    },
+    {
+      "name": "Nature's Compass",
+      "curseforge_id": 252848,
+      "version_id": "7892954",
+      "version": "NaturesCompass-1.21.1-3.4.0-neoforge.jar"
+    },
+    {
+      "name": "Explorer's Compass",
+      "curseforge_id": 491794,
+      "version_id": "7892943",
+      "version": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
+    },
+    {
+      "name": "WorldEdit",
+      "curseforge_id": 225608,
+      "version_id": "5830452",
+      "version": "WorldEdit 7.3.8 (NeoForge/Fabric for MC 1.21-1.21.1)"
+    },
+    {
+      "name": "FerriteCore",
+      "curseforge_id": 429235,
+      "version_id": "7524151",
+      "version": "ferritecore-7.0.3-neoforge"
+    },
+    {
+      "name": "ModernFix",
+      "curseforge_id": 790626,
+      "version_id": "9861439",
+      "version": "modernfix-neoforge-5.28.0+mc1.21.1.jar"
+    },
+    {
+      "name": "Entity Culling",
+      "curseforge_id": 448233,
+      "version_id": "10144400",
+      "version": "1.12.3-1.21.1 - NeoForge"
+    },
+    {
+      "name": "ImmediatelyFast",
+      "curseforge_id": 686911,
+      "version_id": "9165518",
+      "version": "ImmediatelyFast 1.6.15 (NeoForge)"
+    },
+    {
+      "name": "Iris Shaders",
+      "curseforge_id": 455508,
+      "version_id": "8242804",
+      "version": "Iris 1.8.14 Beta 1 for NeoForge 1.21.1"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T02:07:58.968Z",
+      "version": "1.0.14",
+      "author": "Martion000",
+      "resumen": "+24",
+      "changes": [
+        "+ Radical Cobblemon Trainers",
+        "+ Radical Cobblemon Trainers API",
+        "+ PKGBadges",
+        "+ PKG's Regalia",
+        "+ CobbleFurnies",
+        "+ Athena",
+        "+ Cobblemon: Mega Showdown",
+        "+ Accessories",
+        "+ oωo (owo-lib)",
+        "+ Cobblemon Fight or Flight Reborn",
+        "+ Cobblemon Spawn Notification",
+        "+ Cobblemon Tim Core",
+        "+ Sophisticated Backpacks",
+        "+ Sophisticated Core",
+        "+ Waystones",
+        "+ Balm",
+        "+ Nature's Compass",
+        "+ Explorer's Compass",
+        "+ WorldEdit",
+        "+ FerriteCore",
+        "+ ModernFix",
+        "+ Entity Culling",
+        "+ ImmediatelyFast",
+        "+ Iris Shaders"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Radical Cobblemon Trainers",
+            "lista": "mods",
+            "clave": "c:1009534"
+          },
+          {
+            "nombre": "Radical Cobblemon Trainers API",
+            "lista": "mods",
+            "clave": "c:1152792"
+          },
+          {
+            "nombre": "PKGBadges",
+            "lista": "mods",
+            "clave": "c:889895"
+          },
+          {
+            "nombre": "PKG's Regalia",
+            "lista": "mods",
+            "clave": "c:1754614"
+          },
+          {
+            "nombre": "CobbleFurnies",
+            "lista": "mods",
+            "clave": "c:1188698"
+          },
+          {
+            "nombre": "Athena",
+            "lista": "mods",
+            "clave": "c:841890"
+          },
+          {
+            "nombre": "Cobblemon: Mega Showdown",
+            "lista": "mods",
+            "clave": "c:1189523"
+          },
+          {
+            "nombre": "Accessories",
+            "lista": "mods",
+            "clave": "c:938917"
+          },
+          {
+            "nombre": "oωo (owo-lib)",
+            "lista": "mods",
+            "clave": "c:532610"
+          },
+          {
+            "nombre": "Cobblemon Fight or Flight Reborn",
+            "lista": "mods",
+            "clave": "c:1168140"
+          },
+          {
+            "nombre": "Cobblemon Spawn Notification",
+            "lista": "mods",
+            "clave": "c:890745"
+          },
+          {
+            "nombre": "Cobblemon Tim Core",
+            "lista": "mods",
+            "clave": "c:1295910"
+          },
+          {
+            "nombre": "Sophisticated Backpacks",
+            "lista": "mods",
+            "clave": "c:422301"
+          },
+          {
+            "nombre": "Sophisticated Core",
+            "lista": "mods",
+            "clave": "c:618298"
+          },
+          {
+            "nombre": "Waystones",
+            "lista": "mods",
+            "clave": "c:245755"
+          },
+          {
+            "nombre": "Balm",
+            "lista": "mods",
+            "clave": "c:531761"
+          },
+          {
+            "nombre": "Nature's Compass",
+            "lista": "mods",
+            "clave": "c:252848"
+          },
+          {
+            "nombre": "Explorer's Compass",
+            "lista": "mods",
+            "clave": "c:491794"
+          },
+          {
+            "nombre": "WorldEdit",
+            "lista": "mods",
+            "clave": "c:225608"
+          },
+          {
+            "nombre": "FerriteCore",
+            "lista": "mods",
+            "clave": "c:429235"
+          },
+          {
+            "nombre": "ModernFix",
+            "lista": "mods",
+            "clave": "c:790626"
+          },
+          {
+            "nombre": "Entity Culling",
+            "lista": "mods",
+            "clave": "c:448233"
+          },
+          {
+            "nombre": "ImmediatelyFast",
+            "lista": "mods",
+            "clave": "c:686911"
+          },
+          {
+            "nombre": "Iris Shaders",
+            "lista": "mods",
+            "clave": "c:455508"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.13",
+            "a": "1.0.14"
+          }
+        ],
+        "extras": null,
+        "cuantos": 25,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T02:01:19.884Z",
       "version": "1.0.13",
