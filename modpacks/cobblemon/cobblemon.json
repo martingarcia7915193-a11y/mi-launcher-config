@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -368,9 +368,46 @@
       "curseforge_id": 1848909,
       "version_id": "10067000",
       "version": "npc_assembler_ftb-neoforge-0.1.0+1.21.1.jar"
+    },
+    {
+      "name": "Cobblemon Integrations",
+      "curseforge_id": 913400,
+      "version_id": "8845840",
+      "version": "cobblemonintegrations-neoforge-1.21.1-1.1.8.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T03:02:54.467Z",
+      "version": "1.0.16",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Cobblemon Integrations"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Cobblemon Integrations",
+            "lista": "mods",
+            "clave": "c:913400"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.15",
+            "a": "1.0.16"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T02:15:11.985Z",
       "version": "1.0.15",
