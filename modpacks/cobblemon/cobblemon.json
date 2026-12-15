@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -398,6 +398,12 @@
       "curseforge_id": 1637623,
       "version_id": "8576077",
       "version": "better-advanced-tooltips-2101.1.0-build.5.jar"
+    },
+    {
+      "name": "Just Enough Items (JEI)",
+      "curseforge_id": 238222,
+      "version_id": "9882346",
+      "version": "19.76.1.484 for NeoForge 1.21.1"
     }
   ],
   "extras_version": 6,
@@ -419,6 +425,37 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T04:46:10.070Z",
+      "version": "1.0.23",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Just Enough Items (JEI)"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Just Enough Items (JEI)",
+            "lista": "mods",
+            "clave": "c:238222"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.22",
+            "a": "1.0.23"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T04:36:35.576Z",
       "version": "1.0.22",
@@ -1246,55 +1283,6 @@
         ],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T21:07:58.543Z",
-      "version": "1.0.3",
-      "author": "Martion000",
-      "resumen": "+4",
-      "changes": [
-        "+ FTB Library (NeoForge)",
-        "+ Architectury API",
-        "+ FTB Quests (NeoForge)",
-        "+ FTB Teams (NeoForge)"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "FTB Library (NeoForge)",
-            "lista": "mods",
-            "clave": "c:404465"
-          },
-          {
-            "nombre": "Architectury API",
-            "lista": "mods",
-            "clave": "c:419699"
-          },
-          {
-            "nombre": "FTB Quests (NeoForge)",
-            "lista": "mods",
-            "clave": "c:289412"
-          },
-          {
-            "nombre": "FTB Teams (NeoForge)",
-            "lista": "mods",
-            "clave": "c:404468"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.2",
-            "a": "1.0.3"
-          }
-        ],
-        "extras": null,
-        "cuantos": 5,
         "hayCambios": true
       }
     }
