@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -400,7 +400,7 @@
       "version": "better-advanced-tooltips-2101.1.0-build.5.jar"
     }
   ],
-  "extras_version": 5,
+  "extras_version": 6,
   "extras_files": [
     {
       "path": "config/rctmod-server.toml",
@@ -409,16 +409,45 @@
     },
     {
       "path": "kubejs/server_scripts/tope_comando.js",
-      "sha": "fa0f2184659f1a446ffe7e11ebc300cbd553f5de",
-      "size": 683
+      "sha": "e7a46353f18dac3e0ad6569c738b29312cabe7e3",
+      "size": 742
     },
     {
       "path": "kubejs/startup_scripts/tope_de_nivel.js",
-      "sha": "cb005180565bbab2b8d75a8be08748c2c54902b2",
-      "size": 6056
+      "sha": "17ae35f8bc9dfd2fb8c28684e072df3f7f1607f4",
+      "size": 7414
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T04:36:35.576Z",
+      "version": "1.0.22",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.21",
+            "a": "1.0.22"
+          }
+        ],
+        "extras": {
+          "de": 5,
+          "a": 6,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T04:08:07.241Z",
       "version": "1.0.21",
@@ -1266,103 +1295,6 @@
         ],
         "extras": null,
         "cuantos": 5,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T20:58:02.847Z",
-      "version": "1.0.2",
-      "author": "Martion000",
-      "resumen": "+12",
-      "changes": [
-        "+ EMI",
-        "+ EMI Loot",
-        "+ Fzzy Config",
-        "+ Just Enough Archaeology",
-        "+ Just Enough Items (JEI)",
-        "+ MezzConfig",
-        "+ Just Enough Effect Descriptions (JEED)",
-        "+ Just Enough Breeding (JEBr)",
-        "+ EMI Enchanting",
-        "+ EMI Ores",
-        "+ EMI professions (EMIP)",
-        "+ Cobblemon Battle Extras"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "EMI",
-            "lista": "mods",
-            "clave": "c:580555"
-          },
-          {
-            "nombre": "EMI Loot",
-            "lista": "mods",
-            "clave": "c:681783"
-          },
-          {
-            "nombre": "Fzzy Config",
-            "lista": "mods",
-            "clave": "c:1005914"
-          },
-          {
-            "nombre": "Just Enough Archaeology",
-            "lista": "mods",
-            "clave": "c:890755"
-          },
-          {
-            "nombre": "Just Enough Items (JEI)",
-            "lista": "mods",
-            "clave": "c:238222"
-          },
-          {
-            "nombre": "MezzConfig",
-            "lista": "mods",
-            "clave": "c:1689768"
-          },
-          {
-            "nombre": "Just Enough Effect Descriptions (JEED)",
-            "lista": "mods",
-            "clave": "c:532286"
-          },
-          {
-            "nombre": "Just Enough Breeding (JEBr)",
-            "lista": "mods",
-            "clave": "c:899386"
-          },
-          {
-            "nombre": "EMI Enchanting",
-            "lista": "mods",
-            "clave": "c:936713"
-          },
-          {
-            "nombre": "EMI Ores",
-            "lista": "mods",
-            "clave": "c:974009"
-          },
-          {
-            "nombre": "EMI professions (EMIP)",
-            "lista": "mods",
-            "clave": "c:1065904"
-          },
-          {
-            "nombre": "Cobblemon Battle Extras",
-            "lista": "mods",
-            "clave": "c:1396525"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.1",
-            "a": "1.0.2"
-          }
-        ],
-        "extras": null,
-        "cuantos": 13,
         "hayCambios": true
       }
     }

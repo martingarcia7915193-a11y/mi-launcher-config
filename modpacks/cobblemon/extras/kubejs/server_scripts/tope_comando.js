@@ -13,7 +13,8 @@ ServerEvents.commandRegistry(event => {
     }
     let medallas = tope.medallasDe(player)
     player.tell('§eTu tope de nivel: §f' + tope.topeDe(player) +
-      '§e · Medallas: §f' + (medallas.length ? medallas.join(', ') : 'ninguna'))
+      '§e · Medallas (' + medallas.length + '/' + tope.totalMedallas + '): §f' +
+      (medallas.length ? medallas.join(', ') : 'ninguna'))
     return 1
   }))
 })

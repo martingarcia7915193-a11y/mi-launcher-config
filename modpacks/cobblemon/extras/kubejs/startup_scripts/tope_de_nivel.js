@@ -1,8 +1,10 @@
 // Tope de nivel por medallas (Cobblemon 1.8.4 + KubeJS)
 //
-// Cada medalla es un "tag" del jugador. La misión de FTB Quests del gimnasio
-// lo da con un comando de recompensa:  /tag {p} add medalla_roca
-// El tope del jugador es el más alto de las medallas que tiene; sin ninguna, TOPE_INICIAL.
+// Hay un gimnasio por cada uno de los 18 tipos. Cada medalla es un "tag" del jugador:
+// la misión de FTB Quests del gimnasio lo da con un comando de recompensa, por ejemplo
+//   /tag {p} add medalla_roca
+// El tope depende de CUÁNTAS medallas tenés (no de cuáles): TOPE_POR_MEDALLAS[cantidad].
+// El orden de los gimnasios lo pone cada NPC pidiendo la medalla anterior.
 //
 // Con el tope:
 //  - los Pokémon dejan de ganar experiencia al llegar al tope (los caramelos tampoco lo pasan),
@@ -13,14 +15,30 @@
 //
 // Es un script de inicio: los cambios se ven al reiniciar el juego.
 
-const TOPE_INICIAL = 15
+// Las 18 medallas (tags), en el orden de los gimnasios.
+const MEDALLAS = [
+  'medalla_roca',      //  1 · pkgbadges:the_boulder_badge
+  'medalla_agua',      //  2 · pkgbadges:the_cascade_badge
+  'medalla_planta',    //  3 · pkgbadges:the_rainbow_badge
+  'medalla_electrico', //  4 · pkgbadges:the_thunder_badge
+  'medalla_bicho',     //  5 · pkgbadges:the_hive_badge
+  'medalla_normal',    //  6 · pkgbadges:the_plain_badge
+  'medalla_volador',   //  7 · pkgbadges:the_zephyr_badge
+  'medalla_lucha',     //  8 · pkgbadges:the_storm_badge
+  'medalla_veneno',    //  9 · pkgbadges:the_soul_badge
+  'medalla_tierra',    // 10 · pkgbadges:the_earth_badge
+  'medalla_fuego',     // 11 · pkgbadges:the_volcano_badge
+  'medalla_psiquico',  // 12 · pkgbadges:the_marsh_badge
+  'medalla_hielo',     // 13 · pkgbadges:the_glacier_badge
+  'medalla_fantasma',  // 14 · pkgbadges:the_fog_badge
+  'medalla_siniestro', // 15 · pkgbadges:the_dark_badge
+  'medalla_acero',     // 16 · pkgbadges:the_mineral_badge
+  'medalla_hada',      // 17 · pkgbadges:the_fairy_badge
+  'medalla_dragon',    // 18 · pkgbadges:the_rising_badge
+]
 
-// medalla (tag) -> nivel máximo con esa medalla
-const TOPES = {
-  medalla_roca: 20,
-  // medalla_cascada: 25,
-  // medalla_trueno: 30,
-}
+// Tope según la cantidad de medallas: [0 medallas, 1, 2, ... 18]
+const TOPE_POR_MEDALLAS = [15, 20, 25, 30, 34, 38, 42, 46, 50, 54, 58, 62, 66, 70, 75, 80, 85, 90, 100]
 
 // true: con un Pokémon por encima del tope tampoco se puede pelear contra salvajes
 const BLOQUEAR_SALVAJES = false
@@ -30,23 +48,20 @@ const SIN_TOPE_EN_CREATIVO = true
 
 const McTexto = Java.loadClass('net.minecraft.network.chat.Component')
 
-function topeDe(player) {
-  if (SIN_TOPE_EN_CREATIVO && player.isCreative()) return 100
-  let tope = TOPE_INICIAL
-  let tags = player.getTags()
-  for (let medalla in TOPES) {
-    if (tags.contains(medalla) && TOPES[medalla] > tope) tope = TOPES[medalla]
-  }
-  return tope
-}
-
+// Las medallas que tiene el jugador, sin el "medalla_" (roca, agua...).
 function medallasDe(player) {
   let tags = player.getTags()
   let tiene = []
-  for (let medalla in TOPES) {
-    if (tags.contains(medalla)) tiene.push(medalla)
+  for (let i = 0; i < MEDALLAS.length; i++) {
+    if (tags.contains(MEDALLAS[i])) tiene.push(MEDALLAS[i].substring(8))
   }
   return tiene
+}
+
+function topeDe(player) {
+  if (SIN_TOPE_EN_CREATIVO && player.isCreative()) return 100
+  let cantidad = Math.min(medallasDe(player).length, TOPE_POR_MEDALLAS.length - 1)
+  return TOPE_POR_MEDALLAS[cantidad]
 }
 
 function avisar(player, texto) {
@@ -137,6 +152,7 @@ function alEmpezarCombate(event) {
 global.topeNivel = {
   topeDe: topeDe,
   medallasDe: medallasDe,
+  totalMedallas: MEDALLAS.length,
   alGanarExperiencia: alGanarExperiencia,
   alUsarCaramelo: alUsarCaramelo,
   alEmpezarCombate: alEmpezarCombate,
