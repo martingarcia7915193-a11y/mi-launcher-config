@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -38,12 +38,6 @@
       "curseforge_id": 1005914,
       "version_id": "9326327",
       "version": "fzzy_config-0.7.7+fix1+1.21+neoforge"
-    },
-    {
-      "name": "Just Enough Archaeology",
-      "curseforge_id": 890755,
-      "version_id": "7768445",
-      "version": "jearchaeology-1.21.1-1.2.0.jar"
     },
     {
       "name": "MezzConfig",
@@ -203,6 +197,37 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T02:01:19.884Z",
+      "version": "1.0.13",
+      "author": "Martion000",
+      "resumen": "−1",
+      "changes": [
+        "− Just Enough Archaeology"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [
+          {
+            "nombre": "Just Enough Archaeology",
+            "lista": "mods",
+            "clave": "c:890755"
+          }
+        ],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.12",
+            "a": "1.0.13"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T02:00:03.236Z",
       "version": "1.0.12",
