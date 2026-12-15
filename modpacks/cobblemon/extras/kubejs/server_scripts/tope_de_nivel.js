@@ -25,9 +25,9 @@ const BLOQUEAR_SALVAJES = false
 // En creativo no hay tope (para armar el mundo y probar)
 const SIN_TOPE_EN_CREATIVO = true
 
-const CobblemonEvents = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
-const Cobblemon = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
-const Component = Java.loadClass('net.minecraft.network.chat.Component')
+const CobEventos = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
+const CobMod = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
+const McTexto = Java.loadClass('net.minecraft.network.chat.Component')
 
 function topeDe(player) {
   if (SIN_TOPE_EN_CREATIVO && player.isCreative()) return 100
@@ -49,7 +49,7 @@ function medallasDe(player) {
 }
 
 function avisar(player, texto) {
-  player.displayClientMessage(Component.literal(texto), true)
+  player.displayClientMessage(McTexto.literal(texto), true)
 }
 
 // /reload vuelve a correr este archivo: se sacan los oyentes de la vez anterior
@@ -66,7 +66,7 @@ function escuchar(evento, oyente) {
 }
 
 // Experiencia: frena en el tope.
-escuchar(CobblemonEvents.EXPERIENCE_GAINED_EVENT_PRE, event => {
+escuchar(CobEventos.EXPERIENCE_GAINED_EVENT_PRE, event => {
   const pokemon = event.getPokemon()
   const player = pokemon.getOwnerPlayer()
   if (player == null) return
@@ -80,7 +80,7 @@ escuchar(CobblemonEvents.EXPERIENCE_GAINED_EVENT_PRE, event => {
 })
 
 // Caramelos de experiencia: no se usan en un Pokémon que ya está en el tope.
-escuchar(CobblemonEvents.EXPERIENCE_CANDY_USE_PRE, event => {
+escuchar(CobEventos.EXPERIENCE_CANDY_USE_PRE, event => {
   const player = event.getPlayer()
   const tope = topeDe(player)
   if (event.getPokemon().getLevel() >= tope) {
@@ -90,22 +90,22 @@ escuchar(CobblemonEvents.EXPERIENCE_CANDY_USE_PRE, event => {
 })
 
 // Combates: nadie entra con un Pokémon por encima de su tope.
-escuchar(CobblemonEvents.BATTLE_STARTED_PRE, event => {
+escuchar(CobEventos.BATTLE_STARTED_PRE, event => {
   const battle = event.getBattle()
   if (battle.isPvW() && !BLOQUEAR_SALVAJES) return
   const jugadores = battle.getPlayers()
   for (let i = 0; i < jugadores.size(); i++) {
     const player = jugadores.get(i)
     const tope = topeDe(player)
-    const equipo = Cobblemon.INSTANCE.getStorage().getParty(player).toGappyList()
+    const equipo = CobMod.INSTANCE.getStorage().getParty(player).toGappyList()
     for (let j = 0; j < equipo.size(); j++) {
       const pokemon = equipo.get(j)
       if (pokemon == null || pokemon.getLevel() <= tope) continue
       const texto = 'Tu ' + pokemon.getDisplayName(false).getString() + ' (nivel ' + pokemon.getLevel() +
         ') supera tu tope de nivel (' + tope + '). Guardalo en el PC o conseguí la próxima medalla.'
-      event.setReason(Component.literal(texto))
+      event.setReason(McTexto.literal(texto))
       event.cancel()
-      player.sendSystemMessage(Component.literal('§c' + texto))
+      player.sendSystemMessage(McTexto.literal('§c' + texto))
       return
     }
   }
@@ -117,7 +117,7 @@ ServerEvents.commandRegistry(event => {
     const player = ctx.source.player
     if (player == null) return 0
     const medallas = medallasDe(player)
-    player.sendSystemMessage(Component.literal(
+    player.sendSystemMessage(McTexto.literal(
       '§eTu tope de nivel: §f' + topeDe(player) +
       '§e · Medallas: §f' + (medallas.length ? medallas.join(', ') : 'ninguna')))
     return 1

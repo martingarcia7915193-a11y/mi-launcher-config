@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -400,7 +400,7 @@
       "version": "better-advanced-tooltips-2101.1.0-build.5.jar"
     }
   ],
-  "extras_version": 1,
+  "extras_version": 2,
   "extras_files": [
     {
       "path": "config/rctmod-server.toml",
@@ -409,11 +409,40 @@
     },
     {
       "path": "kubejs/server_scripts/tope_de_nivel.js",
-      "sha": "58b35fc8ff2e165f950f9ae3740e8c8723776f2d",
-      "size": 4432
+      "sha": "7a1a49c6a67f9c38e3af0b8eb4d37d88795c7151",
+      "size": 4396
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T03:53:48.286Z",
+      "version": "1.0.18",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.17",
+            "a": "1.0.18"
+          }
+        ],
+        "extras": {
+          "de": 1,
+          "a": 2,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T03:49:07.282Z",
       "version": "1.0.17",
