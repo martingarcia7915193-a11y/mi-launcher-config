@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -400,7 +400,7 @@
       "version": "better-advanced-tooltips-2101.1.0-build.5.jar"
     }
   ],
-  "extras_version": 4,
+  "extras_version": 5,
   "extras_files": [
     {
       "path": "config/rctmod-server.toml",
@@ -414,11 +414,40 @@
     },
     {
       "path": "kubejs/startup_scripts/tope_de_nivel.js",
-      "sha": "126730e261fcb2d98a5568071feec50d145f5d3d",
-      "size": 4373
+      "sha": "cb005180565bbab2b8d75a8be08748c2c54902b2",
+      "size": 6056
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T04:08:07.241Z",
+      "version": "1.0.21",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.20",
+            "a": "1.0.21"
+          }
+        ],
+        "extras": {
+          "de": 4,
+          "a": 5,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T04:00:41.201Z",
       "version": "1.0.20",
@@ -1334,43 +1363,6 @@
         ],
         "extras": null,
         "cuantos": 13,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T20:43:29.077Z",
-      "version": "1.0.1",
-      "author": "Martion000",
-      "resumen": "+2",
-      "changes": [
-        "+ Cobblemon",
-        "+ Kotlin for Forge"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Cobblemon",
-            "lista": "mods",
-            "clave": "c:687131"
-          },
-          {
-            "nombre": "Kotlin for Forge",
-            "lista": "mods",
-            "clave": "c:351264"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.0",
-            "a": "1.0.1"
-          }
-        ],
-        "extras": null,
-        "cuantos": 3,
         "hayCambios": true
       }
     }

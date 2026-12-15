@@ -5,7 +5,8 @@
 // El tope del jugador es el más alto de las medallas que tiene; sin ninguna, TOPE_INICIAL.
 //
 // Con el tope:
-//  - los Pokémon dejan de ganar experiencia al llegar al tope (y no se pueden usar caramelos),
+//  - los Pokémon dejan de ganar experiencia al llegar al tope (los caramelos tampoco lo pasan),
+//  - un Pokémon que recibís por encima del tope (captura, intercambio, regalo) baja al tope,
 //  - si llevás en el equipo un Pokémon por encima del tope, los combates contra
 //    entrenadores (NPC, RCT) y jugadores no empiezan.
 // En el juego, /tope muestra tu tope y tus medallas (server_scripts/tope_comando.js).
@@ -69,11 +70,43 @@ function alGanarExperiencia(event) {
 // Caramelos de experiencia: no se usan en un Pokémon que ya está en el tope.
 function alUsarCaramelo(event) {
   let player = event.getPlayer()
+  let pokemon = event.getPokemon()
   let tope = topeDe(player)
-  if (event.getPokemon().getLevel() >= tope) {
+  if (pokemon.getLevel() >= tope) {
     event.cancel()
     avisar(player, '§cTu tope de nivel es ' + tope + '. Conseguí la próxima medalla para subirlo.')
+    return
   }
+  let hastaElTope = pokemon.getExperienceGroup().getExperience(tope) - pokemon.getExperience()
+  if (event.getExperienceYield() > hastaElTope) event.setExperienceYield(Math.max(0, hastaElTope))
+}
+
+// Segundo freno: aunque algo dé experiencia por otro lado, el nivel no pasa el tope.
+function alSubirDeNivel(event) {
+  let player = event.getPokemon().getOwnerPlayer()
+  if (player == null) return
+  let tope = topeDe(player)
+  if (event.getNewLevel() > tope) event.setNewLevel(Math.max(tope, event.getOldLevel()))
+}
+
+// Pokémon nuevo (captura, intercambio, regalo): si viene por encima del tope, baja al tope.
+function bajarAlTope(pokemon, player) {
+  if (pokemon == null || player == null) return
+  let tope = topeDe(player)
+  let antes = pokemon.getLevel()
+  if (antes <= tope) return
+  pokemon.setLevel(tope)
+  player.sendSystemMessage(McTexto.literal('§e' + pokemon.getDisplayName(false).getString() +
+    ' bajó del nivel ' + antes + ' al ' + tope + ': es tu tope de nivel.'))
+}
+
+function alCapturar(event) {
+  bajarAlTope(event.getPokemon(), event.getPlayer())
+}
+
+function alRecibirPokemon(event) {
+  let pokemon = event.getPokemon()
+  bajarAlTope(pokemon, pokemon.getOwnerPlayer())
 }
 
 // Combates: nadie entra con un Pokémon por encima de su tope.
@@ -107,6 +140,9 @@ global.topeNivel = {
   alGanarExperiencia: alGanarExperiencia,
   alUsarCaramelo: alUsarCaramelo,
   alEmpezarCombate: alEmpezarCombate,
+  alSubirDeNivel: alSubirDeNivel,
+  alCapturar: alCapturar,
+  alRecibirPokemon: alRecibirPokemon,
 }
 
 // Los oyentes se ponen una sola vez por partida (los eventos de Cobblemon duran todo el juego).
@@ -116,4 +152,7 @@ if (!global.topeNivelOyentes) {
   CobEventos.EXPERIENCE_GAINED_EVENT_PRE.subscribe(event => global.topeNivel.alGanarExperiencia(event))
   CobEventos.EXPERIENCE_CANDY_USE_PRE.subscribe(event => global.topeNivel.alUsarCaramelo(event))
   CobEventos.BATTLE_STARTED_PRE.subscribe(event => global.topeNivel.alEmpezarCombate(event))
+  CobEventos.LEVEL_UP_EVENT.subscribe(event => global.topeNivel.alSubirDeNivel(event))
+  CobEventos.POKEMON_CAPTURED.subscribe(event => global.topeNivel.alCapturar(event))
+  CobEventos.POKEMON_GAINED.subscribe(event => global.topeNivel.alRecibirPokemon(event))
 }
