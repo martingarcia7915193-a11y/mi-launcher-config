@@ -8,7 +8,9 @@
 //  - los Pokémon dejan de ganar experiencia al llegar al tope (y no se pueden usar caramelos),
 //  - si llevás en el equipo un Pokémon por encima del tope, los combates contra
 //    entrenadores (NPC, RCT) y jugadores no empiezan.
-// En el juego, /tope muestra tu tope y tus medallas.
+// En el juego, /tope muestra tu tope y tus medallas (server_scripts/tope_comando.js).
+//
+// Es un script de inicio: los cambios se ven al reiniciar el juego.
 
 const TOPE_INICIAL = 15
 
@@ -25,8 +27,6 @@ const BLOQUEAR_SALVAJES = false
 // En creativo no hay tope (para armar el mundo y probar)
 const SIN_TOPE_EN_CREATIVO = true
 
-const CobEventos = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
-const CobMod = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
 const McTexto = Java.loadClass('net.minecraft.network.chat.Component')
 
 function topeDe(player) {
@@ -52,21 +52,8 @@ function avisar(player, texto) {
   player.displayClientMessage(McTexto.literal(texto), true)
 }
 
-// /reload vuelve a correr este archivo: se sacan los oyentes de la vez anterior
-// para no quedar con dos copias.
-if (global.topeNivelSubs) {
-  global.topeNivelSubs.forEach(sub => {
-    try { sub.unsubscribe() } catch (err) { }
-  })
-}
-global.topeNivelSubs = []
-
-function escuchar(evento, oyente) {
-  global.topeNivelSubs.push(evento.subscribe(oyente))
-}
-
 // Experiencia: frena en el tope.
-escuchar(CobEventos.EXPERIENCE_GAINED_EVENT_PRE, event => {
+function alGanarExperiencia(event) {
   const pokemon = event.getPokemon()
   const player = pokemon.getOwnerPlayer()
   if (player == null) return
@@ -77,22 +64,23 @@ escuchar(CobEventos.EXPERIENCE_GAINED_EVENT_PRE, event => {
   }
   const hastaElTope = pokemon.getExperienceGroup().getExperience(tope) - pokemon.getExperience()
   if (event.getExperience() > hastaElTope) event.setExperience(Math.max(0, hastaElTope))
-})
+}
 
 // Caramelos de experiencia: no se usan en un Pokémon que ya está en el tope.
-escuchar(CobEventos.EXPERIENCE_CANDY_USE_PRE, event => {
+function alUsarCaramelo(event) {
   const player = event.getPlayer()
   const tope = topeDe(player)
   if (event.getPokemon().getLevel() >= tope) {
     event.cancel()
     avisar(player, '§cTu tope de nivel es ' + tope + '. Conseguí la próxima medalla para subirlo.')
   }
-})
+}
 
 // Combates: nadie entra con un Pokémon por encima de su tope.
-escuchar(CobEventos.BATTLE_STARTED_PRE, event => {
+function alEmpezarCombate(event) {
   const battle = event.getBattle()
   if (battle.isPvW() && !BLOQUEAR_SALVAJES) return
+  const CobMod = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
   const jugadores = battle.getPlayers()
   for (let i = 0; i < jugadores.size(); i++) {
     const player = jugadores.get(i)
@@ -109,17 +97,23 @@ escuchar(CobEventos.BATTLE_STARTED_PRE, event => {
       return
     }
   }
-})
+}
 
-ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
-  event.register(Commands.literal('tope').executes(ctx => {
-    const player = ctx.source.player
-    if (player == null) return 0
-    const medallas = medallasDe(player)
-    player.sendSystemMessage(McTexto.literal(
-      '§eTu tope de nivel: §f' + topeDe(player) +
-      '§e · Medallas: §f' + (medallas.length ? medallas.join(', ') : 'ninguna')))
-    return 1
-  }))
-})
+// Lo que usan los oyentes y el comando /tope. Si se recargan los scripts de inicio,
+// se reemplaza esto y los oyentes usan lo nuevo.
+global.topeNivel = {
+  topeDe: topeDe,
+  medallasDe: medallasDe,
+  alGanarExperiencia: alGanarExperiencia,
+  alUsarCaramelo: alUsarCaramelo,
+  alEmpezarCombate: alEmpezarCombate,
+}
+
+// Los oyentes se ponen una sola vez por partida (los eventos de Cobblemon duran todo el juego).
+if (!global.topeNivelOyentes) {
+  global.topeNivelOyentes = true
+  const CobEventos = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
+  CobEventos.EXPERIENCE_GAINED_EVENT_PRE.subscribe(event => global.topeNivel.alGanarExperiencia(event))
+  CobEventos.EXPERIENCE_CANDY_USE_PRE.subscribe(event => global.topeNivel.alUsarCaramelo(event))
+  CobEventos.BATTLE_STARTED_PRE.subscribe(event => global.topeNivel.alEmpezarCombate(event))
+}
