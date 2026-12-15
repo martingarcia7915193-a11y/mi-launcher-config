@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -338,9 +338,94 @@
       "curseforge_id": 455508,
       "version_id": "8242804",
       "version": "Iris 1.8.14 Beta 1 for NeoForge 1.21.1"
+    },
+    {
+      "name": "Curios API",
+      "curseforge_id": 309927,
+      "version_id": "9806453",
+      "version": "curios-neoforge-9.6.1-1.21.1.jar"
+    },
+    {
+      "name": "NPC Assembler",
+      "curseforge_id": 1844300,
+      "version_id": "10025174",
+      "version": "NPC Assembler NeoForge 0.0.3 for 1.21.1"
+    },
+    {
+      "name": "NPC Assembler: Cobblemon Addon",
+      "curseforge_id": 1847328,
+      "version_id": "10270544",
+      "version": "npc_assembler_cobblemon-neoforge-0.1.2+1.21.1.jar"
+    },
+    {
+      "name": "KotlinLangForge",
+      "curseforge_id": 1244682,
+      "version_id": "10142630",
+      "version": "v2.20.2-k2.5.0-3.0+neoforge"
+    },
+    {
+      "name": "NPC Assembler: FTB Addon",
+      "curseforge_id": 1848909,
+      "version_id": "10067000",
+      "version": "npc_assembler_ftb-neoforge-0.1.0+1.21.1.jar"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15T02:15:11.985Z",
+      "version": "1.0.15",
+      "author": "Martion000",
+      "resumen": "+5",
+      "changes": [
+        "+ Curios API",
+        "+ NPC Assembler",
+        "+ NPC Assembler: Cobblemon Addon",
+        "+ KotlinLangForge",
+        "+ NPC Assembler: FTB Addon"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Curios API",
+            "lista": "mods",
+            "clave": "c:309927"
+          },
+          {
+            "nombre": "NPC Assembler",
+            "lista": "mods",
+            "clave": "c:1844300"
+          },
+          {
+            "nombre": "NPC Assembler: Cobblemon Addon",
+            "lista": "mods",
+            "clave": "c:1847328"
+          },
+          {
+            "nombre": "KotlinLangForge",
+            "lista": "mods",
+            "clave": "c:1244682"
+          },
+          {
+            "nombre": "NPC Assembler: FTB Addon",
+            "lista": "mods",
+            "clave": "c:1848909"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.14",
+            "a": "1.0.15"
+          }
+        ],
+        "extras": null,
+        "cuantos": 6,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T02:07:58.968Z",
       "version": "1.0.14",
