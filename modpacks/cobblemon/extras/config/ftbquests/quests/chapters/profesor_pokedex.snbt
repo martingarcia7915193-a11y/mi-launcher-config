@@ -1,6 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	disable_toast: true
 	filename: "profesor_pokedex"
 	group: "43589BBAA8893196"
 	icon: {
@@ -13,6 +14,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_red"
@@ -37,6 +39,7 @@
 					biome: ""
 					dex_progress: "caught"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -66,6 +69,7 @@
 			dependencies: [
 				"3111E59B40B54DE5"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_red"
@@ -90,6 +94,7 @@
 					biome: ""
 					dex_progress: "caught"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -119,6 +124,7 @@
 			dependencies: [
 				"4FE30733584E6DC2"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_red"
@@ -143,6 +149,7 @@
 					biome: ""
 					dex_progress: "caught"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -172,6 +179,7 @@
 			dependencies: [
 				"6696A55DF4CEA99F"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_red"
@@ -197,6 +205,7 @@
 					biome: ""
 					dex_progress: "caught"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -226,6 +235,7 @@
 			dependencies: [
 				"741628AD1CD9CE28"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_red"
@@ -251,6 +261,7 @@
 					biome: ""
 					dex_progress: "caught"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -280,6 +291,7 @@
 			dependencies: [
 				"2290270869708E62"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_red"
@@ -305,6 +317,7 @@
 					biome: ""
 					dex_progress: "caught"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -331,6 +344,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_blue"
@@ -355,6 +369,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -384,6 +399,7 @@
 			dependencies: [
 				"41DA76E6479E4CAE"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_blue"
@@ -408,6 +424,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -437,6 +454,7 @@
 			dependencies: [
 				"743D7E800C9019C1"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:pokedex_blue"
@@ -461,6 +479,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -487,6 +506,7 @@
 			y: 1.5d
 		}
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:fire_stone"
@@ -511,6 +531,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -540,6 +561,7 @@
 			dependencies: [
 				"4564D7DA38E39D1C"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:fire_stone"
@@ -564,6 +586,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -593,6 +616,7 @@
 			dependencies: [
 				"5111E7659017279B"
 			]
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:fire_stone"
@@ -617,6 +641,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -643,6 +668,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "cobblemon:fossil_analyzer"
@@ -667,6 +693,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -693,6 +720,7 @@
 			y: 1.5d
 		}
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "mega_showdown:keystone"
@@ -717,6 +745,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -743,6 +772,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "mega_showdown:tera_orb"
@@ -767,6 +797,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""
@@ -793,6 +824,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "mega_showdown:z_ring"
@@ -817,6 +849,7 @@
 					biome: ""
 					dex_progress: "seen"
 					dimension: ""
+					disable_toast: true
 					form: ""
 					gender: ""
 					held_items: ""

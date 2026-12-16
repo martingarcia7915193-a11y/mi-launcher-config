@@ -1,6 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	disable_toast: true
 	filename: "encargos_create"
 	group: "43589BBAA8893196"
 	icon: {
@@ -14,6 +15,7 @@
 	quests: [
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:andesite_alloy"
@@ -33,6 +35,7 @@
 				{
 					consume_items: true
 					count: 64L
+					disable_toast: true
 					id: "36788765F5B4BC8A"
 					item: {
 						count: 1
@@ -46,6 +49,7 @@
 		}
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:cogwheel"
@@ -65,6 +69,7 @@
 				{
 					consume_items: true
 					count: 64L
+					disable_toast: true
 					id: "3A3E63A31F7D4E8C"
 					item: {
 						count: 1
@@ -78,6 +83,7 @@
 		}
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:brass_ingot"
@@ -97,6 +103,7 @@
 				{
 					consume_items: true
 					count: 32L
+					disable_toast: true
 					id: "63CB27D7624E9199"
 					item: {
 						count: 1
@@ -110,6 +117,7 @@
 		}
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:electron_tube"
@@ -129,6 +137,7 @@
 				{
 					consume_items: true
 					count: 16L
+					disable_toast: true
 					id: "1ECEA50C4EBE9FAF"
 					item: {
 						count: 1
@@ -142,6 +151,7 @@
 		}
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:precision_mechanism"
@@ -161,6 +171,7 @@
 				{
 					consume_items: true
 					count: 8L
+					disable_toast: true
 					id: "4FC845861CEED51C"
 					item: {
 						count: 1
@@ -174,6 +185,7 @@
 		}
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:bar_of_chocolate"
@@ -193,6 +205,7 @@
 				{
 					consume_items: true
 					count: 16L
+					disable_toast: true
 					id: "2A8D1D7E425F99AD"
 					item: {
 						count: 1
@@ -206,6 +219,7 @@
 		}
 		{
 			can_repeat: true
+			disable_toast: true
 			icon: {
 				count: 1
 				id: "create:sweet_roll"
@@ -225,6 +239,7 @@
 				{
 					consume_items: true
 					count: 16L
+					disable_toast: true
 					id: "2F4A31A8F12EE03E"
 					item: {
 						count: 1
