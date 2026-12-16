@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -232,12 +232,6 @@
       "version": "[1.21.1] oωo - neo - 0.12.15.6-beta.1+1.21"
     },
     {
-      "name": "Cobblemon Fight or Flight Reborn",
-      "curseforge_id": 1168140,
-      "version_id": "9950305",
-      "version": "[NeoForge 1.21.1] V0.11.4"
-    },
-    {
       "name": "Cobblemon Spawn Notification",
       "curseforge_id": 890745,
       "version_id": "9343190",
@@ -407,6 +401,37 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-16T02:00:00.887Z",
+      "version": "1.0.27",
+      "author": "Martion000",
+      "resumen": "−1",
+      "changes": [
+        "− Cobblemon Fight or Flight Reborn"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [
+          {
+            "nombre": "Cobblemon Fight or Flight Reborn",
+            "lista": "mods",
+            "clave": "c:1168140"
+          }
+        ],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.26",
+            "a": "1.0.27"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-16T01:56:21.931Z",
       "version": "1.0.26",
@@ -1206,43 +1231,6 @@
         ],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T21:31:13.973Z",
-      "version": "1.0.7",
-      "author": "Martion000",
-      "resumen": "+2",
-      "changes": [
-        "+ Catch Indicator [Cobblemon Addon]",
-        "+ OS Cobblemon Library"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Catch Indicator [Cobblemon Addon]",
-            "lista": "mods",
-            "clave": "c:1431831"
-          },
-          {
-            "nombre": "OS Cobblemon Library",
-            "lista": "mods",
-            "clave": "c:1698981"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.6",
-            "a": "1.0.7"
-          }
-        ],
-        "extras": null,
-        "cuantos": 3,
         "hayCambios": true
       }
     }
