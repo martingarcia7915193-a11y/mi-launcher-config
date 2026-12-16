@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -406,12 +406,17 @@
       "version": "19.76.1.484 for NeoForge 1.21.1"
     }
   ],
-  "extras_version": 6,
+  "extras_version": 7,
   "extras_files": [
     {
       "path": "config/rctmod-server.toml",
       "sha": "4293c59d83f703d0f985b15cadb6f1cb3c76d07c",
       "size": 8814
+    },
+    {
+      "path": "kubejs/server_scripts/sin_mobs_vanilla.js",
+      "sha": "cefff7e62c0da2337e16b0243bb9ec8afa0b6eaa",
+      "size": 806
     },
     {
       "path": "kubejs/server_scripts/tope_comando.js",
@@ -425,6 +430,35 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-16T01:40:41.874Z",
+      "version": "1.0.24",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.23",
+            "a": "1.0.24"
+          }
+        ],
+        "extras": {
+          "de": 6,
+          "a": 7,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-15T04:46:10.070Z",
       "version": "1.0.23",
@@ -1252,37 +1286,6 @@
         ],
         "extras": null,
         "cuantos": 8,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T21:11:26.709Z",
-      "version": "1.0.4",
-      "author": "Martion000",
-      "resumen": "+1",
-      "changes": [
-        "+ Cobblemon Quests Reloaded"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Cobblemon Quests Reloaded",
-            "lista": "mods",
-            "clave": "c:1389481"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.3",
-            "a": "1.0.4"
-          }
-        ],
-        "extras": null,
-        "cuantos": 2,
         "hayCambios": true
       }
     }
