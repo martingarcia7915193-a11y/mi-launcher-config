@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -188,18 +188,6 @@
       "curseforge_id": 976014,
       "version_id": "9958488",
       "version": "Cobblenav 2.4.4"
-    },
-    {
-      "name": "Radical Cobblemon Trainers",
-      "curseforge_id": 1009534,
-      "version_id": "8951132",
-      "version": "rctmod-neoforge-1.21.1-0.19.2-beta.jar"
-    },
-    {
-      "name": "Radical Cobblemon Trainers API",
-      "curseforge_id": 1152792,
-      "version_id": "9149463",
-      "version": "rctapi-neoforge-1.21.1-0.16.2-beta.jar"
     },
     {
       "name": "PKGBadges",
@@ -400,12 +388,12 @@
       "version": "19.76.1.484 for NeoForge 1.21.1"
     }
   ],
-  "extras_version": 8,
+  "extras_version": 9,
   "extras_files": [
     {
-      "path": "config/rctmod-server.toml",
-      "sha": "4293c59d83f703d0f985b15cadb6f1cb3c76d07c",
-      "size": 8814
+      "path": "kubejs/server_scripts/sin_mobs_vanilla.js",
+      "sha": "cefff7e62c0da2337e16b0243bb9ec8afa0b6eaa",
+      "size": 806
     },
     {
       "path": "kubejs/server_scripts/tope_comando.js",
@@ -419,6 +407,48 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-16T01:56:21.931Z",
+      "version": "1.0.26",
+      "author": "Martion000",
+      "resumen": "−2 · configs",
+      "changes": [
+        "− Radical Cobblemon Trainers",
+        "− Radical Cobblemon Trainers API",
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [
+          {
+            "nombre": "Radical Cobblemon Trainers",
+            "lista": "mods",
+            "clave": "c:1009534"
+          },
+          {
+            "nombre": "Radical Cobblemon Trainers API",
+            "lista": "mods",
+            "clave": "c:1152792"
+          }
+        ],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.25",
+            "a": "1.0.26"
+          }
+        ],
+        "extras": {
+          "de": 8,
+          "a": 9,
+          "primeraVez": false
+        },
+        "cuantos": 4,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-16T01:54:52.253Z",
       "version": "1.0.25",
@@ -1213,37 +1243,6 @@
         ],
         "extras": null,
         "cuantos": 3,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T21:26:40.473Z",
-      "version": "1.0.6",
-      "author": "Martion000",
-      "resumen": "+1",
-      "changes": [
-        "+ Diorama"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Diorama",
-            "lista": "mods",
-            "clave": "c:1748961"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.5",
-            "a": "1.0.6"
-          }
-        ],
-        "extras": null,
-        "cuantos": 2,
         "hayCambios": true
       }
     }
