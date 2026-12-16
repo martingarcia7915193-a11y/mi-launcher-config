@@ -1,0 +1,272 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "encargos_create"
+	group: "43589BBAA8893196"
+	icon: {
+		count: 1
+		id: "create:brass_ingot"
+	}
+	id: "678B5AB20E293ED6"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			id: "3A3E63A31F7D4E8C"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 2
+					id: "642279B408310F4D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "2335C4DB931BE5BC"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			id: "63CB27D7624E9199"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 3
+					id: "1AF79881D186B678"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "77E9C2BD3B75B83D"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			id: "4D7BF3DFE55B9203"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "475037535EAE0FB3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "1ECEA50C4EBE9FAF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "6BD492FDC3D790EE"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			id: "5F06A0FC49DCCA01"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4FC845861CEED51C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "1349F1DD634811DF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "490CAF41F9A93059"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			id: "372D5CF9AAB6F804"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 2
+					id: "2938211D332A99C5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "2A8D1D7E425F99AD"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:bar_of_chocolate"
+			}
+			id: "7F0BD510C1E47D47"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 2
+					id: "290F4868C127B081"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "2F4A31A8F12EE03E"
+					item: {
+						count: 1
+						id: "create:bar_of_chocolate"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "create:sweet_roll"
+			}
+			id: "6926567F7625EF7E"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 2
+					id: "7FC0EC8BAA820ABF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "7AC33910A34096BF"
+					item: {
+						count: 1
+						id: "create:sweet_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+	]
+}

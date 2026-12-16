@@ -1,0 +1,183 @@
+{
+	empty_weight: 0.0f
+	filename: "botin_alfa"
+	id: "31BA4F79412A1C13"
+	loot_size: 1
+	rewards: [
+		{
+			count: 3
+			id: "1C029AD23441D99C"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			type: "item"
+			weight: 30.0f
+		}
+		{
+			id: "26F673D4CAA274AB"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			type: "item"
+			weight: 10.0f
+		}
+		{
+			count: 5
+			id: "49CBCEB3689B503C"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			type: "item"
+			weight: 15.0f
+		}
+		{
+			id: "169BC16C0E5EB86A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			type: "item"
+			weight: 15.0f
+		}
+		{
+			id: "5DABBB05688BEC0C"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			type: "item"
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "2DF585B7E8463946"
+			item: {
+				count: 1
+				id: "cobblemon:max_revive"
+			}
+			type: "item"
+			weight: 8.0f
+		}
+		{
+			id: "70167B394D504479"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			type: "item"
+			weight: 6.0f
+		}
+		{
+			id: "13BCD6A5175659AB"
+			item: {
+				count: 1
+				id: "cobblemon:ability_capsule"
+			}
+			type: "item"
+			weight: 4.0f
+		}
+		{
+			id: "1F7BA329D7464827"
+			item: {
+				count: 1
+				id: "cobblemon:adamant_mint"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "333D4B07C2C9C5BC"
+			item: {
+				count: 1
+				id: "cobblemon:modest_mint"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "10392CB677EAF8B7"
+			item: {
+				count: 1
+				id: "cobblemon:jolly_mint"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "732441A24489C4F3"
+			item: {
+				count: 1
+				id: "cobblemon:timid_mint"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "47B14B1970DEF9D1"
+			item: {
+				count: 1
+				id: "cobblemon:fire_stone"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "1ABD498F41AC2397"
+			item: {
+				count: 1
+				id: "cobblemon:water_stone"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "277065BDC602ECD3"
+			item: {
+				count: 1
+				id: "cobblemon:thunder_stone"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "1EA0D895354A5391"
+			item: {
+				count: 1
+				id: "cobblemon:leaf_stone"
+			}
+			type: "item"
+			weight: 3.0f
+		}
+		{
+			id: "73BF36D56F744426"
+			item: {
+				count: 1
+				id: "cobblemon:moon_stone"
+			}
+			type: "item"
+			weight: 2.0f
+		}
+		{
+			id: "169B940F3E4E0024"
+			item: {
+				count: 1
+				id: "cobblemon:leftovers"
+			}
+			type: "item"
+			weight: 2.0f
+		}
+		{
+			id: "10218CB524ABBE16"
+			item: {
+				count: 1
+				id: "cobblemon:lucky_egg"
+			}
+			type: "item"
+			weight: 2.0f
+		}
+	]
+	use_title: false
+}

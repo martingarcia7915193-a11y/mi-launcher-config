@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -388,8 +388,48 @@
       "version": "MoreCobblemonTweaks 1.3.6 (NeoForge)"
     }
   ],
-  "extras_version": 9,
+  "extras_version": 10,
   "extras_files": [
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "sha": "32f9e656ea56fc75914430a65cc91e0479d30254",
+      "size": 60
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/caceria.snbt",
+      "sha": "de1351d191dc001e1a1c3fc5c9b23afaa0d98e4f",
+      "size": 2953
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/encargos_create.snbt",
+      "sha": "a78743ad953de21381d8b91f86ecc1597008e94c",
+      "size": 4036
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/profesor_pokedex.snbt",
+      "sha": "9df31c8c5057049dc4405f2229131aa3756e59ee",
+      "size": 14640
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/tablon.snbt",
+      "sha": "eaeb6c8a5a878df4f9cd41917920928e20f43650",
+      "size": 20199
+    },
+    {
+      "path": "config/ftbquests/quests/lang/en_us.snbt",
+      "sha": "c091dbe8fd56cbd63ea0301d19887e2323a76024",
+      "size": 10462
+    },
+    {
+      "path": "config/ftbquests/quests/lang/es_es.snbt",
+      "sha": "f36a7fbe981a94a69d5edb59246958978566370a",
+      "size": 10535
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/botin_alfa.snbt",
+      "sha": "5016e5177a94bb38f2c5cf2996fb8e1c514c1e42",
+      "size": 2552
+    },
     {
       "path": "kubejs/server_scripts/sin_mobs_vanilla.js",
       "sha": "cefff7e62c0da2337e16b0243bb9ec8afa0b6eaa",
@@ -407,6 +447,35 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-16T22:20:03.244Z",
+      "version": "1.0.29",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.28",
+            "a": "1.0.29"
+          }
+        ],
+        "extras": {
+          "de": 9,
+          "a": 10,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-16T02:03:05.694Z",
       "version": "1.0.28",
@@ -1194,49 +1263,6 @@
         ],
         "extras": null,
         "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T21:48:33.721Z",
-      "version": "1.0.9",
-      "author": "Martion000",
-      "resumen": "+3",
-      "changes": [
-        "+ Sodium",
-        "+ (Sodium) Chloride",
-        "+ Better Ping Display"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Sodium",
-            "lista": "mods",
-            "clave": "c:394468"
-          },
-          {
-            "nombre": "(Sodium) Chloride",
-            "lista": "mods",
-            "clave": "c:931925"
-          },
-          {
-            "nombre": "Better Ping Display",
-            "lista": "mods",
-            "clave": "c:292038"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.8",
-            "a": "1.0.9"
-          }
-        ],
-        "extras": null,
-        "cuantos": 4,
         "hayCambios": true
       }
     }

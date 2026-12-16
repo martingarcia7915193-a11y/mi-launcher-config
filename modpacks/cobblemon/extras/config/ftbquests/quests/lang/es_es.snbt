@@ -1,0 +1,310 @@
+{
+	chapter.061FD6A0B11AE2DC.title: "a"
+	chapter.36788765F5B4BC8A.chapter_subtitle: [
+		"Alfas y shinies: pagan mucho más."
+	]
+	chapter.36788765F5B4BC8A.title: "Cacería especial"
+	chapter.3D8E25C268BF4390.chapter_subtitle: [
+		"Logros de una sola vez: completá la Pokédex y cobrá."
+	]
+	chapter.3D8E25C268BF4390.title: "Profesor Pokédex"
+	chapter.678B5AB20E293ED6.chapter_subtitle: [
+		"Vendé lo que fabricás con Create."
+	]
+	chapter.678B5AB20E293ED6.title: "Encargos de Create"
+	chapter.7AEB3E7503264DB9.chapter_subtitle: [
+		"Misiones repetibles: la plata del día a día."
+	]
+	chapter.7AEB3E7503264DB9.title: "Tablón de recompensas"
+	chapter_group.43589BBAA8893196.title: "Dinero"
+	quest.11CB86CA4AE42B1F.quest_desc: [
+		"Capturá 5 Pokémon de tipo Normal. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.11CB86CA4AE42B1F.title: "Capturá 5 de tipo Normal"
+	quest.14BF69CF51FF877D.quest_desc: [
+		"Teracristalizá un Pokémon en un combate."
+		""
+		"&ePaga: 1 crown&r (512 spurs)"
+	]
+	quest.14BF69CF51FF877D.title: "Primera teracristalización"
+	quest.15FB1084AC10C822.quest_desc: [
+		"Capturá 5 Pokémon de tipo Fantasma. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.15FB1084AC10C822.title: "Capturá 5 de tipo Fantasma"
+	quest.19A97C603CD6DD8E.quest_desc: [
+		"Capturá un Pokémon &cAlfa&r. Se puede repetir."
+		""
+		"&ePaga: 1 crown&r (512 spurs)"
+	]
+	quest.19A97C603CD6DD8E.title: "Capturá un Alfa"
+	quest.210D6D11B5B23D0A.quest_desc: [
+		"Ganale un combate a un Pokémon &cAlfa&r (los más grandes, con ojos brillantes). Se puede repetir."
+		""
+		"&ePremio al azar&r del Botín de Alfa: monedas, caramelos, piedras evolutivas, mentas, objetos…"
+	]
+	quest.210D6D11B5B23D0A.title: "Derrotá un Alfa"
+	quest.213E59C4B68FD289.quest_desc: [
+		"Usá un movimiento Z en un combate."
+		""
+		"&ePaga: 1 crown&r (512 spurs)"
+	]
+	quest.213E59C4B68FD289.title: "Primer movimiento Z"
+	quest.2160F077C63905B4.quest_desc: [
+		"Capturá 5 Pokémon de tipo Volador. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.2160F077C63905B4.title: "Capturá 5 de tipo Volador"
+	quest.2290270869708E62.quest_desc: [
+		"Capturá 200 especies distintas (cuentan las registradas como capturadas en tu Pokédex)."
+		""
+		"&ePaga: 4 crown&r (2048 spurs)"
+	]
+	quest.2290270869708E62.title: "Registrá 200 especies"
+	quest.3111E59B40B54DE5.quest_desc: [
+		"Capturá 10 especies distintas (cuentan las registradas como capturadas en tu Pokédex)."
+		""
+		"&ePaga: 1 cog&r (64 spurs)"
+	]
+	quest.3111E59B40B54DE5.title: "Registrá 10 especies"
+	quest.372D5CF9AAB6F804.quest_desc: [
+		"Entregá 8 mecanismos de precisión (se consumen). Se puede repetir."
+		""
+		"&ePaga: 2 cog&r (128 spurs)"
+	]
+	quest.372D5CF9AAB6F804.title: "Entregá 8 mecanismos de precisión"
+	quest.377CC3047EF4CFF2.quest_desc: [
+		"Capturá un Pokémon &6shiny&r. Se puede repetir."
+		""
+		"&ePaga: 4 crown&r (2048 spurs)"
+	]
+	quest.377CC3047EF4CFF2.title: "Capturá un shiny"
+	quest.38DE43EC27E973E0.quest_desc: [
+		"Capturá 5 Pokémon de tipo Planta. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.38DE43EC27E973E0.title: "Capturá 5 de tipo Planta"
+	quest.3A36002B0AD16A4C.quest_desc: [
+		"Usá la máquina de fósiles para revivir un Pokémon."
+		""
+		"&ePaga: 4 cog&r (256 spurs)"
+	]
+	quest.3A36002B0AD16A4C.title: "Reviví un fósil"
+	quest.3A3E63A31F7D4E8C.quest_desc: [
+		"Entregá 64 aleación de andesita (se consumen). Se puede repetir."
+		""
+		"&ePaga: 2 sprocket&r (32 spurs)"
+	]
+	quest.3A3E63A31F7D4E8C.title: "Entregá 64 aleación de andesita"
+	quest.3DBF45DFDDB9D23A.quest_desc: [
+		"Capturá 3 Pokémon de nivel 30 o más. Se puede repetir."
+		""
+		"&ePaga: 1 cog + 2 sprocket&r (96 spurs)"
+	]
+	quest.3DBF45DFDDB9D23A.title: "Capturá 3 de nivel 30+"
+	quest.41922DB8CDD3F7B2.quest_desc: [
+		"Capturá 5 Pokémon de tipo Roca. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.41922DB8CDD3F7B2.title: "Capturá 5 de tipo Roca"
+	quest.41DA76E6479E4CAE.quest_desc: [
+		"Escaneá Pokémon con el escáner del Pokédex."
+		""
+		"&ePaga: 2 sprocket&r (32 spurs)"
+	]
+	quest.41DA76E6479E4CAE.title: "Escaneá 10 Pokémon"
+	quest.4564D7DA38E39D1C.quest_desc: [
+		"Hacé evolucionar 5 Pokémon."
+		""
+		"&ePaga: 1 cog&r (64 spurs)"
+	]
+	quest.4564D7DA38E39D1C.title: "Evolucioná 5 Pokémon"
+	quest.4D7BF3DFE55B9203.quest_desc: [
+		"Entregá 32 lingotes de latón (se consumen). Se puede repetir."
+		""
+		"&ePaga: 1 cog + 2 sprocket&r (96 spurs)"
+	]
+	quest.4D7BF3DFE55B9203.title: "Entregá 32 lingotes de latón"
+	quest.4FE30733584E6DC2.quest_desc: [
+		"Capturá 25 especies distintas (cuentan las registradas como capturadas en tu Pokédex)."
+		""
+		"&ePaga: 3 cog&r (192 spurs)"
+	]
+	quest.4FE30733584E6DC2.title: "Registrá 25 especies"
+	quest.5111E7659017279B.quest_desc: [
+		"Hacé evolucionar 20 Pokémon."
+		""
+		"&ePaga: 4 cog&r (256 spurs)"
+	]
+	quest.5111E7659017279B.title: "Evolucioná 20 Pokémon"
+	quest.53A716E47AF1DB58.quest_desc: [
+		"Capturá 5 Pokémon de tipo Siniestro. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.53A716E47AF1DB58.title: "Capturá 5 de tipo Siniestro"
+	quest.54DEF4D04E125274.quest_desc: [
+		"Capturá 5 Pokémon de tipo Hada. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.54DEF4D04E125274.title: "Capturá 5 de tipo Hada"
+	quest.561A1A5A50ACED36.quest_desc: [
+		"Escaneá Pokémon con el escáner del Pokédex."
+		""
+		"&ePaga: 1 crown&r (512 spurs)"
+	]
+	quest.561A1A5A50ACED36.title: "Escaneá 150 Pokémon"
+	quest.5637D837CF73FA7D.quest_desc: [
+		"Megaevolucioná un Pokémon en un combate."
+		""
+		"&ePaga: 1 crown&r (512 spurs)"
+	]
+	quest.5637D837CF73FA7D.title: "Primera megaevolución"
+	quest.58212E1C1F7E91E1.quest_desc: [
+		"Capturá 5 Pokémon de tipo Veneno. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.58212E1C1F7E91E1.title: "Capturá 5 de tipo Veneno"
+	quest.58E9212AD63D4E76.quest_desc: [
+		"Capturá 5 Pokémon de tipo Psíquico. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.58E9212AD63D4E76.title: "Capturá 5 de tipo Psíquico"
+	quest.5F06A0FC49DCCA01.quest_desc: [
+		"Entregá 16 tubos de electrones (se consumen). Se puede repetir."
+		""
+		"&ePaga: 1 cog + 2 sprocket&r (96 spurs)"
+	]
+	quest.5F06A0FC49DCCA01.title: "Entregá 16 tubos de electrones"
+	quest.5FAC7F367F9EDB43.quest_desc: [
+		"Ganale un combate a 10 Pokémon salvajes. Se puede repetir."
+		""
+		"&ePaga: 2 sprocket + 1 bevel&r (40 spurs)"
+	]
+	quest.5FAC7F367F9EDB43.title: "Derrotá 10 salvajes"
+	quest.620F90CE5F856F53.quest_desc: [
+		"Capturá 5 Pokémon de tipo Acero. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.620F90CE5F856F53.title: "Capturá 5 de tipo Acero"
+	quest.63CB27D7624E9199.quest_desc: [
+		"Entregá 64 engranajes (se consumen). Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.63CB27D7624E9199.title: "Entregá 64 engranajes"
+	quest.6696A55DF4CEA99F.quest_desc: [
+		"Capturá 50 especies distintas (cuentan las registradas como capturadas en tu Pokédex)."
+		""
+		"&ePaga: 1 crown&r (512 spurs)"
+	]
+	quest.6696A55DF4CEA99F.title: "Registrá 50 especies"
+	quest.671184A2400EB8B4.quest_desc: [
+		"Capturá 400 especies distintas (cuentan las registradas como capturadas en tu Pokédex)."
+		""
+		"&ePaga: 1 sun&r (4096 spurs)"
+	]
+	quest.671184A2400EB8B4.title: "Registrá 400 especies"
+	quest.6926567F7625EF7E.quest_desc: [
+		"Entregá 16 bollos dulces (se consumen). Se puede repetir."
+		""
+		"&ePaga: 2 sprocket&r (32 spurs)"
+	]
+	quest.6926567F7625EF7E.title: "Entregá 16 bollos dulces"
+	quest.692B8892865662F0.quest_desc: [
+		"Capturá 5 Pokémon de tipo Fuego. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.692B8892865662F0.title: "Capturá 5 de tipo Fuego"
+	quest.69C43E43527E3A38.quest_desc: [
+		"Capturá 5 Pokémon de tipo Eléctrico. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.69C43E43527E3A38.title: "Capturá 5 de tipo Eléctrico"
+	quest.6B6E736AF5E22786.quest_desc: [
+		"Capturá 3 Pokémon de noche. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.6B6E736AF5E22786.title: "Capturá 3 de noche"
+	quest.6E0831B1A28F2B08.quest_desc: [
+		"Capturá 5 Pokémon de tipo Hielo. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.6E0831B1A28F2B08.title: "Capturá 5 de tipo Hielo"
+	quest.6EA10532647D3515.quest_desc: [
+		"Capturá 5 Pokémon de tipo Bicho. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.6EA10532647D3515.title: "Capturá 5 de tipo Bicho"
+	quest.711321E523C4555A.quest_desc: [
+		"Pescá 5 Pokémon con una Poké Caña. Se puede repetir."
+		""
+		"&ePaga: 2 sprocket + 1 bevel&r (40 spurs)"
+	]
+	quest.711321E523C4555A.title: "Pescá 5 Pokémon"
+	quest.7151948B625A64C8.quest_desc: [
+		"Capturá 5 Pokémon de tipo Agua. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.7151948B625A64C8.title: "Capturá 5 de tipo Agua"
+	quest.72763CBFFA84B748.quest_desc: [
+		"Capturá 5 Pokémon de tipo Dragón. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.72763CBFFA84B748.title: "Capturá 5 de tipo Dragón"
+	quest.741628AD1CD9CE28.quest_desc: [
+		"Capturá 100 especies distintas (cuentan las registradas como capturadas en tu Pokédex)."
+		""
+		"&ePaga: 2 crown&r (1024 spurs)"
+	]
+	quest.741628AD1CD9CE28.title: "Registrá 100 especies"
+	quest.743D7E800C9019C1.quest_desc: [
+		"Escaneá Pokémon con el escáner del Pokédex."
+		""
+		"&ePaga: 2 cog&r (128 spurs)"
+	]
+	quest.743D7E800C9019C1.title: "Escaneá 50 Pokémon"
+	quest.7829418F8EA94492.quest_desc: [
+		"Capturá 5 Pokémon de tipo Tierra. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.7829418F8EA94492.title: "Capturá 5 de tipo Tierra"
+	quest.79E4968102924B8A.quest_desc: [
+		"Hacé evolucionar 50 Pokémon."
+		""
+		"&ePaga: 1 crown + 4 cog&r (768 spurs)"
+	]
+	quest.79E4968102924B8A.title: "Evolucioná 50 Pokémon"
+	quest.7CFAA8B2A60E2177.quest_desc: [
+		"Capturá 5 Pokémon de tipo Lucha. Se puede repetir."
+		""
+		"&ePaga: 3 sprocket&r (48 spurs)"
+	]
+	quest.7CFAA8B2A60E2177.title: "Capturá 5 de tipo Lucha"
+	quest.7F0BD510C1E47D47.quest_desc: [
+		"Entregá 16 barras de chocolate (se consumen). Se puede repetir."
+		""
+		"&ePaga: 2 sprocket&r (32 spurs)"
+	]
+	quest.7F0BD510C1E47D47.title: "Entregá 16 barras de chocolate"
+	reward.1CEEDAD7B5250EB6.title: "a"
+	reward_table.31BA4F79412A1C13.title: "Botín de Alfa"
+}
