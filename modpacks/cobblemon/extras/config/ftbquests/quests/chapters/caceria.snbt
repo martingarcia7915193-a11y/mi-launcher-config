@@ -7,7 +7,7 @@
 		count: 1
 		id: "minecraft:nether_star"
 	}
-	id: "36788765F5B4BC8A"
+	id: "377CC3047EF4CFF2"
 	images: [ ]
 	order_index: 3
 	quest_links: [ ]
@@ -18,12 +18,12 @@
 				count: 1
 				id: "minecraft:nether_star"
 			}
-			id: "210D6D11B5B23D0A"
+			id: "5EEC0B4C42A2C054"
 			rewards: [
 				{
 					auto: "enabled"
-					id: "5EEC0B4C42A2C054"
-					table_id: 3583263835729566739L
+					id: "30E7E50F2BFCD809"
+					table_id: 8857241764439150009L
 					type: "random"
 				}
 			]
@@ -41,7 +41,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "30E7E50F2BFCD809"
+					id: "10218CB524ABBE16"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -69,16 +69,15 @@
 				count: 1
 				id: "cobblemon:ultra_ball"
 			}
-			id: "19A97C603CD6DD8E"
+			id: "213E091DAD8B4FBB"
 			rewards: [
 				{
 					auto: "enabled"
-					id: "213E091DAD8B4FBB"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					command: "/numismatics pay @p 512 SPUR"
+					id: "3A9DBF239EBE99F8"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -95,7 +94,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "3A9DBF239EBE99F8"
+					id: "210D6D11B5B23D0A"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -123,17 +122,15 @@
 				count: 1
 				id: "minecraft:glow_ink_sac"
 			}
-			id: "377CC3047EF4CFF2"
+			id: "3D7314F5824AAE82"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 4
-					id: "3D7314F5824AAE82"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					command: "/numismatics pay @p 2048 SPUR"
+					id: "6237F71492453C05"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -150,7 +147,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "6237F71492453C05"
+					id: "19A97C603CD6DD8E"
 					max_level: 0
 					max_turns: 0
 					min_level: 0

@@ -1,7 +1,7 @@
 {
   "id": "cobblemon",
   "name": "Cobblemon",
-  "version": "1.0.29",
+  "version": "1.0.30",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -388,7 +388,7 @@
       "version": "MoreCobblemonTweaks 1.3.6 (NeoForge)"
     }
   ],
-  "extras_version": 10,
+  "extras_version": 11,
   "extras_files": [
     {
       "path": "config/ftbquests/quests/chapter_groups.snbt",
@@ -397,38 +397,38 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/caceria.snbt",
-      "sha": "de1351d191dc001e1a1c3fc5c9b23afaa0d98e4f",
-      "size": 2953
+      "sha": "31a695fb9a21342990e296822b4e6aecdafe6a2c",
+      "size": 2992
     },
     {
       "path": "config/ftbquests/quests/chapters/encargos_create.snbt",
-      "sha": "a78743ad953de21381d8b91f86ecc1597008e94c",
-      "size": 4036
+      "sha": "28398e3218c42b21b32238f85a752a9581e8095e",
+      "size": 3814
     },
     {
       "path": "config/ftbquests/quests/chapters/profesor_pokedex.snbt",
-      "sha": "9df31c8c5057049dc4405f2229131aa3756e59ee",
-      "size": 14640
+      "sha": "45fc887672f18214debcc253ff30d15151935f31",
+      "size": 14813
     },
     {
       "path": "config/ftbquests/quests/chapters/tablon.snbt",
-      "sha": "eaeb6c8a5a878df4f9cd41917920928e20f43650",
-      "size": 20199
+      "sha": "8753eef4c8eed4b9a2f8cf1a57775cbdab1347e4",
+      "size": 20866
     },
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
-      "sha": "c091dbe8fd56cbd63ea0301d19887e2323a76024",
-      "size": 10462
+      "sha": "fc272eab67f8b34d29267ed0e2a16c6a9934842e",
+      "size": 12034
     },
     {
       "path": "config/ftbquests/quests/lang/es_es.snbt",
-      "sha": "f36a7fbe981a94a69d5edb59246958978566370a",
-      "size": 10535
+      "sha": "e1f7d1f385c94c4746354b29deca706a754132c1",
+      "size": 12107
     },
     {
       "path": "config/ftbquests/quests/reward_tables/botin_alfa.snbt",
-      "sha": "5016e5177a94bb38f2c5cf2996fb8e1c514c1e42",
-      "size": 2552
+      "sha": "884a68c21be79c595cad43292caccdb8696c421d",
+      "size": 2598
     },
     {
       "path": "kubejs/server_scripts/sin_mobs_vanilla.js",
@@ -447,6 +447,35 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-16T22:36:27.794Z",
+      "version": "1.0.30",
+      "author": "Martion000",
+      "resumen": "configs",
+      "changes": [
+        "~ Configs actualizados"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.29",
+            "a": "1.0.30"
+          }
+        ],
+        "extras": {
+          "de": 10,
+          "a": 11,
+          "primeraVez": false
+        },
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-16T22:20:03.244Z",
       "version": "1.0.29",
@@ -1228,37 +1257,6 @@
             "nombre": "versión del modpack",
             "de": "1.0.10",
             "a": "1.0.11"
-          }
-        ],
-        "extras": null,
-        "cuantos": 2,
-        "hayCambios": true
-      }
-    },
-    {
-      "date": "2026-12-13T21:55:17.998Z",
-      "version": "1.0.10",
-      "author": "Martion000",
-      "resumen": "+1",
-      "changes": [
-        "+ Cobblemon Catch Rate Display"
-      ],
-      "cambios": {
-        "agregados": [
-          {
-            "nombre": "Cobblemon Catch Rate Display",
-            "lista": "mods",
-            "clave": "c:1450604"
-          }
-        ],
-        "quitados": [],
-        "actualizados": [],
-        "campos": [
-          {
-            "campo": "version",
-            "nombre": "versión del modpack",
-            "de": "1.0.9",
-            "a": "1.0.10"
           }
         ],
         "extras": null,

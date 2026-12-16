@@ -7,7 +7,7 @@
 		count: 1
 		id: "cobblemon:pokedex_red"
 	}
-	id: "3D8E25C268BF4390"
+	id: "213E59C4B68FD289"
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
@@ -21,12 +21,11 @@
 			rewards: [
 				{
 					auto: "enabled"
+					command: "/numismatics pay @p 64 SPUR"
 					id: "2B44EF6D133E76C3"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -75,13 +74,11 @@
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
+					command: "/numismatics pay @p 192 SPUR"
 					id: "7C80355097FF2846"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -130,12 +127,11 @@
 			rewards: [
 				{
 					auto: "enabled"
+					command: "/numismatics pay @p 512 SPUR"
 					id: "64E568ED1BF90B8F"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -184,13 +180,11 @@
 			rewards: [
 				{
 					auto: "enabled"
-					count: 2
+					command: "/numismatics pay @p 1024 SPUR"
 					id: "7FC6855CE5A07D0A"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			size: 1.2d
@@ -240,13 +234,11 @@
 			rewards: [
 				{
 					auto: "enabled"
-					count: 4
+					command: "/numismatics pay @p 2048 SPUR"
 					id: "79501083A18E91E1"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			size: 1.2d
@@ -296,12 +288,11 @@
 			rewards: [
 				{
 					auto: "enabled"
+					command: "/numismatics pay @p 4096 SPUR"
 					id: "34867B6A9D187587"
-					item: {
-						count: 1
-						id: "numismatics:sun"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			size: 1.2d
@@ -348,13 +339,11 @@
 			rewards: [
 				{
 					auto: "enabled"
-					count: 2
+					command: "/numismatics pay @p 32 SPUR"
 					id: "64262E03DB8F0A95"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -403,13 +392,11 @@
 			rewards: [
 				{
 					auto: "enabled"
-					count: 2
+					command: "/numismatics pay @p 128 SPUR"
 					id: "1DB9713B175B83C0"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -458,12 +445,11 @@
 			rewards: [
 				{
 					auto: "enabled"
+					command: "/numismatics pay @p 512 SPUR"
 					id: "62AFEB6BF17BE662"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -509,12 +495,11 @@
 			rewards: [
 				{
 					auto: "enabled"
+					command: "/numismatics pay @p 64 SPUR"
 					id: "1EA1B6945B7139C0"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -563,13 +548,11 @@
 			rewards: [
 				{
 					auto: "enabled"
-					count: 4
+					command: "/numismatics pay @p 256 SPUR"
 					id: "698DFD3530BD4920"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -614,26 +597,15 @@
 				count: 1
 				id: "cobblemon:fire_stone"
 			}
-			id: "79E4968102924B8A"
+			id: "2283B6F46DCEE3F9"
 			rewards: [
 				{
 					auto: "enabled"
+					command: "/numismatics pay @p 768 SPUR"
 					id: "2B6213F484676B1E"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					count: 4
-					id: "2283B6F46DCEE3F9"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -675,17 +647,15 @@
 				count: 1
 				id: "cobblemon:fossil_analyzer"
 			}
-			id: "3A36002B0AD16A4C"
+			id: "24C86EEAC61FC9F8"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 4
-					id: "24C86EEAC61FC9F8"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					command: "/numismatics pay @p 256 SPUR"
+					id: "5DB21E5D035E0CFB"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -700,7 +670,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "5DB21E5D035E0CFB"
+					id: "79E4968102924B8A"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -727,16 +697,15 @@
 				count: 1
 				id: "mega_showdown:keystone"
 			}
-			id: "5637D837CF73FA7D"
+			id: "50C06118FDA6CD80"
 			rewards: [
 				{
 					auto: "enabled"
-					id: "50C06118FDA6CD80"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					command: "/numismatics pay @p 512 SPUR"
+					id: "579893F7186CBBA4"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -751,7 +720,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "579893F7186CBBA4"
+					id: "3A36002B0AD16A4C"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -778,16 +747,15 @@
 				count: 1
 				id: "mega_showdown:tera_orb"
 			}
-			id: "14BF69CF51FF877D"
+			id: "6F56DC1285313505"
 			rewards: [
 				{
 					auto: "enabled"
-					id: "6F56DC1285313505"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					command: "/numismatics pay @p 512 SPUR"
+					id: "6013B45850D1645D"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -802,7 +770,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "6013B45850D1645D"
+					id: "5637D837CF73FA7D"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -829,16 +797,15 @@
 				count: 1
 				id: "mega_showdown:z_ring"
 			}
-			id: "213E59C4B68FD289"
+			id: "4AC303311ED444D9"
 			rewards: [
 				{
 					auto: "enabled"
-					id: "4AC303311ED444D9"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					command: "/numismatics pay @p 512 SPUR"
+					id: "499FDA759C4F52BC"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -853,7 +820,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "499FDA759C4F52BC"
+					id: "14BF69CF51FF877D"
 					max_level: 0
 					max_turns: 0
 					min_level: 0

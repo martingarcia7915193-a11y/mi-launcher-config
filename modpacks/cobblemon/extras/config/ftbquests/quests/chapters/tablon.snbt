@@ -7,7 +7,7 @@
 		count: 1
 		id: "minecraft:oak_sign"
 	}
-	id: "7AEB3E7503264DB9"
+	id: "711321E523C4555A"
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
@@ -18,24 +18,22 @@
 				count: 1
 				id: "minecraft:white_wool"
 			}
-			id: "11CB86CA4AE42B1F"
+			id: "6D153F3EB79A3C64"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "6D153F3EB79A3C64"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "62F576CDB964601C"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -43,7 +41,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "62F576CDB964601C"
+					id: "3D8E25C268BF4390"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -71,24 +69,22 @@
 				count: 1
 				id: "minecraft:blaze_powder"
 			}
-			id: "692B8892865662F0"
+			id: "1F2EE06D650BCE4E"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "1F2EE06D650BCE4E"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "7340D8F57291ED31"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -96,7 +92,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "7340D8F57291ED31"
+					id: "11CB86CA4AE42B1F"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -124,24 +120,22 @@
 				count: 1
 				id: "minecraft:water_bucket"
 			}
-			id: "7151948B625A64C8"
+			id: "7F4113ED1CA55851"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "7F4113ED1CA55851"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "6BE28CE27CC658E1"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -149,7 +143,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "6BE28CE27CC658E1"
+					id: "692B8892865662F0"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -177,24 +171,22 @@
 				count: 1
 				id: "minecraft:oak_sapling"
 			}
-			id: "38DE43EC27E973E0"
+			id: "518B550E9E554100"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "518B550E9E554100"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "6879D0CA00712EF6"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -202,7 +194,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "6879D0CA00712EF6"
+					id: "7151948B625A64C8"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -230,24 +222,22 @@
 				count: 1
 				id: "minecraft:glowstone_dust"
 			}
-			id: "69C43E43527E3A38"
+			id: "1793454B267C36A5"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "1793454B267C36A5"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "1F2A8FB163652FBE"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -255,7 +245,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "1F2A8FB163652FBE"
+					id: "38DE43EC27E973E0"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -283,24 +273,22 @@
 				count: 1
 				id: "minecraft:ice"
 			}
-			id: "6E0831B1A28F2B08"
+			id: "275E8EB7F3F4003C"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "275E8EB7F3F4003C"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "4037ADF64BDB82D2"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -308,7 +296,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "4037ADF64BDB82D2"
+					id: "69C43E43527E3A38"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -336,24 +324,22 @@
 				count: 1
 				id: "minecraft:iron_sword"
 			}
-			id: "7CFAA8B2A60E2177"
+			id: "72761EFFD3937A5E"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "72761EFFD3937A5E"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "7FEF8E36B8D205C6"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -361,7 +347,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "7FEF8E36B8D205C6"
+					id: "6E0831B1A28F2B08"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -389,24 +375,22 @@
 				count: 1
 				id: "minecraft:spider_eye"
 			}
-			id: "58212E1C1F7E91E1"
+			id: "64A70B1D20972A27"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "64A70B1D20972A27"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "6CB9D264E2D2B2B5"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -414,7 +398,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "6CB9D264E2D2B2B5"
+					id: "7CFAA8B2A60E2177"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -442,24 +426,22 @@
 				count: 1
 				id: "minecraft:dirt"
 			}
-			id: "7829418F8EA94492"
+			id: "5007DBBE5C47BEEB"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "5007DBBE5C47BEEB"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "684D646D7633353F"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -467,7 +449,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "684D646D7633353F"
+					id: "58212E1C1F7E91E1"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -495,24 +477,22 @@
 				count: 1
 				id: "minecraft:feather"
 			}
-			id: "2160F077C63905B4"
+			id: "3F62234014D83D20"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "3F62234014D83D20"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "1F4BEA0BEE07F01A"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -520,7 +500,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "1F4BEA0BEE07F01A"
+					id: "7829418F8EA94492"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -548,24 +528,22 @@
 				count: 1
 				id: "minecraft:amethyst_shard"
 			}
-			id: "58E9212AD63D4E76"
+			id: "69DDAEF2EA80186B"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "69DDAEF2EA80186B"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "69E10499D2C1B744"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -573,7 +551,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "69E10499D2C1B744"
+					id: "2160F077C63905B4"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -601,24 +579,22 @@
 				count: 1
 				id: "minecraft:cobweb"
 			}
-			id: "6EA10532647D3515"
+			id: "7BD767BB094A4CE9"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "7BD767BB094A4CE9"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "7C9D932C101AB77B"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -626,7 +602,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "7C9D932C101AB77B"
+					id: "58E9212AD63D4E76"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -654,24 +630,22 @@
 				count: 1
 				id: "minecraft:cobblestone"
 			}
-			id: "41922DB8CDD3F7B2"
+			id: "797A8E0AEDF4F6A1"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "797A8E0AEDF4F6A1"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "303A6FEFBFD6B6AD"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -679,7 +653,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "303A6FEFBFD6B6AD"
+					id: "6EA10532647D3515"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -707,24 +681,22 @@
 				count: 1
 				id: "minecraft:soul_lantern"
 			}
-			id: "15FB1084AC10C822"
+			id: "30ED8A04EB9E85DB"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "30ED8A04EB9E85DB"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "7785F0518DF7A6A3"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -732,7 +704,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "7785F0518DF7A6A3"
+					id: "41922DB8CDD3F7B2"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -760,24 +732,22 @@
 				count: 1
 				id: "minecraft:dragon_breath"
 			}
-			id: "72763CBFFA84B748"
+			id: "2F812540CAC2D5D4"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "2F812540CAC2D5D4"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "3DA5911792318F56"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -785,7 +755,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "3DA5911792318F56"
+					id: "15FB1084AC10C822"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -813,24 +783,22 @@
 				count: 1
 				id: "minecraft:black_dye"
 			}
-			id: "53A716E47AF1DB58"
+			id: "6248A26EDC25F845"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "6248A26EDC25F845"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "1C396AEE4BE00176"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -838,7 +806,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "1C396AEE4BE00176"
+					id: "72763CBFFA84B748"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -866,24 +834,22 @@
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			id: "620F90CE5F856F53"
+			id: "53F5C929391743B5"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "53F5C929391743B5"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "2328A33074AA4E0D"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -891,7 +857,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "2328A33074AA4E0D"
+					id: "53A716E47AF1DB58"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -919,24 +885,22 @@
 				count: 1
 				id: "minecraft:pink_dye"
 			}
-			id: "54DEF4D04E125274"
+			id: "38CD2C6EE7531506"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "38CD2C6EE7531506"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 10 SPUR"
+					id: "3AEB1BA40DF6FFAB"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -944,7 +908,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "3AEB1BA40DF6FFAB"
+					id: "620F90CE5F856F53"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -970,35 +934,26 @@
 			can_repeat: true
 			icon: {
 				count: 1
-				id: "minecraft:iron_sword"
+				id: "cobblemon:poke_ball"
 			}
-			id: "5FAC7F367F9EDB43"
+			id: "2C29790C8B2C596C"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 2
-					id: "2C29790C8B2C596C"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "58CD5BBDFE63D156"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
+					command: "/numismatics pay @p 5 SPUR"
+					id: "3450652CE8DDF228"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
+			shape: "hexagon"
+			size: 1.3d
 			tasks: [
 				{
 					abilities: ""
-					action: "defeat"
-					amount: 10L
+					action: "catch"
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -1006,7 +961,58 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "3450652CE8DDF228"
+					id: "54DEF4D04E125274"
+					max_level: 0
+					max_turns: 0
+					min_level: 0
+					moves: ""
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					raid_tiers: ""
+					region: ""
+					shiny: false
+					targetPlayer: ""
+					time_max: 24000L
+					time_min: 0L
+					trainers: ""
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			id: "1AF7D18FF7F73B3D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/numismatics pay @p 4 SPUR"
+					id: "5FAC7F367F9EDB43"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					abilities: ""
+					action: "defeat"
+					amount: 1L
+					aspects: ""
+					biome: ""
+					dex_progress: "seen"
+					dimension: ""
+					form: ""
+					gender: ""
+					held_items: ""
+					id: "58CD5BBDFE63D156"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -1034,24 +1040,22 @@
 				count: 1
 				id: "minecraft:clock"
 			}
-			id: "6B6E736AF5E22786"
+			id: "16BE225108C257F0"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 3
-					id: "11A4884B8F6C038E"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					command: "/numismatics pay @p 16 SPUR"
+					id: "6B6E736AF5E22786"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 3L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -1059,7 +1063,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "1AF7D18FF7F73B3D"
+					id: "11A4884B8F6C038E"
 					max_level: 0
 					max_turns: 0
 					min_level: 0
@@ -1091,29 +1095,18 @@
 			rewards: [
 				{
 					auto: "enabled"
-					id: "538678D3479302EC"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					count: 2
+					command: "/numismatics pay @p 32 SPUR"
 					id: "242E2E28F67318D5"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "catch"
-					amount: 3L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
@@ -1121,7 +1114,7 @@
 					form: ""
 					gender: ""
 					held_items: ""
-					id: "16BE225108C257F0"
+					id: "538678D3479302EC"
 					max_level: 0
 					max_turns: 0
 					min_level: 30
@@ -1149,33 +1142,22 @@
 				count: 1
 				id: "cobblemon:poke_rod"
 			}
-			id: "711321E523C4555A"
+			id: "2C827BC3AA7F8956"
 			rewards: [
 				{
 					auto: "enabled"
-					count: 2
+					command: "/numismatics pay @p 8 SPUR"
 					id: "2155426339641F46"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "2C827BC3AA7F8956"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
 				{
 					abilities: ""
 					action: "fishing"
-					amount: 5L
+					amount: 1L
 					aspects: ""
 					biome: ""
 					dex_progress: "seen"
