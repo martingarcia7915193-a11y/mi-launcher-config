@@ -11,13 +11,15 @@
       "name": "Sodium",
       "curseforge_id": 394468,
       "version_id": "8756580",
-      "version": "Sodium 0.8.13 for NeoForge 1.21.1"
+      "version": "Sodium 0.8.13 for NeoForge 1.21.1",
+      "grupo": "Optimizacion"
     },
     {
       "name": "(Sodium) Chloride",
       "curseforge_id": 931925,
       "version_id": "8462029",
-      "version": "chloride-1.8.1-NEOFORGE-1.21.1"
+      "version": "chloride-1.8.1-NEOFORGE-1.21.1",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Just Enough Items (JEI)",
@@ -65,7 +67,8 @@
       "name": "Clumps",
       "curseforge_id": 256717,
       "version_id": "5623731",
-      "version": "Clumps-neoforge-1.21.1-19.0.0.1.jar"
+      "version": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Xaero's World Map",
@@ -121,7 +124,8 @@
       "name": "Connectivity",
       "curseforge_id": 470193,
       "version_id": "9008904",
-      "version": "connectivity-1.21.1-7.7.jar"
+      "version": "connectivity-1.21.1-7.7.jar",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Cupboard",
@@ -139,7 +143,8 @@
       "name": "Lithium (Fabric/NeoForge)",
       "curseforge_id": 360438,
       "version_id": "8330365",
-      "version": "Lithium mc1.21.1-0.15.4 for Neoforge"
+      "version": "Lithium mc1.21.1-0.15.4 for Neoforge",
+      "grupo": "Optimizacion"
     },
     {
       "name": "FTB Library (NeoForge)",
@@ -1012,13 +1017,15 @@
       "name": "Concurrent Chunk Management Engine",
       "curseforge_id": 533097,
       "version_id": "9344813",
-      "version": "0.4.0-alpha.0.124 backport devbuild for 1.21.1"
+      "version": "0.4.0-alpha.0.124 backport devbuild for 1.21.1",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Simple Backups",
       "curseforge_id": 583228,
       "version_id": "7965880",
-      "version": "SimpleBackups-1.21-4.0.30.jar"
+      "version": "SimpleBackups-1.21-4.0.30.jar",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Create Confectionery",
@@ -1173,13 +1180,15 @@
       "name": "FerriteCore ((Neo)Forge)",
       "curseforge_id": 429235,
       "version_id": "7524151",
-      "version": "ferritecore-7.0.3-neoforge"
+      "version": "ferritecore-7.0.3-neoforge",
+      "grupo": "Optimizacion"
     },
     {
       "name": "ModernFix",
       "curseforge_id": 790626,
       "version_id": "9309399",
-      "version": "modernfix-neoforge-5.27.27+mc1.21.1.jar"
+      "version": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Spice of Life: Carrot Edition",
@@ -3260,7 +3269,8 @@
   ],
   "grupos": {
     "mods": [
-      "Create"
+      "Create",
+      "Optimizacion"
     ]
   }
 }
