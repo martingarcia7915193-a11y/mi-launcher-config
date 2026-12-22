@@ -95,13 +95,15 @@
       "name": "Create",
       "curseforge_id": 328085,
       "version_id": "7963363",
-      "version": "Create 6.0.10 for mc1.21.1"
+      "version": "Create 6.0.10 for mc1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Create Aeronautics",
       "curseforge_id": 676721,
       "version_id": "9711672",
-      "version": "Create Aeronautics 1.3.3 for mc1.21.1"
+      "version": "Create Aeronautics 1.3.3 for mc1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Sable",
@@ -201,13 +203,15 @@
       "name": "Sophisticated Storage Create Integration",
       "curseforge_id": 1226755,
       "version_id": "9151604",
-      "version": "sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar"
+      "version": "sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar",
+      "grupo": "Create"
     },
     {
       "name": "Sophisticated Backpacks Create Integration",
       "curseforge_id": 1238567,
       "version_id": "9151543",
-      "version": "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
+      "version": "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
+      "grupo": "Create"
     },
     {
       "name": "Sophisticated JEI Index",
@@ -303,13 +307,15 @@
       "name": "Create: Enchantment Industry",
       "curseforge_id": 688768,
       "version_id": "9104664",
-      "version": "Create: Enchantment Industry 2.5.4b for Create 1.21.1-6.0.10"
+      "version": "Create: Enchantment Industry 2.5.4b for Create 1.21.1-6.0.10",
+      "grupo": "Create"
     },
     {
       "name": "Create: Dragons Plus",
       "curseforge_id": 1216624,
       "version_id": "8900055",
-      "version": "Create: Dragons Plus 1.11.9 for Create 1.21.1-6.0.10"
+      "version": "Create: Dragons Plus 1.11.9 for Create 1.21.1-6.0.10",
+      "grupo": "Create"
     },
     {
       "name": "Construction Wands Revived",
@@ -321,19 +327,22 @@
       "name": "Create Crafts & Additions",
       "curseforge_id": 439890,
       "version_id": "9029800",
-      "version": "createaddition-neoforge-1.21.1-1.7.2"
+      "version": "createaddition-neoforge-1.21.1-1.7.2",
+      "grupo": "Create"
     },
     {
       "name": "Create: Copycats+",
       "curseforge_id": 968398,
       "version_id": "9504789",
-      "version": "copycats-3.0.11+mc.1.21.1-neoforge"
+      "version": "copycats-3.0.11+mc.1.21.1-neoforge",
+      "grupo": "Create"
     },
     {
       "name": "Create Stuff 'N Additions",
       "curseforge_id": 466792,
       "version_id": "8664066",
-      "version": "Create S&A 1.21.1 V2.1.4b"
+      "version": "Create S&A 1.21.1 V2.1.4b",
+      "grupo": "Create"
     },
     {
       "name": "Arkadia: Tank Curios",
@@ -349,7 +358,8 @@
       "name": "Rechiseled: Create",
       "curseforge_id": 888624,
       "version_id": "8302843",
-      "version": "Rechiseled: Create 1.1.1 for NeoForge 1.21"
+      "version": "Rechiseled: Create 1.1.1 for NeoForge 1.21",
+      "grupo": "Create"
     },
     {
       "name": "Rechiseled",
@@ -390,13 +400,15 @@
       "name": "Create: Hypertubes",
       "curseforge_id": 1281336,
       "version_id": "8541877",
-      "version": "Hypertubes 0.6.0 NEOFORGE"
+      "version": "Hypertubes 0.6.0 NEOFORGE",
+      "grupo": "Create"
     },
     {
       "name": "Create: Connected",
       "curseforge_id": 947914,
       "version_id": "9868814",
-      "version": "create_connected 1.3.4-mc1.21.1"
+      "version": "create_connected 1.3.4-mc1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "OpenBlocks Elevator",
@@ -408,79 +420,92 @@
       "name": "Create: Interiors",
       "curseforge_id": 906239,
       "version_id": "8974633",
-      "version": "Interiors 0.6.1 for NeoForge 1.21.1 v3 "
+      "version": "Interiors 0.6.1 for NeoForge 1.21.1 v3 ",
+      "grupo": "Create"
     },
     {
       "name": "Create: Coasters Simulated",
       "curseforge_id": 1601871,
       "version_id": "9654233",
-      "version": "Create: Coasters Simulated 0.1.6"
+      "version": "Create: Coasters Simulated 0.1.6",
+      "grupo": "Create"
     },
     {
       "name": "Create: Linear Bearing",
       "curseforge_id": 1556708,
       "version_id": "8181069",
-      "version": "linearbearing-1.2.6.jar"
+      "version": "linearbearing-1.2.6.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: Trading Floor",
       "curseforge_id": 1102591,
       "version_id": "7625579",
-      "version": "Create: Trading Floor 3.0.16 Neoforge 1.21.1"
+      "version": "Create: Trading Floor 3.0.16 Neoforge 1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Create: Escalated",
       "curseforge_id": 1260145,
       "version_id": "8679269",
-      "version": "Create: Escalated v1.3.2 for NeoForge 1.21.1, Create v6.0.7+"
+      "version": "Create: Escalated v1.3.2 for NeoForge 1.21.1, Create v6.0.7+",
+      "grupo": "Create"
     },
     {
       "name": "Create: Metallurgy",
       "curseforge_id": 1007404,
       "version_id": "8128243",
-      "version": "Create Metallurgy 1.0.3-1.21.1 for Create 6.0.10"
+      "version": "Create Metallurgy 1.0.3-1.21.1 for Create 6.0.10",
+      "grupo": "Create"
     },
     {
       "name": "Create: Bits 'n' Bobs",
       "curseforge_id": 1398383,
       "version_id": "8886545",
-      "version": "Create Bits 'n' Bobs 2.3.5 NeoForge 1.21.1"
+      "version": "Create Bits 'n' Bobs 2.3.5 NeoForge 1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Create: Transmission!",
       "curseforge_id": 1354280,
       "version_id": "8646664",
-      "version": "createtransmission-1.2.2+neoforge-create6-1.21.1.jar"
+      "version": "createtransmission-1.2.2+neoforge-create6-1.21.1.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: Vibrant Vaults",
       "curseforge_id": 1251719,
       "version_id": "6463890",
-      "version": "Create: Vibrant Vaults 0.3.2"
+      "version": "Create: Vibrant Vaults 0.3.2",
+      "grupo": "Create"
     },
     {
       "name": "Create: Mobile Packages",
       "curseforge_id": 1232978,
       "version_id": "9067013",
-      "version": "Create: Mobile Packages 1.21.1-0.7.8"
+      "version": "Create: Mobile Packages 1.21.1-0.7.8",
+      "grupo": "Create"
     },
     {
       "name": "Create: Aeroworks",
       "curseforge_id": 1522473,
       "version_id": "8743051",
-      "version": "1.5.0+mc1.21.1"
+      "version": "1.5.0+mc1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Create Train Parts",
       "curseforge_id": 1294279,
       "version_id": "8482079",
-      "version": "create_train_parts-0.5.2-1.21.1-6.0.10-281.jar"
+      "version": "create_train_parts-0.5.2-1.21.1-6.0.10-281.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: Lift n' Load |  Simulated/Aeronautics Addon",
       "curseforge_id": 1517465,
       "version_id": "8872270",
-      "version": "Lift-n-Load-1.21.1-1.1 Snapshot B"
+      "version": "Lift-n-Load-1.21.1-1.1 Snapshot B",
+      "grupo": "Create"
     },
     {
       "name": "Farmer's Delight",
@@ -498,37 +523,43 @@
       "name": "Create More: Vertical Belts",
       "curseforge_id": 1455587,
       "version_id": "7584940",
-      "version": "cmverticaladditions-neoforge-1.0.0.jar"
+      "version": "cmverticaladditions-neoforge-1.0.0.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create More: Parallel Pipes",
       "curseforge_id": 1283321,
       "version_id": "7377910",
-      "version": "cmparallelpipes-neoforge-2.0.2.jar"
+      "version": "cmparallelpipes-neoforge-2.0.2.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: FluidLogistics",
       "curseforge_id": 1475079,
       "version_id": "9712748",
-      "version": "Create: FluidLogistic 1.3.3"
+      "version": "Create: FluidLogistic 1.3.3",
+      "grupo": "Create"
     },
     {
       "name": "Create: Rock & Stone",
       "curseforge_id": 1370563,
       "version_id": "8729955",
-      "version": "create_rns-1.3.1-1.21.1-6.jar"
+      "version": "create_rns-1.3.1-1.21.1-6.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create Propulsion: Simulated",
       "curseforge_id": 1522736,
       "version_id": "8496246",
-      "version": "1.1.5"
+      "version": "1.1.5",
+      "grupo": "Create"
     },
     {
       "name": "Create Stuff 'N Additions x Sable & Aeronautics Compat",
       "curseforge_id": 1541139,
       "version_id": "9000433",
-      "version": "SableStuffAdditionsCompat v1.0.4-1.21.1"
+      "version": "SableStuffAdditionsCompat v1.0.4-1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Kaleidoscope Tavern",
@@ -540,7 +571,8 @@
       "name": "Create: Gears and Tavern",
       "curseforge_id": 1504275,
       "version_id": "9025518",
-      "version": "Gears and Tavern-1.1.9-1.21.1.jar"
+      "version": "Gears and Tavern-1.1.9-1.21.1.jar",
+      "grupo": "Create"
     },
     {
       "name": "Trade Uses",
@@ -588,7 +620,8 @@
       "name": "Create: Smither",
       "curseforge_id": 1731525,
       "version_id": "9206004",
-      "version": "create_smither-2.0.0.jar"
+      "version": "create_smither-2.0.0.jar",
+      "grupo": "Create"
     },
     {
       "name": "Paragliders",
@@ -630,43 +663,50 @@
       "name": "Create: Bells & Whistles",
       "curseforge_id": 905040,
       "version_id": "6299879",
-      "version": "bellsandwhistles-0.4.7-1.21.1.jar"
+      "version": "bellsandwhistles-0.4.7-1.21.1.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: Aquatic Ambitions",
       "curseforge_id": 1005676,
       "version_id": "8466444",
-      "version": "Create Aquatic Ambitions 1.21.1-2.0.4.jar"
+      "version": "Create Aquatic Ambitions 1.21.1-2.0.4.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: Design n' Decor",
       "curseforge_id": 923238,
       "version_id": "8156977",
-      "version": "Design-n-Decor-1.21.1-2.2b"
+      "version": "Design-n-Decor-1.21.1-2.2b",
+      "grupo": "Create"
     },
     {
       "name": "Create: Pattern Schematics",
       "curseforge_id": 1072349,
       "version_id": "7155413",
-      "version": "Create: Pattern Schematics 2.0.10 NeoForge 1.21.1"
+      "version": "Create: Pattern Schematics 2.0.10 NeoForge 1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Create: Dreams n' Desires",
       "curseforge_id": 864781,
       "version_id": "8037481",
-      "version": "DnDesires-1.21.1-2.3a-BETA"
+      "version": "DnDesires-1.21.1-2.3a-BETA",
+      "grupo": "Create"
     },
     {
       "name": "Create: Oxidized",
       "curseforge_id": 953729,
       "version_id": "6286593",
-      "version": "Create: Oxidized-1.21.1-0.1.3"
+      "version": "Create: Oxidized-1.21.1-0.1.3",
+      "grupo": "Create"
     },
     {
       "name": "Create Contraption Terminals",
       "curseforge_id": 1059879,
       "version_id": "8631983",
-      "version": "[NeoForge] Create Contraption Terminals 1.21-1.4.0"
+      "version": "[NeoForge] Create Contraption Terminals 1.21-1.4.0",
+      "grupo": "Create"
     },
     {
       "name": "Tom's Simple Storage Mod",
@@ -702,13 +742,15 @@
       "name": "Create Nuclear",
       "curseforge_id": 989797,
       "version_id": "9056910",
-      "version": "createnuclear-2.0.0-neoforge.jar"
+      "version": "createnuclear-2.0.0-neoforge.jar",
+      "grupo": "Create"
     },
     {
       "name": "Petrol's Parts (Create add-on)",
       "curseforge_id": 1093607,
       "version_id": "8908631",
-      "version": "Petrol's Parts 1.3.7"
+      "version": "Petrol's Parts 1.3.7",
+      "grupo": "Create"
     },
     {
       "name": "Petrolpark Library",
@@ -720,43 +762,50 @@
       "name": "Create: Extra Gauges",
       "curseforge_id": 1263228,
       "version_id": "9859888",
-      "version": "Create: Extra Gauges [2.2.0]"
+      "version": "Create: Extra Gauges [2.2.0]",
+      "grupo": "Create"
     },
     {
       "name": "Create: Deployer API",
       "curseforge_id": 1516421,
       "version_id": "9932508",
-      "version": "Deployer [1.1.0]"
+      "version": "Deployer [1.1.0]",
+      "grupo": "Create"
     },
     {
       "name": "Create: Fishery Industry",
       "curseforge_id": 1245539,
       "version_id": "8863886",
-      "version": "Fishery Industry 5.1.2 Neoforge 1.21.1"
+      "version": "Fishery Industry 5.1.2 Neoforge 1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Create Aeronautics: Transmission & Linkage",
       "curseforge_id": 1548056,
       "version_id": "9392020",
-      "version": "create_aeronautics_transmission_linkage-0.2.9.jar"
+      "version": "create_aeronautics_transmission_linkage-0.2.9.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create Aeronautics: Kinetic Grip",
       "curseforge_id": 1523676,
       "version_id": "8265245",
-      "version": "KineticGrip-1.21.1-1.0.5.jar"
+      "version": "KineticGrip-1.21.1-1.0.5.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create Aeronautics: Mekanism Compatibility",
       "curseforge_id": 1536749,
       "version_id": "8299825",
-      "version": "create_mekanism_compat-0.1.21.jar"
+      "version": "create_mekanism_compat-0.1.21.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create: Drill Drain",
       "curseforge_id": 1281927,
       "version_id": "7300711",
-      "version": "Create: Drill Drain 1.0.13 NeoForge 1.21.1"
+      "version": "Create: Drill Drain 1.0.13 NeoForge 1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Copycats+ aeronautics weight",
@@ -768,7 +817,8 @@
       "name": "Create: Petrochem",
       "curseforge_id": 1494004,
       "version_id": "10049350",
-      "version": "petrochem-neoforge-1.21.1-1.3.4"
+      "version": "petrochem-neoforge-1.21.1-1.3.4",
+      "grupo": "Create"
     },
     {
       "name": "Corpse",
@@ -828,7 +878,8 @@
       "name": "Create Stock Bridge",
       "curseforge_id": 1256341,
       "version_id": "8044769",
-      "version": "[NeoForge] Create Stock Bridge 1.21.1-0.2.0"
+      "version": "[NeoForge] Create Stock Bridge 1.21.1-0.2.0",
+      "grupo": "Create"
     },
     {
       "name": "MineColonies",
@@ -954,7 +1005,8 @@
       "name": "Create Mobile Packages addons",
       "curseforge_id": 1589524,
       "version_id": "8327939",
-      "version": "neoforge-1.21.1-1.0.0.jar"
+      "version": "neoforge-1.21.1-1.0.0.jar",
+      "grupo": "Create"
     },
     {
       "name": "Concurrent Chunk Management Engine",
@@ -972,13 +1024,15 @@
       "name": "Create Confectionery",
       "curseforge_id": 531834,
       "version_id": "8063074",
-      "version": "create-confectionery1.21.1_v1.1.3b.jar"
+      "version": "create-confectionery1.21.1_v1.1.3b.jar",
+      "grupo": "Create"
     },
     {
       "name": "Create Slice & Dice",
       "curseforge_id": 659674,
       "version_id": "8929365",
-      "version": "Neoforge 4.3.4"
+      "version": "Neoforge 4.3.4",
+      "grupo": "Create"
     },
     {
       "name": "Kaleidoscope World Liquor",
@@ -1020,7 +1074,8 @@
       "name": "Create: Colony Logistics",
       "curseforge_id": 1466643,
       "version_id": "8878545",
-      "version": "create_colony_logistics-1.3.3.jar"
+      "version": "create_colony_logistics-1.3.3.jar",
+      "grupo": "Create"
     },
     {
       "name": "Explorify – Dungeons & Structures",
@@ -1044,7 +1099,8 @@
       "name": "Create: Loconautics",
       "curseforge_id": 1793084,
       "version_id": "9821427",
-      "version": "loconautics-0.1.4BETA.jar"
+      "version": "loconautics-0.1.4BETA.jar",
+      "grupo": "Create"
     },
     {
       "name": "Paxi (NeoForge) [1.20.4 - 1.21.1 ONLY]",
@@ -1098,7 +1154,8 @@
       "name": "Create: Pocket Sized",
       "curseforge_id": 1672138,
       "version_id": "9745097",
-      "version": "pocket-0.32.0.jar"
+      "version": "pocket-0.32.0.jar",
+      "grupo": "Create"
     },
     {
       "name": "Pehkui",
@@ -3200,5 +3257,10 @@
       "sha": "4bcab0a43be111451680de9cbc7a70e668b765bb",
       "size": 749603
     }
-  ]
+  ],
+  "grupos": {
+    "mods": [
+      "Create"
+    ]
+  }
 }
