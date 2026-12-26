@@ -1,7 +1,7 @@
 {
   "id": "1-21-1-neoforge",
   "name": "1.21.1 Neoforge",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -48,6 +48,12 @@
       "curseforge_id": 968398,
       "version_id": "9504789",
       "version": "copycats-3.0.11+mc.1.21.1-neoforge"
+    },
+    {
+      "name": "Create: Steam 'n' Rails",
+      "curseforge_id": 688231,
+      "version_id": "10618282",
+      "version": "Steam 'n' Rails 1.8.1 NeoForge 1.21.1 C6"
     }
   ],
   "shaders": [
@@ -65,6 +71,38 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-26T08:37:41.248Z",
+      "version": "1.0.4",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Create: Steam 'n' Rails"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Create: Steam 'n' Rails",
+            "lista": "mods",
+            "clave": "c:688231"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "lados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.3",
+            "a": "1.0.4"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-07T22:26:45.415Z",
       "version": "1.0.3",
