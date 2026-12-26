@@ -117,7 +117,8 @@
       "nombreArchivo": "create-fc-26.3-6.0.10-fc.2.jar",
       "arkadia_id": "create",
       "hash": "f2a21c74c3c221eebf1138e950abf70ae4a65a75",
-      "tamaño": 19621360
+      "tamaño": 19621360,
+      "grupo": "Create"
     },
     {
       "name": "Create: Copycats+ (FC 26.3 port)",
@@ -127,7 +128,8 @@
       "nombreArchivo": "copycats-fc-26.3-3.0.11-fc.1.jar",
       "arkadia_id": "copycats",
       "hash": "855ff9046d189fddd049dbef8d960df68947ffad",
-      "tamaño": 1251534
+      "tamaño": 1251534,
+      "grupo": "Create"
     },
     {
       "name": "Just Enough Resources (JER)",
@@ -912,5 +914,10 @@
       "version": "r5.10.1"
     }
   ],
-  "icon": "https://mcserv.org/uploads/blog/1774283122691-vanilla10.webp"
+  "icon": "https://mcserv.org/uploads/blog/1774283122691-vanilla10.webp",
+  "grupos": {
+    "mods": [
+      "Create"
+    ]
+  }
 }
