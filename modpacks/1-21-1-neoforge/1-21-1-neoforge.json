@@ -1,7 +1,7 @@
 {
   "id": "1-21-1-neoforge",
   "name": "1.21.1 Neoforge",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -11,13 +11,15 @@
       "name": "Sodium",
       "curseforge_id": 394468,
       "version_id": "8756580",
-      "version": "Sodium 0.8.13 for NeoForge 1.21.1"
+      "version": "Sodium 0.8.13 for NeoForge 1.21.1",
+      "grupo": "Optimizacion"
     },
     {
       "name": "(Sodium) Chloride",
       "curseforge_id": 931925,
       "version_id": "8462029",
-      "version": "chloride-1.8.1-NEOFORGE-1.21.1"
+      "version": "chloride-1.8.1-NEOFORGE-1.21.1",
+      "grupo": "Optimizacion"
     },
     {
       "name": "Iris Shaders",
@@ -29,7 +31,8 @@
       "name": "Create",
       "curseforge_id": 328085,
       "version_id": "7963363",
-      "version": "Create 6.0.10 for mc1.21.1"
+      "version": "Create 6.0.10 for mc1.21.1",
+      "grupo": "Create"
     },
     {
       "name": "Xaero's World Map",
@@ -47,13 +50,27 @@
       "name": "Create: Copycats+",
       "curseforge_id": 968398,
       "version_id": "9504789",
-      "version": "copycats-3.0.11+mc.1.21.1-neoforge"
+      "version": "copycats-3.0.11+mc.1.21.1-neoforge",
+      "grupo": "Create"
     },
     {
       "name": "Create: Steam 'n' Rails",
       "curseforge_id": 688231,
       "version_id": "10618282",
-      "version": "Steam 'n' Rails 1.8.1 NeoForge 1.21.1 C6"
+      "version": "Steam 'n' Rails 1.8.1 NeoForge 1.21.1 C6",
+      "grupo": "Create"
+    },
+    {
+      "name": "Just Enough Items (JEI)",
+      "curseforge_id": 238222,
+      "version_id": "9882346",
+      "version": "19.76.1.484 for NeoForge 1.21.1"
+    },
+    {
+      "name": "MezzConfig",
+      "curseforge_id": 1689768,
+      "version_id": "10459378",
+      "version": "MezzConfig 0.7.6 for NeoForge 1.21.1"
     }
   ],
   "shaders": [
@@ -71,6 +88,44 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-26T08:39:42.889Z",
+      "version": "1.0.5",
+      "author": "Martion000",
+      "resumen": "+2",
+      "changes": [
+        "+ Just Enough Items (JEI)",
+        "+ MezzConfig"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Just Enough Items (JEI)",
+            "lista": "mods",
+            "clave": "c:238222"
+          },
+          {
+            "nombre": "MezzConfig",
+            "lista": "mods",
+            "clave": "c:1689768"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "lados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.4",
+            "a": "1.0.5"
+          }
+        ],
+        "extras": null,
+        "cuantos": 3,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-26T08:37:41.248Z",
       "version": "1.0.4",
@@ -232,5 +287,11 @@
         "hayCambios": true
       }
     }
-  ]
+  ],
+  "grupos": {
+    "mods": [
+      "Create",
+      "Optimizacion"
+    ]
+  }
 }
